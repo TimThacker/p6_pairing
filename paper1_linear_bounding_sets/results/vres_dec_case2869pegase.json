@@ -1,0 +1,33 @@
+{
+ "name": "case2869pegase",
+ "runs": [
+  {
+   "lam": 1.0,
+   "eps": 0.02,
+   "pq": 2359,
+   "E": 3804,
+   "pairs": 7231965,
+   "collapse": 0,
+   "island": 1341,
+   "base_viol": 369,
+   "criteria": 4349,
+   "base_violated_criteria": 369,
+   "violated": 432,
+   "viol_pairs": 1703704,
+   "S_min": 208,
+   "S_search": 214,
+   "evals": 7118090,
+   "evals_weak": 5636299,
+   "evals_strong": 1481791,
+   "n_strong": 84058,
+   "bound_work": 382111838,
+   "bf_evals": 17060205435,
+   "t_search": 60.158071756362915,
+   "t_brute": 747.3826367855072,
+   "t_pre": 5.220724582672119,
+   "mismatches": 0,
+   "bound_violation": 2.0113594251636556e-17,
+   "direct_err": 1.8973538018496328e-18
+  }
+ ]
+}

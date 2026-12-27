@@ -1,0 +1,56 @@
+{
+ "case": "case118",
+ "lam": 1.2,
+ "zones": "none",
+ "buses": 118,
+ "elements": 177,
+ "elements_all": 177,
+ "pairs": 15502,
+ "brute_n1": 1.890625,
+ "brute_n11": 175.40625,
+ "need_n1": 15,
+ "need_n11": 2599,
+ "newton_per_pair": 0.011315072248742097,
+ "thermal": true,
+ "overload_n1": 2,
+ "overload_n11": 1118,
+ "need_any_n11": 3357,
+ "pipelines": [
+  {
+   "pipe": "direct",
+   "setup": 0.796875,
+   "tiers": {
+    "direct": 17.703125
+   },
+   "newton_left": 68.921875,
+   "total": 87.421875,
+   "brute": 177.296875,
+   "speedup": 2.0280607685433423,
+   "excluded_pairs": 0.6459166559153657,
+   "excluded_singles": 0.8022598870056498,
+   "unsafe_exclusions": 0,
+   "excluded_but_overloaded": 485,
+   "projected_brute": 178.1341903464069,
+   "projected_pipeline": 81.36327063338564,
+   "projected_speedup": 2.1893686052649097
+  },
+  {
+   "pipe": "direct+th",
+   "setup": 0.796875,
+   "tiers": {
+    "direct": 19.328125
+   },
+   "newton_left": 94.71875,
+   "total": 114.84375,
+   "brute": 177.296875,
+   "speedup": 1.5438095238095237,
+   "excluded_pairs": 0.48013159592310667,
+   "excluded_singles": 0.0,
+   "unsafe_exclusions": 0,
+   "excluded_but_overloaded": 0,
+   "projected_brute": 178.1341903464069,
+   "projected_pipeline": 113.73135035006408,
+   "projected_speedup": 1.566271655072339
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "case": "case39",
+ "form": "vdiff",
+ "pairs": 562,
+ "light_light": 283,
+ "passed": 17,
+ "ll_fail": 266,
+ "sampled": 200,
+ "coupling_median": 0.06665542092214491,
+ "coupling_q90": 0.4366355802107442,
+ "capinv": 0,
+ "capinv_coupling_median_pass": null,
+ "exact": 12,
+ "exact_coupling_median_pass": 0.008753969033674076,
+ "c3_all": 0.40747330960854095,
+ "c4_all": 0.030249110320284697,
+ "c3_on_ll_fail": 0.7330827067669173,
+ "c4_given_c3": 0.07423580786026202,
+ "c4_not_c3": 0
+}

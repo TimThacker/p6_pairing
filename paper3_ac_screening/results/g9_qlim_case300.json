@@ -1,0 +1,25 @@
+{
+ "case": "case300",
+ "n_pairs": 300,
+ "seed": 0,
+ "cells": [
+  {
+   "lam": 0.8,
+   "pv_buses": 68,
+   "base_q_violations": 14,
+   "base_switched": 16,
+   "base_dv_max": 0.03851676706338503,
+   "pairs": 300,
+   "solved_fixed": 281,
+   "fixed_no_solution": 19,
+   "limit_binds": 169,
+   "share_binds": 0.6014234875444839,
+   "limited_no_solution": 4,
+   "switches_median": 1.0,
+   "switches_max": 13,
+   "dv_median": 0.0029442140028310693,
+   "dv_max": 0.08377616595147219,
+   "dv_over_0p01": 48
+  }
+ ]
+}

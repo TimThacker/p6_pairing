@@ -1,0 +1,61 @@
+{
+ "case": "case89pegase",
+ "n_pairs": 300,
+ "seed": 0,
+ "cells": [
+  {
+   "lam": 0.8,
+   "pv_buses": 11,
+   "base_q_violations": 3,
+   "base_switched": 3,
+   "base_dv_max": 0.018516727551045165,
+   "pairs": 300,
+   "solved_fixed": 300,
+   "fixed_no_solution": 0,
+   "limit_binds": 38,
+   "share_binds": 0.12666666666666668,
+   "limited_no_solution": 3,
+   "switches_median": 1.5,
+   "switches_max": 3,
+   "dv_median": 0.003364190724291616,
+   "dv_max": 0.012544133387024425,
+   "dv_over_0p01": 1
+  },
+  {
+   "lam": 1.0,
+   "pv_buses": 11,
+   "base_q_violations": 0,
+   "base_switched": 0,
+   "base_dv_max": 0.0,
+   "pairs": 300,
+   "solved_fixed": 300,
+   "fixed_no_solution": 0,
+   "limit_binds": 172,
+   "share_binds": 0.5733333333333334,
+   "limited_no_solution": 3,
+   "switches_median": 2.0,
+   "switches_max": 7,
+   "dv_median": 0.003892149303165837,
+   "dv_max": 0.05477203914759221,
+   "dv_over_0p01": 37
+  },
+  {
+   "lam": 1.1,
+   "pv_buses": 11,
+   "base_q_violations": 5,
+   "base_switched": 6,
+   "base_dv_max": 0.010843530997273199,
+   "pairs": 300,
+   "solved_fixed": 297,
+   "fixed_no_solution": 3,
+   "limit_binds": 64,
+   "share_binds": 0.21548821548821548,
+   "limited_no_solution": 1,
+   "switches_median": 1.0,
+   "switches_max": 5,
+   "dv_median": 0.0013493297194674403,
+   "dv_max": 0.0356074324505633,
+   "dv_over_0p01": 10
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+case1354pegase lam=0.9 shed=False: 40 first contingencies, status {'fail': 16, 'pass0': 14, 'pass_rd': 10}; agree 40/40; row evals search 5.80e+07 vs enum 1.71e+08 (3x); time 110s vs 12s; B1 witness <= |F|-1: 10/10, max witness 4
+numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+case1354pegase lam=0.9 shed=True: 40 first contingencies, status {'pass_rd': 25, 'pass0': 14, 'fail': 1}; agree 40/40; row evals search 9.70e+07 vs enum 2.93e+08 (3x); time 178s vs 22s; B1 witness <= |F|-1: 25/25, max witness 12

@@ -1,0 +1,32 @@
+{
+ "case": "case118",
+ "lam": 1.0,
+ "buses": 118,
+ "elements": 177,
+ "elements_all": 177,
+ "pairs": 15502,
+ "brute_n1": 1.609375,
+ "brute_n11": 147.34375,
+ "need_n1": 0,
+ "need_n11": 48,
+ "newton_per_pair": 0.009504821958456974,
+ "pipelines": [
+  {
+   "pipe": "direct",
+   "setup": 2.171875,
+   "tiers": {
+    "direct": 20.296875
+   },
+   "newton_left": 29.0,
+   "total": 51.46875,
+   "brute": 148.953125,
+   "speedup": 2.8940497874924103,
+   "excluded_pairs": 0.8318926590117404,
+   "excluded_singles": 0.9152542372881356,
+   "unsafe_exclusions": 0,
+   "projected_brute": 149.65648182492583,
+   "projected_pipeline": 47.58983188911617,
+   "projected_speedup": 3.144715496655335
+  }
+ ]
+}

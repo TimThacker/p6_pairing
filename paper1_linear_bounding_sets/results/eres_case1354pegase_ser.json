@@ -1,0 +1,41 @@
+[
+ {
+  "case": "case1354pegase",
+  "lam": 1.0,
+  "charging": false,
+  "nz": 2447,
+  "A_min_eig": 0.0924094963850683,
+  "singles_not_PD": 1,
+  "pairs": 1021162,
+  "criteria": 1904,
+  "cos_median": 0.000703028279198572,
+  "cos_p99": 0.08092115050013476,
+  "cos_max": 1.0239268053101447,
+  "cos_ge1": 1,
+  "t_build": 4.610156059265137,
+  "t_cos": 4.131595849990845,
+  "t_brute": 61.841052293777466,
+  "pairs_PD": 1019734,
+  "violating_pairs": 218458,
+  "violated": 418,
+  "S_min": 162,
+  "max_ties": 1,
+  "bf_evals": 1941573536,
+  "bound_violations": 0,
+  "bound_max_ratio": 0.9998259388714386,
+  "search": [
+   {
+    "eps": 0.02,
+    "n_strong": 38597,
+    "strong_frac": 0.03779713698707943,
+    "evals": 340861,
+    "pair_solves": 186111,
+    "t_search": 17.402128219604492,
+    "violated_search": 418,
+    "S_search": 162,
+    "mismatches": 0,
+    "reduction": 5696.085900117643
+   }
+  ]
+ }
+]

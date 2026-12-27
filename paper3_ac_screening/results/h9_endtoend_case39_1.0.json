@@ -1,0 +1,86 @@
+{
+ "case": "case39",
+ "lam": 1.0,
+ "buses": 39,
+ "elements": 35,
+ "elements_all": 35,
+ "pairs": 562,
+ "brute_n1": 0.328125,
+ "brute_n11": 6.21875,
+ "need_n1": 0,
+ "need_n11": 28,
+ "newton_per_pair": 0.011065391459074734,
+ "pipelines": [
+  {
+   "pipe": "cheap",
+   "setup": 0.171875,
+   "tiers": {
+    "cheap": 0.015625
+   },
+   "newton_left": 6.546875,
+   "total": 6.734375,
+   "brute": 6.546875,
+   "speedup": 0.9721577726218097,
+   "excluded_pairs": 0.0,
+   "excluded_singles": 0.0,
+   "unsafe_exclusions": 0,
+   "projected_brute": 6.912032918149467,
+   "projected_pipeline": 7.100450400355873,
+   "projected_speedup": 0.9734640098046509
+  },
+  {
+   "pipe": "cheap+direct",
+   "setup": 0.453125,
+   "tiers": {
+    "cheap": 0.015625,
+    "direct": 2.34375
+   },
+   "newton_left": 5.1875,
+   "total": 8.0,
+   "brute": 6.546875,
+   "speedup": 0.818359375,
+   "excluded_pairs": 0.26512455516014233,
+   "excluded_singles": 0.0,
+   "unsafe_exclusions": 0,
+   "projected_brute": 6.912032918149467,
+   "projected_pipeline": 8.117517073302011,
+   "projected_speedup": 0.851495950760941
+  },
+  {
+   "pipe": "cheap+scan+direct",
+   "setup": 0.453125,
+   "tiers": {
+    "cheap": 0.015625,
+    "scan": 0.515625,
+    "direct": 2.28125
+   },
+   "newton_left": 5.1875,
+   "total": 8.453125,
+   "brute": 6.546875,
+   "speedup": 0.7744916820702403,
+   "excluded_pairs": 0.26512455516014233,
+   "excluded_singles": 0.0,
+   "unsafe_exclusions": 0,
+   "projected_brute": 6.912032918149467,
+   "projected_pipeline": 8.597249057287776,
+   "projected_speedup": 0.8039819333011211
+  },
+  {
+   "pipe": "direct",
+   "setup": 0.28125,
+   "tiers": {
+    "direct": 2.375
+   },
+   "newton_left": 4.984375,
+   "total": 7.640625,
+   "brute": 6.546875,
+   "speedup": 0.8568507157464212,
+   "excluded_pairs": 0.26512455516014233,
+   "excluded_singles": 0.6571428571428571,
+   "unsafe_exclusions": 0,
+   "projected_brute": 6.912032918149467,
+   "projected_pipeline": 7.746559555508416,
+   "projected_speedup": 0.8922713197543889
+  }
+ ]
+}

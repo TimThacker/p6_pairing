@@ -1,0 +1,35 @@
+{
+ "case": "case118",
+ "form": "terminal",
+ "cert": {
+  "cap_th": 0.3,
+  "cap_v": 0.1,
+  "alphas": [
+   1.0
+  ],
+  "gain": "shaped",
+  "split": "exact",
+  "shift": "none",
+  "boxes": "element",
+  "form": "terminal"
+ },
+ "cells": [
+  {
+   "lam": 1.0,
+   "held_in_base": 6,
+   "pairs": 1500,
+   "certified": 0.7706666666666667,
+   "q_consistent": 0.2833333333333333,
+   "q_consistent_of_certified": 0.36764705882352944,
+   "t_cert": 33.1,
+   "checked": 150,
+   "newton_failed": 0,
+   "voltage_violations": [],
+   "q_enclosure_violations": [],
+   "switched_though_consistent": [],
+   "checked_inconsistent": 92,
+   "inconsistent_that_switch": 61,
+   "seconds": 37.3
+  }
+ ]
+}

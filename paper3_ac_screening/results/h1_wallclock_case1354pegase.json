@@ -1,0 +1,120 @@
+{
+ "case": "case1354pegase",
+ "form": "vdiff",
+ "n_el": 40,
+ "n_pairs": 300,
+ "n_newton": 60,
+ "cells": [
+  {
+   "lam": 0.8,
+   "nb": 1354,
+   "branches": 1991,
+   "elements": 40,
+   "pairs": 300,
+   "iter": {
+    "setup_per_element": 0.8709215399983805,
+    "scan": 0.13265173000011904,
+    "direct_tables": 0.18456290010362864,
+    "covered_scan": 0.8533333333333334,
+    "covered": 0.96,
+    "n_direct": 44,
+    "direct": 0.6835247840896376,
+    "direct_operator": 0.038607749998019164,
+    "direct_iteration": 0.5976911431882234,
+    "direct_box_coef": 0.006067784103586085
+   },
+   "cheap": {
+    "setup_per_element": 1.6069559274998029,
+    "scan": 0.0019905569998081773,
+    "covered": 0.1
+   },
+   "c3": 0.9023106133332476,
+   "newton": 0.019638901669532062,
+   "newton_lu": 0.008931159998367851,
+   "newton_iters": 3.05,
+   "newton_converged": 1.0,
+   "post_factored": {
+    "post": 0.05426233999896794,
+    "covered": 1.0
+   },
+   "post_dense": {
+    "post": 0.1657269400001193,
+    "covered": 1.0
+   }
+  },
+  {
+   "lam": 1.0,
+   "nb": 1354,
+   "branches": 1991,
+   "elements": 40,
+   "pairs": 300,
+   "iter": {
+    "setup_per_element": 0.9538012525008526,
+    "scan": 0.11399300633347594,
+    "direct_tables": 0.14963230001740158,
+    "covered_scan": 0.7833333333333333,
+    "covered": 0.9233333333333333,
+    "n_direct": 65,
+    "direct": 0.6392192215372163,
+    "direct_operator": 0.04131391538271251,
+    "direct_iteration": 0.5493907369332961,
+    "direct_box_coef": 0.00700547076188601
+   },
+   "cheap": {
+    "setup_per_element": 1.5596001600002638,
+    "scan": 0.0020986283333816877,
+    "covered": 0.07333333333333333
+   },
+   "c3": 1.1166536533331963,
+   "newton": 0.02053797500945317,
+   "newton_lu": 0.009332994984773298,
+   "newton_iters": 3.1166666666666667,
+   "newton_converged": 1.0,
+   "post_factored": {
+    "post": 0.11788755666542178,
+    "covered": 1.0
+   },
+   "post_dense": {
+    "post": 0.1814844049998404,
+    "covered": 1.0
+   }
+  },
+  {
+   "lam": 1.2,
+   "nb": 1354,
+   "branches": 1991,
+   "elements": 40,
+   "pairs": 300,
+   "iter": {
+    "setup_per_element": 1.215764567500446,
+    "scan": 0.14210293400023755,
+    "direct_tables": 0.25021329999435693,
+    "covered_scan": 0.6366666666666667,
+    "covered": 0.8266666666666667,
+    "n_direct": 109,
+    "direct": 0.6595036559631415,
+    "direct_operator": 0.05051773486321433,
+    "direct_iteration": 0.5515844559707089,
+    "direct_box_coef": 0.009627020177687733
+   },
+   "cheap": {
+    "setup_per_element": 1.6739504550001585,
+    "scan": 0.0029245670000091193,
+    "covered": 0.05333333333333334
+   },
+   "c3": 1.8643420650002858,
+   "newton": 0.037340990009640036,
+   "newton_lu": 0.01594629332733651,
+   "newton_iters": 3.1333333333333333,
+   "newton_converged": 1.0,
+   "post_factored": {
+    "post": 0.315004744999654,
+    "covered": 0.95
+   },
+   "post_dense": {
+    "post": 0.39622398166684436,
+    "covered": 1.0
+   }
+  }
+ ]
+}

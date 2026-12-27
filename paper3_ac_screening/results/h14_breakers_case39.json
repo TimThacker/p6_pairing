@@ -1,0 +1,230 @@
+{
+ "case": "case39",
+ "lam": 1.0,
+ "layout": {
+  "buses": 39,
+  "branches": 46,
+  "nodes": 88,
+  "breakers": 68,
+  "schemes": {
+   "tap": 11,
+   "ring": 19,
+   "radial": 9
+  },
+  "p1_elements": 30,
+  "multi_branch_elements": 14,
+  "element_sizes": {
+   "1": 16,
+   "2": 12,
+   "3": 2
+  },
+  "elements_with_dead_buses": 17,
+  "elements_spanning_3plus_buses": 14,
+  "elements_with_open_ended_branches": 0
+ },
+ "p1_valid": 28,
+ "p1_total": 30,
+ "p6_pairs": 367,
+ "p6_kinds": {
+  "extra branch": 22,
+  "additive": 343,
+  "isolated injection": 2
+ },
+ "cpu_events": 0.7,
+ "counts": {
+  "pipeline": "direct",
+  "evaluation": "newton",
+  "direct_proved": 45,
+  "newton_solves": 322,
+  "newton_seconds": 4.02,
+  "post_seconds": 0.0,
+  "fallback_pairs": 0,
+  "fallback_seconds": 0.0,
+  "pairs": 367,
+  "weak": 0,
+  "capped": 45,
+  "uncapped": 322,
+  "evaluated": 322,
+  "prescreened": 0,
+  "tiers": {
+   "-1": 3,
+   "5": 319
+  },
+  "theta_cap": 0.0,
+  "eps": 0.0,
+  "seconds": {
+   "setup": 0.9,
+   "pairs": 0.2,
+   "evaluations": 4.02
+  }
+ },
+ "cpu_search": 5.1,
+ "cpu_brute": 4.4,
+ "speedup": 0.86,
+ "voltage": {
+  "criteria": 58,
+  "violated_search": 27,
+  "violated_brute": 27,
+  "mismatches": [],
+  "borderline": [],
+  "S_min_search": 9,
+  "S_min_brute": 9,
+  "key_checked_pairs": 45,
+  "key_violations": 0
+ },
+ "flagged": [
+  [
+   2,
+   25
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   25,
+   26
+  ]
+ ],
+ "brute_no_ac": [
+  [
+   2,
+   25
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   25,
+   26
+  ]
+ ],
+ "split_parts": {
+  "pairs": 0,
+  "violations": []
+ },
+ "solve_vs_polar_max_dvm": 4.884981308350689e-15,
+ "examples": [
+  {
+   "pair": [
+    0,
+    1
+   ],
+   "lost": [
+    0,
+    1,
+    2,
+    3,
+    35
+   ],
+   "dead": [
+    0,
+    1,
+    29
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 7
+  },
+  {
+   "pair": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    1,
+    2,
+    3,
+    35,
+    44
+   ],
+   "dead": [
+    0,
+    1,
+    29,
+    36
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 7
+  },
+  {
+   "pair": [
+    1,
+    4
+   ],
+   "lost": [
+    2,
+    4,
+    5,
+    24
+   ],
+   "dead": [
+    2,
+    17
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 8
+  },
+  {
+   "pair": [
+    3,
+    6
+   ],
+   "lost": [
+    4,
+    6,
+    7
+   ],
+   "dead": [
+    3
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 8
+  },
+  {
+   "pair": [
+    4,
+    16
+   ],
+   "lost": [
+    5,
+    20,
+    24,
+    25
+   ],
+   "dead": [
+    16,
+    17
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 7
+  },
+  {
+   "pair": [
+    4,
+    20
+   ],
+   "lost": [
+    5,
+    20,
+    24,
+    25,
+    31
+   ],
+   "dead": [
+    16,
+    17,
+    26
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 7
+  }
+ ]
+}

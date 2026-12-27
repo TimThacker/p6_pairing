@@ -1,0 +1,12500 @@
+{
+"case": "case118",
+"note": "synthetic breaker rings: every bus of the bus-branch case becomes a ring with one node per connected element in sorted order (ctgsuite.nodebreaker.synth.ring_expand)",
+"rings": {
+"1": [
+{
+"node": "1.0",
+"items": [
+[
+"branch:1-2:1",
+"line"
+]
+]
+},
+{
+"node": "1.1",
+"items": [
+[
+"branch:1-3:1",
+"line"
+]
+]
+},
+{
+"node": "1.2",
+"items": [
+[
+"load:1",
+"load"
+]
+]
+},
+{
+"node": "1.3",
+"items": [
+[
+"machine:1:1",
+"generator"
+]
+]
+}
+],
+"2": [
+{
+"node": "2.0",
+"items": [
+[
+"branch:1-2:1",
+"line"
+]
+]
+},
+{
+"node": "2.1",
+"items": [
+[
+"branch:2-12:1",
+"line"
+]
+]
+},
+{
+"node": "2.2",
+"items": [
+[
+"load:2",
+"load"
+]
+]
+}
+],
+"3": [
+{
+"node": "3.0",
+"items": [
+[
+"branch:1-3:1",
+"line"
+]
+]
+},
+{
+"node": "3.1",
+"items": [
+[
+"branch:3-12:1",
+"line"
+]
+]
+},
+{
+"node": "3.2",
+"items": [
+[
+"branch:3-5:1",
+"line"
+]
+]
+},
+{
+"node": "3.3",
+"items": [
+[
+"load:3",
+"load"
+]
+]
+}
+],
+"4": [
+{
+"node": "4.0",
+"items": [
+[
+"branch:4-11:1",
+"line"
+]
+]
+},
+{
+"node": "4.1",
+"items": [
+[
+"branch:4-5:1",
+"line"
+]
+]
+},
+{
+"node": "4.2",
+"items": [
+[
+"load:4",
+"load"
+]
+]
+},
+{
+"node": "4.3",
+"items": [
+[
+"machine:4:1",
+"generator"
+]
+]
+}
+],
+"5": [
+{
+"node": "5.0",
+"items": [
+[
+"branch:3-5:1",
+"line"
+]
+]
+},
+{
+"node": "5.1",
+"items": [
+[
+"branch:4-5:1",
+"line"
+]
+]
+},
+{
+"node": "5.2",
+"items": [
+[
+"branch:5-11:1",
+"line"
+]
+]
+},
+{
+"node": "5.3",
+"items": [
+[
+"branch:5-6:1",
+"line"
+]
+]
+},
+{
+"node": "5.4",
+"items": [
+[
+"shunt:5:1",
+"shunt"
+]
+]
+},
+{
+"node": "5.5",
+"items": [
+[
+"transformer:8-5:1",
+"transformer"
+]
+]
+}
+],
+"6": [
+{
+"node": "6.0",
+"items": [
+[
+"branch:5-6:1",
+"line"
+]
+]
+},
+{
+"node": "6.1",
+"items": [
+[
+"branch:6-7:1",
+"line"
+]
+]
+},
+{
+"node": "6.2",
+"items": [
+[
+"load:6",
+"load"
+]
+]
+},
+{
+"node": "6.3",
+"items": [
+[
+"machine:6:1",
+"generator"
+]
+]
+}
+],
+"7": [
+{
+"node": "7.0",
+"items": [
+[
+"branch:6-7:1",
+"line"
+]
+]
+},
+{
+"node": "7.1",
+"items": [
+[
+"branch:7-12:1",
+"line"
+]
+]
+},
+{
+"node": "7.2",
+"items": [
+[
+"load:7",
+"load"
+]
+]
+}
+],
+"8": [
+{
+"node": "8.0",
+"items": [
+[
+"branch:8-30:1",
+"line"
+]
+]
+},
+{
+"node": "8.1",
+"items": [
+[
+"branch:8-9:1",
+"line"
+]
+]
+},
+{
+"node": "8.2",
+"items": [
+[
+"load:8",
+"load"
+]
+]
+},
+{
+"node": "8.3",
+"items": [
+[
+"machine:8:1",
+"generator"
+]
+]
+},
+{
+"node": "8.4",
+"items": [
+[
+"transformer:8-5:1",
+"transformer"
+]
+]
+}
+],
+"9": [
+{
+"node": "9.0",
+"items": [
+[
+"branch:8-9:1",
+"line"
+]
+]
+},
+{
+"node": "9.1",
+"items": [
+[
+"branch:9-10:1",
+"line"
+]
+]
+}
+],
+"10": [
+{
+"node": "10.0",
+"items": [
+[
+"branch:9-10:1",
+"line"
+]
+]
+},
+{
+"node": "10.1",
+"items": [
+[
+"machine:10:1",
+"generator"
+]
+]
+}
+],
+"11": [
+{
+"node": "11.0",
+"items": [
+[
+"branch:11-12:1",
+"line"
+]
+]
+},
+{
+"node": "11.1",
+"items": [
+[
+"branch:11-13:1",
+"line"
+]
+]
+},
+{
+"node": "11.2",
+"items": [
+[
+"branch:4-11:1",
+"line"
+]
+]
+},
+{
+"node": "11.3",
+"items": [
+[
+"branch:5-11:1",
+"line"
+]
+]
+},
+{
+"node": "11.4",
+"items": [
+[
+"load:11",
+"load"
+]
+]
+}
+],
+"12": [
+{
+"node": "12.0",
+"items": [
+[
+"branch:11-12:1",
+"line"
+]
+]
+},
+{
+"node": "12.1",
+"items": [
+[
+"branch:12-117:1",
+"line"
+]
+]
+},
+{
+"node": "12.2",
+"items": [
+[
+"branch:12-14:1",
+"line"
+]
+]
+},
+{
+"node": "12.3",
+"items": [
+[
+"branch:12-16:1",
+"line"
+]
+]
+},
+{
+"node": "12.4",
+"items": [
+[
+"branch:2-12:1",
+"line"
+]
+]
+},
+{
+"node": "12.5",
+"items": [
+[
+"branch:3-12:1",
+"line"
+]
+]
+},
+{
+"node": "12.6",
+"items": [
+[
+"branch:7-12:1",
+"line"
+]
+]
+},
+{
+"node": "12.7",
+"items": [
+[
+"load:12",
+"load"
+]
+]
+},
+{
+"node": "12.8",
+"items": [
+[
+"machine:12:1",
+"generator"
+]
+]
+}
+],
+"13": [
+{
+"node": "13.0",
+"items": [
+[
+"branch:11-13:1",
+"line"
+]
+]
+},
+{
+"node": "13.1",
+"items": [
+[
+"branch:13-15:1",
+"line"
+]
+]
+},
+{
+"node": "13.2",
+"items": [
+[
+"load:13",
+"load"
+]
+]
+}
+],
+"14": [
+{
+"node": "14.0",
+"items": [
+[
+"branch:12-14:1",
+"line"
+]
+]
+},
+{
+"node": "14.1",
+"items": [
+[
+"branch:14-15:1",
+"line"
+]
+]
+},
+{
+"node": "14.2",
+"items": [
+[
+"load:14",
+"load"
+]
+]
+}
+],
+"15": [
+{
+"node": "15.0",
+"items": [
+[
+"branch:13-15:1",
+"line"
+]
+]
+},
+{
+"node": "15.1",
+"items": [
+[
+"branch:14-15:1",
+"line"
+]
+]
+},
+{
+"node": "15.2",
+"items": [
+[
+"branch:15-17:1",
+"line"
+]
+]
+},
+{
+"node": "15.3",
+"items": [
+[
+"branch:15-19:1",
+"line"
+]
+]
+},
+{
+"node": "15.4",
+"items": [
+[
+"branch:15-33:1",
+"line"
+]
+]
+},
+{
+"node": "15.5",
+"items": [
+[
+"load:15",
+"load"
+]
+]
+},
+{
+"node": "15.6",
+"items": [
+[
+"machine:15:1",
+"generator"
+]
+]
+}
+],
+"16": [
+{
+"node": "16.0",
+"items": [
+[
+"branch:12-16:1",
+"line"
+]
+]
+},
+{
+"node": "16.1",
+"items": [
+[
+"branch:16-17:1",
+"line"
+]
+]
+},
+{
+"node": "16.2",
+"items": [
+[
+"load:16",
+"load"
+]
+]
+}
+],
+"17": [
+{
+"node": "17.0",
+"items": [
+[
+"branch:15-17:1",
+"line"
+]
+]
+},
+{
+"node": "17.1",
+"items": [
+[
+"branch:16-17:1",
+"line"
+]
+]
+},
+{
+"node": "17.2",
+"items": [
+[
+"branch:17-113:1",
+"line"
+]
+]
+},
+{
+"node": "17.3",
+"items": [
+[
+"branch:17-18:1",
+"line"
+]
+]
+},
+{
+"node": "17.4",
+"items": [
+[
+"branch:17-31:1",
+"line"
+]
+]
+},
+{
+"node": "17.5",
+"items": [
+[
+"load:17",
+"load"
+]
+]
+},
+{
+"node": "17.6",
+"items": [
+[
+"transformer:30-17:1",
+"transformer"
+]
+]
+}
+],
+"18": [
+{
+"node": "18.0",
+"items": [
+[
+"branch:17-18:1",
+"line"
+]
+]
+},
+{
+"node": "18.1",
+"items": [
+[
+"branch:18-19:1",
+"line"
+]
+]
+},
+{
+"node": "18.2",
+"items": [
+[
+"load:18",
+"load"
+]
+]
+},
+{
+"node": "18.3",
+"items": [
+[
+"machine:18:1",
+"generator"
+]
+]
+}
+],
+"19": [
+{
+"node": "19.0",
+"items": [
+[
+"branch:15-19:1",
+"line"
+]
+]
+},
+{
+"node": "19.1",
+"items": [
+[
+"branch:18-19:1",
+"line"
+]
+]
+},
+{
+"node": "19.2",
+"items": [
+[
+"branch:19-20:1",
+"line"
+]
+]
+},
+{
+"node": "19.3",
+"items": [
+[
+"branch:19-34:1",
+"line"
+]
+]
+},
+{
+"node": "19.4",
+"items": [
+[
+"load:19",
+"load"
+]
+]
+},
+{
+"node": "19.5",
+"items": [
+[
+"machine:19:1",
+"generator"
+]
+]
+}
+],
+"20": [
+{
+"node": "20.0",
+"items": [
+[
+"branch:19-20:1",
+"line"
+]
+]
+},
+{
+"node": "20.1",
+"items": [
+[
+"branch:20-21:1",
+"line"
+]
+]
+},
+{
+"node": "20.2",
+"items": [
+[
+"load:20",
+"load"
+]
+]
+}
+],
+"21": [
+{
+"node": "21.0",
+"items": [
+[
+"branch:20-21:1",
+"line"
+]
+]
+},
+{
+"node": "21.1",
+"items": [
+[
+"branch:21-22:1",
+"line"
+]
+]
+},
+{
+"node": "21.2",
+"items": [
+[
+"load:21",
+"load"
+]
+]
+}
+],
+"22": [
+{
+"node": "22.0",
+"items": [
+[
+"branch:21-22:1",
+"line"
+]
+]
+},
+{
+"node": "22.1",
+"items": [
+[
+"branch:22-23:1",
+"line"
+]
+]
+},
+{
+"node": "22.2",
+"items": [
+[
+"load:22",
+"load"
+]
+]
+}
+],
+"23": [
+{
+"node": "23.0",
+"items": [
+[
+"branch:22-23:1",
+"line"
+]
+]
+},
+{
+"node": "23.1",
+"items": [
+[
+"branch:23-24:1",
+"line"
+]
+]
+},
+{
+"node": "23.2",
+"items": [
+[
+"branch:23-25:1",
+"line"
+]
+]
+},
+{
+"node": "23.3",
+"items": [
+[
+"branch:23-32:1",
+"line"
+]
+]
+},
+{
+"node": "23.4",
+"items": [
+[
+"load:23",
+"load"
+]
+]
+}
+],
+"24": [
+{
+"node": "24.0",
+"items": [
+[
+"branch:23-24:1",
+"line"
+]
+]
+},
+{
+"node": "24.1",
+"items": [
+[
+"branch:24-70:1",
+"line"
+]
+]
+},
+{
+"node": "24.2",
+"items": [
+[
+"branch:24-72:1",
+"line"
+]
+]
+},
+{
+"node": "24.3",
+"items": [
+[
+"load:24",
+"load"
+]
+]
+},
+{
+"node": "24.4",
+"items": [
+[
+"machine:24:1",
+"generator"
+]
+]
+}
+],
+"25": [
+{
+"node": "25.0",
+"items": [
+[
+"branch:23-25:1",
+"line"
+]
+]
+},
+{
+"node": "25.1",
+"items": [
+[
+"branch:25-27:1",
+"line"
+]
+]
+},
+{
+"node": "25.2",
+"items": [
+[
+"machine:25:1",
+"generator"
+]
+]
+},
+{
+"node": "25.3",
+"items": [
+[
+"transformer:26-25:1",
+"transformer"
+]
+]
+}
+],
+"26": [
+{
+"node": "26.0",
+"items": [
+[
+"branch:26-30:1",
+"line"
+]
+]
+},
+{
+"node": "26.1",
+"items": [
+[
+"machine:26:1",
+"generator"
+]
+]
+},
+{
+"node": "26.2",
+"items": [
+[
+"transformer:26-25:1",
+"transformer"
+]
+]
+}
+],
+"27": [
+{
+"node": "27.0",
+"items": [
+[
+"branch:25-27:1",
+"line"
+]
+]
+},
+{
+"node": "27.1",
+"items": [
+[
+"branch:27-115:1",
+"line"
+]
+]
+},
+{
+"node": "27.2",
+"items": [
+[
+"branch:27-28:1",
+"line"
+]
+]
+},
+{
+"node": "27.3",
+"items": [
+[
+"branch:27-32:1",
+"line"
+]
+]
+},
+{
+"node": "27.4",
+"items": [
+[
+"load:27",
+"load"
+]
+]
+},
+{
+"node": "27.5",
+"items": [
+[
+"machine:27:1",
+"generator"
+]
+]
+}
+],
+"28": [
+{
+"node": "28.0",
+"items": [
+[
+"branch:27-28:1",
+"line"
+]
+]
+},
+{
+"node": "28.1",
+"items": [
+[
+"branch:28-29:1",
+"line"
+]
+]
+},
+{
+"node": "28.2",
+"items": [
+[
+"load:28",
+"load"
+]
+]
+}
+],
+"29": [
+{
+"node": "29.0",
+"items": [
+[
+"branch:28-29:1",
+"line"
+]
+]
+},
+{
+"node": "29.1",
+"items": [
+[
+"branch:29-31:1",
+"line"
+]
+]
+},
+{
+"node": "29.2",
+"items": [
+[
+"load:29",
+"load"
+]
+]
+}
+],
+"30": [
+{
+"node": "30.0",
+"items": [
+[
+"branch:26-30:1",
+"line"
+]
+]
+},
+{
+"node": "30.1",
+"items": [
+[
+"branch:30-38:1",
+"line"
+]
+]
+},
+{
+"node": "30.2",
+"items": [
+[
+"branch:8-30:1",
+"line"
+]
+]
+},
+{
+"node": "30.3",
+"items": [
+[
+"transformer:30-17:1",
+"transformer"
+]
+]
+}
+],
+"31": [
+{
+"node": "31.0",
+"items": [
+[
+"branch:17-31:1",
+"line"
+]
+]
+},
+{
+"node": "31.1",
+"items": [
+[
+"branch:29-31:1",
+"line"
+]
+]
+},
+{
+"node": "31.2",
+"items": [
+[
+"branch:31-32:1",
+"line"
+]
+]
+},
+{
+"node": "31.3",
+"items": [
+[
+"load:31",
+"load"
+]
+]
+},
+{
+"node": "31.4",
+"items": [
+[
+"machine:31:1",
+"generator"
+]
+]
+}
+],
+"32": [
+{
+"node": "32.0",
+"items": [
+[
+"branch:23-32:1",
+"line"
+]
+]
+},
+{
+"node": "32.1",
+"items": [
+[
+"branch:27-32:1",
+"line"
+]
+]
+},
+{
+"node": "32.2",
+"items": [
+[
+"branch:31-32:1",
+"line"
+]
+]
+},
+{
+"node": "32.3",
+"items": [
+[
+"branch:32-113:1",
+"line"
+]
+]
+},
+{
+"node": "32.4",
+"items": [
+[
+"branch:32-114:1",
+"line"
+]
+]
+},
+{
+"node": "32.5",
+"items": [
+[
+"load:32",
+"load"
+]
+]
+},
+{
+"node": "32.6",
+"items": [
+[
+"machine:32:1",
+"generator"
+]
+]
+}
+],
+"33": [
+{
+"node": "33.0",
+"items": [
+[
+"branch:15-33:1",
+"line"
+]
+]
+},
+{
+"node": "33.1",
+"items": [
+[
+"branch:33-37:1",
+"line"
+]
+]
+},
+{
+"node": "33.2",
+"items": [
+[
+"load:33",
+"load"
+]
+]
+}
+],
+"34": [
+{
+"node": "34.0",
+"items": [
+[
+"branch:19-34:1",
+"line"
+]
+]
+},
+{
+"node": "34.1",
+"items": [
+[
+"branch:34-36:1",
+"line"
+]
+]
+},
+{
+"node": "34.2",
+"items": [
+[
+"branch:34-37:1",
+"line"
+]
+]
+},
+{
+"node": "34.3",
+"items": [
+[
+"branch:34-43:1",
+"line"
+]
+]
+},
+{
+"node": "34.4",
+"items": [
+[
+"load:34",
+"load"
+]
+]
+},
+{
+"node": "34.5",
+"items": [
+[
+"machine:34:1",
+"generator"
+]
+]
+},
+{
+"node": "34.6",
+"items": [
+[
+"shunt:34:2",
+"shunt"
+]
+]
+}
+],
+"35": [
+{
+"node": "35.0",
+"items": [
+[
+"branch:35-36:1",
+"line"
+]
+]
+},
+{
+"node": "35.1",
+"items": [
+[
+"branch:35-37:1",
+"line"
+]
+]
+},
+{
+"node": "35.2",
+"items": [
+[
+"load:35",
+"load"
+]
+]
+}
+],
+"36": [
+{
+"node": "36.0",
+"items": [
+[
+"branch:34-36:1",
+"line"
+]
+]
+},
+{
+"node": "36.1",
+"items": [
+[
+"branch:35-36:1",
+"line"
+]
+]
+},
+{
+"node": "36.2",
+"items": [
+[
+"load:36",
+"load"
+]
+]
+},
+{
+"node": "36.3",
+"items": [
+[
+"machine:36:1",
+"generator"
+]
+]
+}
+],
+"37": [
+{
+"node": "37.0",
+"items": [
+[
+"branch:33-37:1",
+"line"
+]
+]
+},
+{
+"node": "37.1",
+"items": [
+[
+"branch:34-37:1",
+"line"
+]
+]
+},
+{
+"node": "37.2",
+"items": [
+[
+"branch:35-37:1",
+"line"
+]
+]
+},
+{
+"node": "37.3",
+"items": [
+[
+"branch:37-39:1",
+"line"
+]
+]
+},
+{
+"node": "37.4",
+"items": [
+[
+"branch:37-40:1",
+"line"
+]
+]
+},
+{
+"node": "37.5",
+"items": [
+[
+"shunt:37:3",
+"shunt"
+]
+]
+},
+{
+"node": "37.6",
+"items": [
+[
+"transformer:38-37:1",
+"transformer"
+]
+]
+}
+],
+"38": [
+{
+"node": "38.0",
+"items": [
+[
+"branch:30-38:1",
+"line"
+]
+]
+},
+{
+"node": "38.1",
+"items": [
+[
+"branch:38-65:1",
+"line"
+]
+]
+},
+{
+"node": "38.2",
+"items": [
+[
+"transformer:38-37:1",
+"transformer"
+]
+]
+}
+],
+"39": [
+{
+"node": "39.0",
+"items": [
+[
+"branch:37-39:1",
+"line"
+]
+]
+},
+{
+"node": "39.1",
+"items": [
+[
+"branch:39-40:1",
+"line"
+]
+]
+},
+{
+"node": "39.2",
+"items": [
+[
+"load:39",
+"load"
+]
+]
+}
+],
+"40": [
+{
+"node": "40.0",
+"items": [
+[
+"branch:37-40:1",
+"line"
+]
+]
+},
+{
+"node": "40.1",
+"items": [
+[
+"branch:39-40:1",
+"line"
+]
+]
+},
+{
+"node": "40.2",
+"items": [
+[
+"branch:40-41:1",
+"line"
+]
+]
+},
+{
+"node": "40.3",
+"items": [
+[
+"branch:40-42:1",
+"line"
+]
+]
+},
+{
+"node": "40.4",
+"items": [
+[
+"load:40",
+"load"
+]
+]
+},
+{
+"node": "40.5",
+"items": [
+[
+"machine:40:1",
+"generator"
+]
+]
+}
+],
+"41": [
+{
+"node": "41.0",
+"items": [
+[
+"branch:40-41:1",
+"line"
+]
+]
+},
+{
+"node": "41.1",
+"items": [
+[
+"branch:41-42:1",
+"line"
+]
+]
+},
+{
+"node": "41.2",
+"items": [
+[
+"load:41",
+"load"
+]
+]
+}
+],
+"42": [
+{
+"node": "42.0",
+"items": [
+[
+"branch:40-42:1",
+"line"
+]
+]
+},
+{
+"node": "42.1",
+"items": [
+[
+"branch:41-42:1",
+"line"
+]
+]
+},
+{
+"node": "42.2",
+"items": [
+[
+"branch:42-49:1",
+"line"
+]
+]
+},
+{
+"node": "42.3",
+"items": [
+[
+"branch:42-49:2",
+"line"
+]
+]
+},
+{
+"node": "42.4",
+"items": [
+[
+"load:42",
+"load"
+]
+]
+},
+{
+"node": "42.5",
+"items": [
+[
+"machine:42:1",
+"generator"
+]
+]
+}
+],
+"43": [
+{
+"node": "43.0",
+"items": [
+[
+"branch:34-43:1",
+"line"
+]
+]
+},
+{
+"node": "43.1",
+"items": [
+[
+"branch:43-44:1",
+"line"
+]
+]
+},
+{
+"node": "43.2",
+"items": [
+[
+"load:43",
+"load"
+]
+]
+}
+],
+"44": [
+{
+"node": "44.0",
+"items": [
+[
+"branch:43-44:1",
+"line"
+]
+]
+},
+{
+"node": "44.1",
+"items": [
+[
+"branch:44-45:1",
+"line"
+]
+]
+},
+{
+"node": "44.2",
+"items": [
+[
+"load:44",
+"load"
+]
+]
+},
+{
+"node": "44.3",
+"items": [
+[
+"shunt:44:4",
+"shunt"
+]
+]
+}
+],
+"45": [
+{
+"node": "45.0",
+"items": [
+[
+"branch:44-45:1",
+"line"
+]
+]
+},
+{
+"node": "45.1",
+"items": [
+[
+"branch:45-46:1",
+"line"
+]
+]
+},
+{
+"node": "45.2",
+"items": [
+[
+"branch:45-49:1",
+"line"
+]
+]
+},
+{
+"node": "45.3",
+"items": [
+[
+"load:45",
+"load"
+]
+]
+},
+{
+"node": "45.4",
+"items": [
+[
+"shunt:45:5",
+"shunt"
+]
+]
+}
+],
+"46": [
+{
+"node": "46.0",
+"items": [
+[
+"branch:45-46:1",
+"line"
+]
+]
+},
+{
+"node": "46.1",
+"items": [
+[
+"branch:46-47:1",
+"line"
+]
+]
+},
+{
+"node": "46.2",
+"items": [
+[
+"branch:46-48:1",
+"line"
+]
+]
+},
+{
+"node": "46.3",
+"items": [
+[
+"load:46",
+"load"
+]
+]
+},
+{
+"node": "46.4",
+"items": [
+[
+"machine:46:1",
+"generator"
+]
+]
+},
+{
+"node": "46.5",
+"items": [
+[
+"shunt:46:6",
+"shunt"
+]
+]
+}
+],
+"47": [
+{
+"node": "47.0",
+"items": [
+[
+"branch:46-47:1",
+"line"
+]
+]
+},
+{
+"node": "47.1",
+"items": [
+[
+"branch:47-49:1",
+"line"
+]
+]
+},
+{
+"node": "47.2",
+"items": [
+[
+"branch:47-69:1",
+"line"
+]
+]
+},
+{
+"node": "47.3",
+"items": [
+[
+"load:47",
+"load"
+]
+]
+}
+],
+"48": [
+{
+"node": "48.0",
+"items": [
+[
+"branch:46-48:1",
+"line"
+]
+]
+},
+{
+"node": "48.1",
+"items": [
+[
+"branch:48-49:1",
+"line"
+]
+]
+},
+{
+"node": "48.2",
+"items": [
+[
+"load:48",
+"load"
+]
+]
+},
+{
+"node": "48.3",
+"items": [
+[
+"shunt:48:7",
+"shunt"
+]
+]
+}
+],
+"49": [
+{
+"node": "49.0",
+"items": [
+[
+"branch:42-49:1",
+"line"
+]
+]
+},
+{
+"node": "49.1",
+"items": [
+[
+"branch:42-49:2",
+"line"
+]
+]
+},
+{
+"node": "49.2",
+"items": [
+[
+"branch:45-49:1",
+"line"
+]
+]
+},
+{
+"node": "49.3",
+"items": [
+[
+"branch:47-49:1",
+"line"
+]
+]
+},
+{
+"node": "49.4",
+"items": [
+[
+"branch:48-49:1",
+"line"
+]
+]
+},
+{
+"node": "49.5",
+"items": [
+[
+"branch:49-50:1",
+"line"
+]
+]
+},
+{
+"node": "49.6",
+"items": [
+[
+"branch:49-51:1",
+"line"
+]
+]
+},
+{
+"node": "49.7",
+"items": [
+[
+"branch:49-54:1",
+"line"
+]
+]
+},
+{
+"node": "49.8",
+"items": [
+[
+"branch:49-54:2",
+"line"
+]
+]
+},
+{
+"node": "49.9",
+"items": [
+[
+"branch:49-66:1",
+"line"
+]
+]
+},
+{
+"node": "49.10",
+"items": [
+[
+"branch:49-66:2",
+"line"
+]
+]
+},
+{
+"node": "49.11",
+"items": [
+[
+"branch:49-69:1",
+"line"
+]
+]
+},
+{
+"node": "49.12",
+"items": [
+[
+"load:49",
+"load"
+]
+]
+},
+{
+"node": "49.13",
+"items": [
+[
+"machine:49:1",
+"generator"
+]
+]
+}
+],
+"50": [
+{
+"node": "50.0",
+"items": [
+[
+"branch:49-50:1",
+"line"
+]
+]
+},
+{
+"node": "50.1",
+"items": [
+[
+"branch:50-57:1",
+"line"
+]
+]
+},
+{
+"node": "50.2",
+"items": [
+[
+"load:50",
+"load"
+]
+]
+}
+],
+"51": [
+{
+"node": "51.0",
+"items": [
+[
+"branch:49-51:1",
+"line"
+]
+]
+},
+{
+"node": "51.1",
+"items": [
+[
+"branch:51-52:1",
+"line"
+]
+]
+},
+{
+"node": "51.2",
+"items": [
+[
+"branch:51-58:1",
+"line"
+]
+]
+},
+{
+"node": "51.3",
+"items": [
+[
+"load:51",
+"load"
+]
+]
+}
+],
+"52": [
+{
+"node": "52.0",
+"items": [
+[
+"branch:51-52:1",
+"line"
+]
+]
+},
+{
+"node": "52.1",
+"items": [
+[
+"branch:52-53:1",
+"line"
+]
+]
+},
+{
+"node": "52.2",
+"items": [
+[
+"load:52",
+"load"
+]
+]
+}
+],
+"53": [
+{
+"node": "53.0",
+"items": [
+[
+"branch:52-53:1",
+"line"
+]
+]
+},
+{
+"node": "53.1",
+"items": [
+[
+"branch:53-54:1",
+"line"
+]
+]
+},
+{
+"node": "53.2",
+"items": [
+[
+"load:53",
+"load"
+]
+]
+}
+],
+"54": [
+{
+"node": "54.0",
+"items": [
+[
+"branch:49-54:1",
+"line"
+]
+]
+},
+{
+"node": "54.1",
+"items": [
+[
+"branch:49-54:2",
+"line"
+]
+]
+},
+{
+"node": "54.2",
+"items": [
+[
+"branch:53-54:1",
+"line"
+]
+]
+},
+{
+"node": "54.3",
+"items": [
+[
+"branch:54-55:1",
+"line"
+]
+]
+},
+{
+"node": "54.4",
+"items": [
+[
+"branch:54-56:1",
+"line"
+]
+]
+},
+{
+"node": "54.5",
+"items": [
+[
+"branch:54-59:1",
+"line"
+]
+]
+},
+{
+"node": "54.6",
+"items": [
+[
+"load:54",
+"load"
+]
+]
+},
+{
+"node": "54.7",
+"items": [
+[
+"machine:54:1",
+"generator"
+]
+]
+}
+],
+"55": [
+{
+"node": "55.0",
+"items": [
+[
+"branch:54-55:1",
+"line"
+]
+]
+},
+{
+"node": "55.1",
+"items": [
+[
+"branch:55-56:1",
+"line"
+]
+]
+},
+{
+"node": "55.2",
+"items": [
+[
+"branch:55-59:1",
+"line"
+]
+]
+},
+{
+"node": "55.3",
+"items": [
+[
+"load:55",
+"load"
+]
+]
+},
+{
+"node": "55.4",
+"items": [
+[
+"machine:55:1",
+"generator"
+]
+]
+}
+],
+"56": [
+{
+"node": "56.0",
+"items": [
+[
+"branch:54-56:1",
+"line"
+]
+]
+},
+{
+"node": "56.1",
+"items": [
+[
+"branch:55-56:1",
+"line"
+]
+]
+},
+{
+"node": "56.2",
+"items": [
+[
+"branch:56-57:1",
+"line"
+]
+]
+},
+{
+"node": "56.3",
+"items": [
+[
+"branch:56-58:1",
+"line"
+]
+]
+},
+{
+"node": "56.4",
+"items": [
+[
+"branch:56-59:1",
+"line"
+]
+]
+},
+{
+"node": "56.5",
+"items": [
+[
+"branch:56-59:2",
+"line"
+]
+]
+},
+{
+"node": "56.6",
+"items": [
+[
+"load:56",
+"load"
+]
+]
+},
+{
+"node": "56.7",
+"items": [
+[
+"machine:56:1",
+"generator"
+]
+]
+}
+],
+"57": [
+{
+"node": "57.0",
+"items": [
+[
+"branch:50-57:1",
+"line"
+]
+]
+},
+{
+"node": "57.1",
+"items": [
+[
+"branch:56-57:1",
+"line"
+]
+]
+},
+{
+"node": "57.2",
+"items": [
+[
+"load:57",
+"load"
+]
+]
+}
+],
+"58": [
+{
+"node": "58.0",
+"items": [
+[
+"branch:51-58:1",
+"line"
+]
+]
+},
+{
+"node": "58.1",
+"items": [
+[
+"branch:56-58:1",
+"line"
+]
+]
+},
+{
+"node": "58.2",
+"items": [
+[
+"load:58",
+"load"
+]
+]
+}
+],
+"59": [
+{
+"node": "59.0",
+"items": [
+[
+"branch:54-59:1",
+"line"
+]
+]
+},
+{
+"node": "59.1",
+"items": [
+[
+"branch:55-59:1",
+"line"
+]
+]
+},
+{
+"node": "59.2",
+"items": [
+[
+"branch:56-59:1",
+"line"
+]
+]
+},
+{
+"node": "59.3",
+"items": [
+[
+"branch:56-59:2",
+"line"
+]
+]
+},
+{
+"node": "59.4",
+"items": [
+[
+"branch:59-60:1",
+"line"
+]
+]
+},
+{
+"node": "59.5",
+"items": [
+[
+"branch:59-61:1",
+"line"
+]
+]
+},
+{
+"node": "59.6",
+"items": [
+[
+"load:59",
+"load"
+]
+]
+},
+{
+"node": "59.7",
+"items": [
+[
+"machine:59:1",
+"generator"
+]
+]
+},
+{
+"node": "59.8",
+"items": [
+[
+"transformer:63-59:1",
+"transformer"
+]
+]
+}
+],
+"60": [
+{
+"node": "60.0",
+"items": [
+[
+"branch:59-60:1",
+"line"
+]
+]
+},
+{
+"node": "60.1",
+"items": [
+[
+"branch:60-61:1",
+"line"
+]
+]
+},
+{
+"node": "60.2",
+"items": [
+[
+"branch:60-62:1",
+"line"
+]
+]
+},
+{
+"node": "60.3",
+"items": [
+[
+"load:60",
+"load"
+]
+]
+}
+],
+"61": [
+{
+"node": "61.0",
+"items": [
+[
+"branch:59-61:1",
+"line"
+]
+]
+},
+{
+"node": "61.1",
+"items": [
+[
+"branch:60-61:1",
+"line"
+]
+]
+},
+{
+"node": "61.2",
+"items": [
+[
+"branch:61-62:1",
+"line"
+]
+]
+},
+{
+"node": "61.3",
+"items": [
+[
+"machine:61:1",
+"generator"
+]
+]
+},
+{
+"node": "61.4",
+"items": [
+[
+"transformer:64-61:1",
+"transformer"
+]
+]
+}
+],
+"62": [
+{
+"node": "62.0",
+"items": [
+[
+"branch:60-62:1",
+"line"
+]
+]
+},
+{
+"node": "62.1",
+"items": [
+[
+"branch:61-62:1",
+"line"
+]
+]
+},
+{
+"node": "62.2",
+"items": [
+[
+"branch:62-66:1",
+"line"
+]
+]
+},
+{
+"node": "62.3",
+"items": [
+[
+"branch:62-67:1",
+"line"
+]
+]
+},
+{
+"node": "62.4",
+"items": [
+[
+"load:62",
+"load"
+]
+]
+},
+{
+"node": "62.5",
+"items": [
+[
+"machine:62:1",
+"generator"
+]
+]
+}
+],
+"63": [
+{
+"node": "63.0",
+"items": [
+[
+"branch:63-64:1",
+"line"
+]
+]
+},
+{
+"node": "63.1",
+"items": [
+[
+"transformer:63-59:1",
+"transformer"
+]
+]
+}
+],
+"64": [
+{
+"node": "64.0",
+"items": [
+[
+"branch:63-64:1",
+"line"
+]
+]
+},
+{
+"node": "64.1",
+"items": [
+[
+"branch:64-65:1",
+"line"
+]
+]
+},
+{
+"node": "64.2",
+"items": [
+[
+"transformer:64-61:1",
+"transformer"
+]
+]
+}
+],
+"65": [
+{
+"node": "65.0",
+"items": [
+[
+"branch:38-65:1",
+"line"
+]
+]
+},
+{
+"node": "65.1",
+"items": [
+[
+"branch:64-65:1",
+"line"
+]
+]
+},
+{
+"node": "65.2",
+"items": [
+[
+"machine:65:1",
+"generator"
+]
+]
+},
+{
+"node": "65.3",
+"items": [
+[
+"transformer:65-66:1",
+"transformer"
+]
+]
+},
+{
+"node": "65.4",
+"items": [
+[
+"transformer:65-68:1",
+"transformer"
+]
+]
+}
+],
+"66": [
+{
+"node": "66.0",
+"items": [
+[
+"branch:49-66:1",
+"line"
+]
+]
+},
+{
+"node": "66.1",
+"items": [
+[
+"branch:49-66:2",
+"line"
+]
+]
+},
+{
+"node": "66.2",
+"items": [
+[
+"branch:62-66:1",
+"line"
+]
+]
+},
+{
+"node": "66.3",
+"items": [
+[
+"branch:66-67:1",
+"line"
+]
+]
+},
+{
+"node": "66.4",
+"items": [
+[
+"load:66",
+"load"
+]
+]
+},
+{
+"node": "66.5",
+"items": [
+[
+"machine:66:1",
+"generator"
+]
+]
+},
+{
+"node": "66.6",
+"items": [
+[
+"transformer:65-66:1",
+"transformer"
+]
+]
+}
+],
+"67": [
+{
+"node": "67.0",
+"items": [
+[
+"branch:62-67:1",
+"line"
+]
+]
+},
+{
+"node": "67.1",
+"items": [
+[
+"branch:66-67:1",
+"line"
+]
+]
+},
+{
+"node": "67.2",
+"items": [
+[
+"load:67",
+"load"
+]
+]
+}
+],
+"68": [
+{
+"node": "68.0",
+"items": [
+[
+"transformer:116-68:1",
+"transformer"
+]
+]
+},
+{
+"node": "68.1",
+"items": [
+[
+"transformer:65-68:1",
+"transformer"
+]
+]
+},
+{
+"node": "68.2",
+"items": [
+[
+"transformer:68-69:1",
+"transformer"
+]
+]
+},
+{
+"node": "68.3",
+"items": [
+[
+"transformer:81-68:1",
+"transformer"
+]
+]
+}
+],
+"69": [
+{
+"node": "69.0",
+"items": [
+[
+"branch:47-69:1",
+"line"
+]
+]
+},
+{
+"node": "69.1",
+"items": [
+[
+"branch:49-69:1",
+"line"
+]
+]
+},
+{
+"node": "69.2",
+"items": [
+[
+"branch:69-70:1",
+"line"
+]
+]
+},
+{
+"node": "69.3",
+"items": [
+[
+"branch:69-75:1",
+"line"
+]
+]
+},
+{
+"node": "69.4",
+"items": [
+[
+"branch:69-77:1",
+"line"
+]
+]
+},
+{
+"node": "69.5",
+"items": [
+[
+"slack:69",
+"generator"
+]
+]
+},
+{
+"node": "69.6",
+"items": [
+[
+"transformer:68-69:1",
+"transformer"
+]
+]
+}
+],
+"70": [
+{
+"node": "70.0",
+"items": [
+[
+"branch:24-70:1",
+"line"
+]
+]
+},
+{
+"node": "70.1",
+"items": [
+[
+"branch:69-70:1",
+"line"
+]
+]
+},
+{
+"node": "70.2",
+"items": [
+[
+"branch:70-71:1",
+"line"
+]
+]
+},
+{
+"node": "70.3",
+"items": [
+[
+"branch:70-74:1",
+"line"
+]
+]
+},
+{
+"node": "70.4",
+"items": [
+[
+"branch:70-75:1",
+"line"
+]
+]
+},
+{
+"node": "70.5",
+"items": [
+[
+"load:70",
+"load"
+]
+]
+},
+{
+"node": "70.6",
+"items": [
+[
+"machine:70:1",
+"generator"
+]
+]
+}
+],
+"71": [
+{
+"node": "71.0",
+"items": [
+[
+"branch:70-71:1",
+"line"
+]
+]
+},
+{
+"node": "71.1",
+"items": [
+[
+"branch:71-72:1",
+"line"
+]
+]
+},
+{
+"node": "71.2",
+"items": [
+[
+"branch:71-73:1",
+"line"
+]
+]
+}
+],
+"72": [
+{
+"node": "72.0",
+"items": [
+[
+"branch:24-72:1",
+"line"
+]
+]
+},
+{
+"node": "72.1",
+"items": [
+[
+"branch:71-72:1",
+"line"
+]
+]
+},
+{
+"node": "72.2",
+"items": [
+[
+"load:72",
+"load"
+]
+]
+},
+{
+"node": "72.3",
+"items": [
+[
+"machine:72:1",
+"generator"
+]
+]
+}
+],
+"73": [
+{
+"node": "73.0",
+"items": [
+[
+"branch:71-73:1",
+"line"
+]
+]
+},
+{
+"node": "73.1",
+"items": [
+[
+"load:73",
+"load"
+]
+]
+},
+{
+"node": "73.2",
+"items": [
+[
+"machine:73:1",
+"generator"
+]
+]
+}
+],
+"74": [
+{
+"node": "74.0",
+"items": [
+[
+"branch:70-74:1",
+"line"
+]
+]
+},
+{
+"node": "74.1",
+"items": [
+[
+"branch:74-75:1",
+"line"
+]
+]
+},
+{
+"node": "74.2",
+"items": [
+[
+"load:74",
+"load"
+]
+]
+},
+{
+"node": "74.3",
+"items": [
+[
+"machine:74:1",
+"generator"
+]
+]
+},
+{
+"node": "74.4",
+"items": [
+[
+"shunt:74:8",
+"shunt"
+]
+]
+}
+],
+"75": [
+{
+"node": "75.0",
+"items": [
+[
+"branch:69-75:1",
+"line"
+]
+]
+},
+{
+"node": "75.1",
+"items": [
+[
+"branch:70-75:1",
+"line"
+]
+]
+},
+{
+"node": "75.2",
+"items": [
+[
+"branch:74-75:1",
+"line"
+]
+]
+},
+{
+"node": "75.3",
+"items": [
+[
+"branch:75-118:1",
+"line"
+]
+]
+},
+{
+"node": "75.4",
+"items": [
+[
+"branch:75-77:1",
+"line"
+]
+]
+},
+{
+"node": "75.5",
+"items": [
+[
+"load:75",
+"load"
+]
+]
+}
+],
+"76": [
+{
+"node": "76.0",
+"items": [
+[
+"branch:76-118:1",
+"line"
+]
+]
+},
+{
+"node": "76.1",
+"items": [
+[
+"branch:76-77:1",
+"line"
+]
+]
+},
+{
+"node": "76.2",
+"items": [
+[
+"load:76",
+"load"
+]
+]
+},
+{
+"node": "76.3",
+"items": [
+[
+"machine:76:1",
+"generator"
+]
+]
+}
+],
+"77": [
+{
+"node": "77.0",
+"items": [
+[
+"branch:69-77:1",
+"line"
+]
+]
+},
+{
+"node": "77.1",
+"items": [
+[
+"branch:75-77:1",
+"line"
+]
+]
+},
+{
+"node": "77.2",
+"items": [
+[
+"branch:76-77:1",
+"line"
+]
+]
+},
+{
+"node": "77.3",
+"items": [
+[
+"branch:77-78:1",
+"line"
+]
+]
+},
+{
+"node": "77.4",
+"items": [
+[
+"branch:77-80:1",
+"line"
+]
+]
+},
+{
+"node": "77.5",
+"items": [
+[
+"branch:77-80:2",
+"line"
+]
+]
+},
+{
+"node": "77.6",
+"items": [
+[
+"branch:77-82:1",
+"line"
+]
+]
+},
+{
+"node": "77.7",
+"items": [
+[
+"load:77",
+"load"
+]
+]
+},
+{
+"node": "77.8",
+"items": [
+[
+"machine:77:1",
+"generator"
+]
+]
+}
+],
+"78": [
+{
+"node": "78.0",
+"items": [
+[
+"branch:77-78:1",
+"line"
+]
+]
+},
+{
+"node": "78.1",
+"items": [
+[
+"branch:78-79:1",
+"line"
+]
+]
+},
+{
+"node": "78.2",
+"items": [
+[
+"load:78",
+"load"
+]
+]
+}
+],
+"79": [
+{
+"node": "79.0",
+"items": [
+[
+"branch:78-79:1",
+"line"
+]
+]
+},
+{
+"node": "79.1",
+"items": [
+[
+"branch:79-80:1",
+"line"
+]
+]
+},
+{
+"node": "79.2",
+"items": [
+[
+"load:79",
+"load"
+]
+]
+},
+{
+"node": "79.3",
+"items": [
+[
+"shunt:79:9",
+"shunt"
+]
+]
+}
+],
+"80": [
+{
+"node": "80.0",
+"items": [
+[
+"branch:77-80:1",
+"line"
+]
+]
+},
+{
+"node": "80.1",
+"items": [
+[
+"branch:77-80:2",
+"line"
+]
+]
+},
+{
+"node": "80.2",
+"items": [
+[
+"branch:79-80:1",
+"line"
+]
+]
+},
+{
+"node": "80.3",
+"items": [
+[
+"branch:80-96:1",
+"line"
+]
+]
+},
+{
+"node": "80.4",
+"items": [
+[
+"branch:80-97:1",
+"line"
+]
+]
+},
+{
+"node": "80.5",
+"items": [
+[
+"branch:80-98:1",
+"line"
+]
+]
+},
+{
+"node": "80.6",
+"items": [
+[
+"branch:80-99:1",
+"line"
+]
+]
+},
+{
+"node": "80.7",
+"items": [
+[
+"load:80",
+"load"
+]
+]
+},
+{
+"node": "80.8",
+"items": [
+[
+"machine:80:1",
+"generator"
+]
+]
+},
+{
+"node": "80.9",
+"items": [
+[
+"transformer:81-80:1",
+"transformer"
+]
+]
+}
+],
+"81": [
+{
+"node": "81.0",
+"items": [
+[
+"transformer:81-68:1",
+"transformer"
+]
+]
+},
+{
+"node": "81.1",
+"items": [
+[
+"transformer:81-80:1",
+"transformer"
+]
+]
+}
+],
+"82": [
+{
+"node": "82.0",
+"items": [
+[
+"branch:77-82:1",
+"line"
+]
+]
+},
+{
+"node": "82.1",
+"items": [
+[
+"branch:82-83:1",
+"line"
+]
+]
+},
+{
+"node": "82.2",
+"items": [
+[
+"branch:82-96:1",
+"line"
+]
+]
+},
+{
+"node": "82.3",
+"items": [
+[
+"load:82",
+"load"
+]
+]
+},
+{
+"node": "82.4",
+"items": [
+[
+"shunt:82:10",
+"shunt"
+]
+]
+}
+],
+"83": [
+{
+"node": "83.0",
+"items": [
+[
+"branch:82-83:1",
+"line"
+]
+]
+},
+{
+"node": "83.1",
+"items": [
+[
+"branch:83-84:1",
+"line"
+]
+]
+},
+{
+"node": "83.2",
+"items": [
+[
+"branch:83-85:1",
+"line"
+]
+]
+},
+{
+"node": "83.3",
+"items": [
+[
+"load:83",
+"load"
+]
+]
+},
+{
+"node": "83.4",
+"items": [
+[
+"shunt:83:11",
+"shunt"
+]
+]
+}
+],
+"84": [
+{
+"node": "84.0",
+"items": [
+[
+"branch:83-84:1",
+"line"
+]
+]
+},
+{
+"node": "84.1",
+"items": [
+[
+"branch:84-85:1",
+"line"
+]
+]
+},
+{
+"node": "84.2",
+"items": [
+[
+"load:84",
+"load"
+]
+]
+}
+],
+"85": [
+{
+"node": "85.0",
+"items": [
+[
+"branch:83-85:1",
+"line"
+]
+]
+},
+{
+"node": "85.1",
+"items": [
+[
+"branch:84-85:1",
+"line"
+]
+]
+},
+{
+"node": "85.2",
+"items": [
+[
+"branch:85-86:1",
+"line"
+]
+]
+},
+{
+"node": "85.3",
+"items": [
+[
+"branch:85-88:1",
+"line"
+]
+]
+},
+{
+"node": "85.4",
+"items": [
+[
+"branch:85-89:1",
+"line"
+]
+]
+},
+{
+"node": "85.5",
+"items": [
+[
+"load:85",
+"load"
+]
+]
+},
+{
+"node": "85.6",
+"items": [
+[
+"machine:85:1",
+"generator"
+]
+]
+}
+],
+"86": [
+{
+"node": "86.0",
+"items": [
+[
+"branch:85-86:1",
+"line"
+]
+]
+},
+{
+"node": "86.1",
+"items": [
+[
+"load:86",
+"load"
+]
+]
+},
+{
+"node": "86.2",
+"items": [
+[
+"transformer:87-86:1",
+"transformer"
+]
+]
+}
+],
+"87": [
+{
+"node": "87.0",
+"items": [
+[
+"machine:87:1",
+"generator"
+]
+]
+},
+{
+"node": "87.1",
+"items": [
+[
+"transformer:87-86:1",
+"transformer"
+]
+]
+}
+],
+"88": [
+{
+"node": "88.0",
+"items": [
+[
+"branch:85-88:1",
+"line"
+]
+]
+},
+{
+"node": "88.1",
+"items": [
+[
+"branch:88-89:1",
+"line"
+]
+]
+},
+{
+"node": "88.2",
+"items": [
+[
+"load:88",
+"load"
+]
+]
+}
+],
+"89": [
+{
+"node": "89.0",
+"items": [
+[
+"branch:85-89:1",
+"line"
+]
+]
+},
+{
+"node": "89.1",
+"items": [
+[
+"branch:88-89:1",
+"line"
+]
+]
+},
+{
+"node": "89.2",
+"items": [
+[
+"branch:89-90:1",
+"line"
+]
+]
+},
+{
+"node": "89.3",
+"items": [
+[
+"branch:89-90:2",
+"line"
+]
+]
+},
+{
+"node": "89.4",
+"items": [
+[
+"branch:89-92:1",
+"line"
+]
+]
+},
+{
+"node": "89.5",
+"items": [
+[
+"branch:89-92:2",
+"line"
+]
+]
+},
+{
+"node": "89.6",
+"items": [
+[
+"machine:89:1",
+"generator"
+]
+]
+}
+],
+"90": [
+{
+"node": "90.0",
+"items": [
+[
+"branch:89-90:1",
+"line"
+]
+]
+},
+{
+"node": "90.1",
+"items": [
+[
+"branch:89-90:2",
+"line"
+]
+]
+},
+{
+"node": "90.2",
+"items": [
+[
+"branch:90-91:1",
+"line"
+]
+]
+},
+{
+"node": "90.3",
+"items": [
+[
+"load:90",
+"load"
+]
+]
+},
+{
+"node": "90.4",
+"items": [
+[
+"machine:90:1",
+"generator"
+]
+]
+}
+],
+"91": [
+{
+"node": "91.0",
+"items": [
+[
+"branch:90-91:1",
+"line"
+]
+]
+},
+{
+"node": "91.1",
+"items": [
+[
+"branch:91-92:1",
+"line"
+]
+]
+},
+{
+"node": "91.2",
+"items": [
+[
+"load:91",
+"load"
+]
+]
+},
+{
+"node": "91.3",
+"items": [
+[
+"machine:91:1",
+"generator"
+]
+]
+}
+],
+"92": [
+{
+"node": "92.0",
+"items": [
+[
+"branch:89-92:1",
+"line"
+]
+]
+},
+{
+"node": "92.1",
+"items": [
+[
+"branch:89-92:2",
+"line"
+]
+]
+},
+{
+"node": "92.2",
+"items": [
+[
+"branch:91-92:1",
+"line"
+]
+]
+},
+{
+"node": "92.3",
+"items": [
+[
+"branch:92-100:1",
+"line"
+]
+]
+},
+{
+"node": "92.4",
+"items": [
+[
+"branch:92-102:1",
+"line"
+]
+]
+},
+{
+"node": "92.5",
+"items": [
+[
+"branch:92-93:1",
+"line"
+]
+]
+},
+{
+"node": "92.6",
+"items": [
+[
+"branch:92-94:1",
+"line"
+]
+]
+},
+{
+"node": "92.7",
+"items": [
+[
+"load:92",
+"load"
+]
+]
+},
+{
+"node": "92.8",
+"items": [
+[
+"machine:92:1",
+"generator"
+]
+]
+}
+],
+"93": [
+{
+"node": "93.0",
+"items": [
+[
+"branch:92-93:1",
+"line"
+]
+]
+},
+{
+"node": "93.1",
+"items": [
+[
+"branch:93-94:1",
+"line"
+]
+]
+},
+{
+"node": "93.2",
+"items": [
+[
+"load:93",
+"load"
+]
+]
+}
+],
+"94": [
+{
+"node": "94.0",
+"items": [
+[
+"branch:92-94:1",
+"line"
+]
+]
+},
+{
+"node": "94.1",
+"items": [
+[
+"branch:93-94:1",
+"line"
+]
+]
+},
+{
+"node": "94.2",
+"items": [
+[
+"branch:94-100:1",
+"line"
+]
+]
+},
+{
+"node": "94.3",
+"items": [
+[
+"branch:94-95:1",
+"line"
+]
+]
+},
+{
+"node": "94.4",
+"items": [
+[
+"branch:94-96:1",
+"line"
+]
+]
+},
+{
+"node": "94.5",
+"items": [
+[
+"load:94",
+"load"
+]
+]
+}
+],
+"95": [
+{
+"node": "95.0",
+"items": [
+[
+"branch:94-95:1",
+"line"
+]
+]
+},
+{
+"node": "95.1",
+"items": [
+[
+"branch:95-96:1",
+"line"
+]
+]
+},
+{
+"node": "95.2",
+"items": [
+[
+"load:95",
+"load"
+]
+]
+}
+],
+"96": [
+{
+"node": "96.0",
+"items": [
+[
+"branch:80-96:1",
+"line"
+]
+]
+},
+{
+"node": "96.1",
+"items": [
+[
+"branch:82-96:1",
+"line"
+]
+]
+},
+{
+"node": "96.2",
+"items": [
+[
+"branch:94-96:1",
+"line"
+]
+]
+},
+{
+"node": "96.3",
+"items": [
+[
+"branch:95-96:1",
+"line"
+]
+]
+},
+{
+"node": "96.4",
+"items": [
+[
+"branch:96-97:1",
+"line"
+]
+]
+},
+{
+"node": "96.5",
+"items": [
+[
+"load:96",
+"load"
+]
+]
+}
+],
+"97": [
+{
+"node": "97.0",
+"items": [
+[
+"branch:80-97:1",
+"line"
+]
+]
+},
+{
+"node": "97.1",
+"items": [
+[
+"branch:96-97:1",
+"line"
+]
+]
+},
+{
+"node": "97.2",
+"items": [
+[
+"load:97",
+"load"
+]
+]
+}
+],
+"98": [
+{
+"node": "98.0",
+"items": [
+[
+"branch:80-98:1",
+"line"
+]
+]
+},
+{
+"node": "98.1",
+"items": [
+[
+"branch:98-100:1",
+"line"
+]
+]
+},
+{
+"node": "98.2",
+"items": [
+[
+"load:98",
+"load"
+]
+]
+}
+],
+"99": [
+{
+"node": "99.0",
+"items": [
+[
+"branch:80-99:1",
+"line"
+]
+]
+},
+{
+"node": "99.1",
+"items": [
+[
+"branch:99-100:1",
+"line"
+]
+]
+},
+{
+"node": "99.2",
+"items": [
+[
+"load:99",
+"load"
+]
+]
+},
+{
+"node": "99.3",
+"items": [
+[
+"machine:99:1",
+"generator"
+]
+]
+}
+],
+"100": [
+{
+"node": "100.0",
+"items": [
+[
+"branch:100-101:1",
+"line"
+]
+]
+},
+{
+"node": "100.1",
+"items": [
+[
+"branch:100-103:1",
+"line"
+]
+]
+},
+{
+"node": "100.2",
+"items": [
+[
+"branch:100-104:1",
+"line"
+]
+]
+},
+{
+"node": "100.3",
+"items": [
+[
+"branch:100-106:1",
+"line"
+]
+]
+},
+{
+"node": "100.4",
+"items": [
+[
+"branch:92-100:1",
+"line"
+]
+]
+},
+{
+"node": "100.5",
+"items": [
+[
+"branch:94-100:1",
+"line"
+]
+]
+},
+{
+"node": "100.6",
+"items": [
+[
+"branch:98-100:1",
+"line"
+]
+]
+},
+{
+"node": "100.7",
+"items": [
+[
+"branch:99-100:1",
+"line"
+]
+]
+},
+{
+"node": "100.8",
+"items": [
+[
+"load:100",
+"load"
+]
+]
+},
+{
+"node": "100.9",
+"items": [
+[
+"machine:100:1",
+"generator"
+]
+]
+}
+],
+"101": [
+{
+"node": "101.0",
+"items": [
+[
+"branch:100-101:1",
+"line"
+]
+]
+},
+{
+"node": "101.1",
+"items": [
+[
+"branch:101-102:1",
+"line"
+]
+]
+},
+{
+"node": "101.2",
+"items": [
+[
+"load:101",
+"load"
+]
+]
+}
+],
+"102": [
+{
+"node": "102.0",
+"items": [
+[
+"branch:101-102:1",
+"line"
+]
+]
+},
+{
+"node": "102.1",
+"items": [
+[
+"branch:92-102:1",
+"line"
+]
+]
+},
+{
+"node": "102.2",
+"items": [
+[
+"load:102",
+"load"
+]
+]
+}
+],
+"103": [
+{
+"node": "103.0",
+"items": [
+[
+"branch:100-103:1",
+"line"
+]
+]
+},
+{
+"node": "103.1",
+"items": [
+[
+"branch:103-104:1",
+"line"
+]
+]
+},
+{
+"node": "103.2",
+"items": [
+[
+"branch:103-105:1",
+"line"
+]
+]
+},
+{
+"node": "103.3",
+"items": [
+[
+"branch:103-110:1",
+"line"
+]
+]
+},
+{
+"node": "103.4",
+"items": [
+[
+"load:103",
+"load"
+]
+]
+},
+{
+"node": "103.5",
+"items": [
+[
+"machine:103:1",
+"generator"
+]
+]
+}
+],
+"104": [
+{
+"node": "104.0",
+"items": [
+[
+"branch:100-104:1",
+"line"
+]
+]
+},
+{
+"node": "104.1",
+"items": [
+[
+"branch:103-104:1",
+"line"
+]
+]
+},
+{
+"node": "104.2",
+"items": [
+[
+"branch:104-105:1",
+"line"
+]
+]
+},
+{
+"node": "104.3",
+"items": [
+[
+"load:104",
+"load"
+]
+]
+},
+{
+"node": "104.4",
+"items": [
+[
+"machine:104:1",
+"generator"
+]
+]
+}
+],
+"105": [
+{
+"node": "105.0",
+"items": [
+[
+"branch:103-105:1",
+"line"
+]
+]
+},
+{
+"node": "105.1",
+"items": [
+[
+"branch:104-105:1",
+"line"
+]
+]
+},
+{
+"node": "105.2",
+"items": [
+[
+"branch:105-106:1",
+"line"
+]
+]
+},
+{
+"node": "105.3",
+"items": [
+[
+"branch:105-107:1",
+"line"
+]
+]
+},
+{
+"node": "105.4",
+"items": [
+[
+"branch:105-108:1",
+"line"
+]
+]
+},
+{
+"node": "105.5",
+"items": [
+[
+"load:105",
+"load"
+]
+]
+},
+{
+"node": "105.6",
+"items": [
+[
+"machine:105:1",
+"generator"
+]
+]
+},
+{
+"node": "105.7",
+"items": [
+[
+"shunt:105:12",
+"shunt"
+]
+]
+}
+],
+"106": [
+{
+"node": "106.0",
+"items": [
+[
+"branch:100-106:1",
+"line"
+]
+]
+},
+{
+"node": "106.1",
+"items": [
+[
+"branch:105-106:1",
+"line"
+]
+]
+},
+{
+"node": "106.2",
+"items": [
+[
+"branch:106-107:1",
+"line"
+]
+]
+},
+{
+"node": "106.3",
+"items": [
+[
+"load:106",
+"load"
+]
+]
+}
+],
+"107": [
+{
+"node": "107.0",
+"items": [
+[
+"branch:105-107:1",
+"line"
+]
+]
+},
+{
+"node": "107.1",
+"items": [
+[
+"branch:106-107:1",
+"line"
+]
+]
+},
+{
+"node": "107.2",
+"items": [
+[
+"load:107",
+"load"
+]
+]
+},
+{
+"node": "107.3",
+"items": [
+[
+"machine:107:1",
+"generator"
+]
+]
+},
+{
+"node": "107.4",
+"items": [
+[
+"shunt:107:13",
+"shunt"
+]
+]
+}
+],
+"108": [
+{
+"node": "108.0",
+"items": [
+[
+"branch:105-108:1",
+"line"
+]
+]
+},
+{
+"node": "108.1",
+"items": [
+[
+"branch:108-109:1",
+"line"
+]
+]
+},
+{
+"node": "108.2",
+"items": [
+[
+"load:108",
+"load"
+]
+]
+}
+],
+"109": [
+{
+"node": "109.0",
+"items": [
+[
+"branch:108-109:1",
+"line"
+]
+]
+},
+{
+"node": "109.1",
+"items": [
+[
+"branch:109-110:1",
+"line"
+]
+]
+},
+{
+"node": "109.2",
+"items": [
+[
+"load:109",
+"load"
+]
+]
+}
+],
+"110": [
+{
+"node": "110.0",
+"items": [
+[
+"branch:103-110:1",
+"line"
+]
+]
+},
+{
+"node": "110.1",
+"items": [
+[
+"branch:109-110:1",
+"line"
+]
+]
+},
+{
+"node": "110.2",
+"items": [
+[
+"branch:110-111:1",
+"line"
+]
+]
+},
+{
+"node": "110.3",
+"items": [
+[
+"branch:110-112:1",
+"line"
+]
+]
+},
+{
+"node": "110.4",
+"items": [
+[
+"load:110",
+"load"
+]
+]
+},
+{
+"node": "110.5",
+"items": [
+[
+"machine:110:1",
+"generator"
+]
+]
+},
+{
+"node": "110.6",
+"items": [
+[
+"shunt:110:14",
+"shunt"
+]
+]
+}
+],
+"111": [
+{
+"node": "111.0",
+"items": [
+[
+"branch:110-111:1",
+"line"
+]
+]
+},
+{
+"node": "111.1",
+"items": [
+[
+"machine:111:1",
+"generator"
+]
+]
+}
+],
+"112": [
+{
+"node": "112.0",
+"items": [
+[
+"branch:110-112:1",
+"line"
+]
+]
+},
+{
+"node": "112.1",
+"items": [
+[
+"load:112",
+"load"
+]
+]
+},
+{
+"node": "112.2",
+"items": [
+[
+"machine:112:1",
+"generator"
+]
+]
+}
+],
+"113": [
+{
+"node": "113.0",
+"items": [
+[
+"branch:17-113:1",
+"line"
+]
+]
+},
+{
+"node": "113.1",
+"items": [
+[
+"branch:32-113:1",
+"line"
+]
+]
+},
+{
+"node": "113.2",
+"items": [
+[
+"load:113",
+"load"
+]
+]
+},
+{
+"node": "113.3",
+"items": [
+[
+"machine:113:1",
+"generator"
+]
+]
+}
+],
+"114": [
+{
+"node": "114.0",
+"items": [
+[
+"branch:114-115:1",
+"line"
+]
+]
+},
+{
+"node": "114.1",
+"items": [
+[
+"branch:32-114:1",
+"line"
+]
+]
+},
+{
+"node": "114.2",
+"items": [
+[
+"load:114",
+"load"
+]
+]
+}
+],
+"115": [
+{
+"node": "115.0",
+"items": [
+[
+"branch:114-115:1",
+"line"
+]
+]
+},
+{
+"node": "115.1",
+"items": [
+[
+"branch:27-115:1",
+"line"
+]
+]
+},
+{
+"node": "115.2",
+"items": [
+[
+"load:115",
+"load"
+]
+]
+}
+],
+"116": [
+{
+"node": "116.0",
+"items": [
+[
+"load:116",
+"load"
+]
+]
+},
+{
+"node": "116.1",
+"items": [
+[
+"machine:116:1",
+"generator"
+]
+]
+},
+{
+"node": "116.2",
+"items": [
+[
+"transformer:116-68:1",
+"transformer"
+]
+]
+}
+],
+"117": [
+{
+"node": "117.0",
+"items": [
+[
+"branch:12-117:1",
+"line"
+]
+]
+},
+{
+"node": "117.1",
+"items": [
+[
+"load:117",
+"load"
+]
+]
+}
+],
+"118": [
+{
+"node": "118.0",
+"items": [
+[
+"branch:75-118:1",
+"line"
+]
+]
+},
+{
+"node": "118.1",
+"items": [
+[
+"branch:76-118:1",
+"line"
+]
+]
+},
+{
+"node": "118.2",
+"items": [
+[
+"load:118",
+"load"
+]
+]
+}
+]
+},
+"breakers": [
+{
+"id": "1:BK0",
+"a": "1.0",
+"b": "1.1"
+},
+{
+"id": "1:BK1",
+"a": "1.1",
+"b": "1.2"
+},
+{
+"id": "1:BK2",
+"a": "1.2",
+"b": "1.3"
+},
+{
+"id": "1:BK3",
+"a": "1.3",
+"b": "1.0"
+},
+{
+"id": "2:BK0",
+"a": "2.0",
+"b": "2.1"
+},
+{
+"id": "2:BK1",
+"a": "2.1",
+"b": "2.2"
+},
+{
+"id": "2:BK2",
+"a": "2.2",
+"b": "2.0"
+},
+{
+"id": "3:BK0",
+"a": "3.0",
+"b": "3.1"
+},
+{
+"id": "3:BK1",
+"a": "3.1",
+"b": "3.2"
+},
+{
+"id": "3:BK2",
+"a": "3.2",
+"b": "3.3"
+},
+{
+"id": "3:BK3",
+"a": "3.3",
+"b": "3.0"
+},
+{
+"id": "4:BK0",
+"a": "4.0",
+"b": "4.1"
+},
+{
+"id": "4:BK1",
+"a": "4.1",
+"b": "4.2"
+},
+{
+"id": "4:BK2",
+"a": "4.2",
+"b": "4.3"
+},
+{
+"id": "4:BK3",
+"a": "4.3",
+"b": "4.0"
+},
+{
+"id": "5:BK0",
+"a": "5.0",
+"b": "5.1"
+},
+{
+"id": "5:BK1",
+"a": "5.1",
+"b": "5.2"
+},
+{
+"id": "5:BK2",
+"a": "5.2",
+"b": "5.3"
+},
+{
+"id": "5:BK3",
+"a": "5.3",
+"b": "5.4"
+},
+{
+"id": "5:BK4",
+"a": "5.4",
+"b": "5.5"
+},
+{
+"id": "5:BK5",
+"a": "5.5",
+"b": "5.0"
+},
+{
+"id": "6:BK0",
+"a": "6.0",
+"b": "6.1"
+},
+{
+"id": "6:BK1",
+"a": "6.1",
+"b": "6.2"
+},
+{
+"id": "6:BK2",
+"a": "6.2",
+"b": "6.3"
+},
+{
+"id": "6:BK3",
+"a": "6.3",
+"b": "6.0"
+},
+{
+"id": "7:BK0",
+"a": "7.0",
+"b": "7.1"
+},
+{
+"id": "7:BK1",
+"a": "7.1",
+"b": "7.2"
+},
+{
+"id": "7:BK2",
+"a": "7.2",
+"b": "7.0"
+},
+{
+"id": "8:BK0",
+"a": "8.0",
+"b": "8.1"
+},
+{
+"id": "8:BK1",
+"a": "8.1",
+"b": "8.2"
+},
+{
+"id": "8:BK2",
+"a": "8.2",
+"b": "8.3"
+},
+{
+"id": "8:BK3",
+"a": "8.3",
+"b": "8.4"
+},
+{
+"id": "8:BK4",
+"a": "8.4",
+"b": "8.0"
+},
+{
+"id": "9:BK0",
+"a": "9.0",
+"b": "9.1"
+},
+{
+"id": "10:BK0",
+"a": "10.0",
+"b": "10.1"
+},
+{
+"id": "11:BK0",
+"a": "11.0",
+"b": "11.1"
+},
+{
+"id": "11:BK1",
+"a": "11.1",
+"b": "11.2"
+},
+{
+"id": "11:BK2",
+"a": "11.2",
+"b": "11.3"
+},
+{
+"id": "11:BK3",
+"a": "11.3",
+"b": "11.4"
+},
+{
+"id": "11:BK4",
+"a": "11.4",
+"b": "11.0"
+},
+{
+"id": "12:BK0",
+"a": "12.0",
+"b": "12.1"
+},
+{
+"id": "12:BK1",
+"a": "12.1",
+"b": "12.2"
+},
+{
+"id": "12:BK2",
+"a": "12.2",
+"b": "12.3"
+},
+{
+"id": "12:BK3",
+"a": "12.3",
+"b": "12.4"
+},
+{
+"id": "12:BK4",
+"a": "12.4",
+"b": "12.5"
+},
+{
+"id": "12:BK5",
+"a": "12.5",
+"b": "12.6"
+},
+{
+"id": "12:BK6",
+"a": "12.6",
+"b": "12.7"
+},
+{
+"id": "12:BK7",
+"a": "12.7",
+"b": "12.8"
+},
+{
+"id": "12:BK8",
+"a": "12.8",
+"b": "12.0"
+},
+{
+"id": "13:BK0",
+"a": "13.0",
+"b": "13.1"
+},
+{
+"id": "13:BK1",
+"a": "13.1",
+"b": "13.2"
+},
+{
+"id": "13:BK2",
+"a": "13.2",
+"b": "13.0"
+},
+{
+"id": "14:BK0",
+"a": "14.0",
+"b": "14.1"
+},
+{
+"id": "14:BK1",
+"a": "14.1",
+"b": "14.2"
+},
+{
+"id": "14:BK2",
+"a": "14.2",
+"b": "14.0"
+},
+{
+"id": "15:BK0",
+"a": "15.0",
+"b": "15.1"
+},
+{
+"id": "15:BK1",
+"a": "15.1",
+"b": "15.2"
+},
+{
+"id": "15:BK2",
+"a": "15.2",
+"b": "15.3"
+},
+{
+"id": "15:BK3",
+"a": "15.3",
+"b": "15.4"
+},
+{
+"id": "15:BK4",
+"a": "15.4",
+"b": "15.5"
+},
+{
+"id": "15:BK5",
+"a": "15.5",
+"b": "15.6"
+},
+{
+"id": "15:BK6",
+"a": "15.6",
+"b": "15.0"
+},
+{
+"id": "16:BK0",
+"a": "16.0",
+"b": "16.1"
+},
+{
+"id": "16:BK1",
+"a": "16.1",
+"b": "16.2"
+},
+{
+"id": "16:BK2",
+"a": "16.2",
+"b": "16.0"
+},
+{
+"id": "17:BK0",
+"a": "17.0",
+"b": "17.1"
+},
+{
+"id": "17:BK1",
+"a": "17.1",
+"b": "17.2"
+},
+{
+"id": "17:BK2",
+"a": "17.2",
+"b": "17.3"
+},
+{
+"id": "17:BK3",
+"a": "17.3",
+"b": "17.4"
+},
+{
+"id": "17:BK4",
+"a": "17.4",
+"b": "17.5"
+},
+{
+"id": "17:BK5",
+"a": "17.5",
+"b": "17.6"
+},
+{
+"id": "17:BK6",
+"a": "17.6",
+"b": "17.0"
+},
+{
+"id": "18:BK0",
+"a": "18.0",
+"b": "18.1"
+},
+{
+"id": "18:BK1",
+"a": "18.1",
+"b": "18.2"
+},
+{
+"id": "18:BK2",
+"a": "18.2",
+"b": "18.3"
+},
+{
+"id": "18:BK3",
+"a": "18.3",
+"b": "18.0"
+},
+{
+"id": "19:BK0",
+"a": "19.0",
+"b": "19.1"
+},
+{
+"id": "19:BK1",
+"a": "19.1",
+"b": "19.2"
+},
+{
+"id": "19:BK2",
+"a": "19.2",
+"b": "19.3"
+},
+{
+"id": "19:BK3",
+"a": "19.3",
+"b": "19.4"
+},
+{
+"id": "19:BK4",
+"a": "19.4",
+"b": "19.5"
+},
+{
+"id": "19:BK5",
+"a": "19.5",
+"b": "19.0"
+},
+{
+"id": "20:BK0",
+"a": "20.0",
+"b": "20.1"
+},
+{
+"id": "20:BK1",
+"a": "20.1",
+"b": "20.2"
+},
+{
+"id": "20:BK2",
+"a": "20.2",
+"b": "20.0"
+},
+{
+"id": "21:BK0",
+"a": "21.0",
+"b": "21.1"
+},
+{
+"id": "21:BK1",
+"a": "21.1",
+"b": "21.2"
+},
+{
+"id": "21:BK2",
+"a": "21.2",
+"b": "21.0"
+},
+{
+"id": "22:BK0",
+"a": "22.0",
+"b": "22.1"
+},
+{
+"id": "22:BK1",
+"a": "22.1",
+"b": "22.2"
+},
+{
+"id": "22:BK2",
+"a": "22.2",
+"b": "22.0"
+},
+{
+"id": "23:BK0",
+"a": "23.0",
+"b": "23.1"
+},
+{
+"id": "23:BK1",
+"a": "23.1",
+"b": "23.2"
+},
+{
+"id": "23:BK2",
+"a": "23.2",
+"b": "23.3"
+},
+{
+"id": "23:BK3",
+"a": "23.3",
+"b": "23.4"
+},
+{
+"id": "23:BK4",
+"a": "23.4",
+"b": "23.0"
+},
+{
+"id": "24:BK0",
+"a": "24.0",
+"b": "24.1"
+},
+{
+"id": "24:BK1",
+"a": "24.1",
+"b": "24.2"
+},
+{
+"id": "24:BK2",
+"a": "24.2",
+"b": "24.3"
+},
+{
+"id": "24:BK3",
+"a": "24.3",
+"b": "24.4"
+},
+{
+"id": "24:BK4",
+"a": "24.4",
+"b": "24.0"
+},
+{
+"id": "25:BK0",
+"a": "25.0",
+"b": "25.1"
+},
+{
+"id": "25:BK1",
+"a": "25.1",
+"b": "25.2"
+},
+{
+"id": "25:BK2",
+"a": "25.2",
+"b": "25.3"
+},
+{
+"id": "25:BK3",
+"a": "25.3",
+"b": "25.0"
+},
+{
+"id": "26:BK0",
+"a": "26.0",
+"b": "26.1"
+},
+{
+"id": "26:BK1",
+"a": "26.1",
+"b": "26.2"
+},
+{
+"id": "26:BK2",
+"a": "26.2",
+"b": "26.0"
+},
+{
+"id": "27:BK0",
+"a": "27.0",
+"b": "27.1"
+},
+{
+"id": "27:BK1",
+"a": "27.1",
+"b": "27.2"
+},
+{
+"id": "27:BK2",
+"a": "27.2",
+"b": "27.3"
+},
+{
+"id": "27:BK3",
+"a": "27.3",
+"b": "27.4"
+},
+{
+"id": "27:BK4",
+"a": "27.4",
+"b": "27.5"
+},
+{
+"id": "27:BK5",
+"a": "27.5",
+"b": "27.0"
+},
+{
+"id": "28:BK0",
+"a": "28.0",
+"b": "28.1"
+},
+{
+"id": "28:BK1",
+"a": "28.1",
+"b": "28.2"
+},
+{
+"id": "28:BK2",
+"a": "28.2",
+"b": "28.0"
+},
+{
+"id": "29:BK0",
+"a": "29.0",
+"b": "29.1"
+},
+{
+"id": "29:BK1",
+"a": "29.1",
+"b": "29.2"
+},
+{
+"id": "29:BK2",
+"a": "29.2",
+"b": "29.0"
+},
+{
+"id": "30:BK0",
+"a": "30.0",
+"b": "30.1"
+},
+{
+"id": "30:BK1",
+"a": "30.1",
+"b": "30.2"
+},
+{
+"id": "30:BK2",
+"a": "30.2",
+"b": "30.3"
+},
+{
+"id": "30:BK3",
+"a": "30.3",
+"b": "30.0"
+},
+{
+"id": "31:BK0",
+"a": "31.0",
+"b": "31.1"
+},
+{
+"id": "31:BK1",
+"a": "31.1",
+"b": "31.2"
+},
+{
+"id": "31:BK2",
+"a": "31.2",
+"b": "31.3"
+},
+{
+"id": "31:BK3",
+"a": "31.3",
+"b": "31.4"
+},
+{
+"id": "31:BK4",
+"a": "31.4",
+"b": "31.0"
+},
+{
+"id": "32:BK0",
+"a": "32.0",
+"b": "32.1"
+},
+{
+"id": "32:BK1",
+"a": "32.1",
+"b": "32.2"
+},
+{
+"id": "32:BK2",
+"a": "32.2",
+"b": "32.3"
+},
+{
+"id": "32:BK3",
+"a": "32.3",
+"b": "32.4"
+},
+{
+"id": "32:BK4",
+"a": "32.4",
+"b": "32.5"
+},
+{
+"id": "32:BK5",
+"a": "32.5",
+"b": "32.6"
+},
+{
+"id": "32:BK6",
+"a": "32.6",
+"b": "32.0"
+},
+{
+"id": "33:BK0",
+"a": "33.0",
+"b": "33.1"
+},
+{
+"id": "33:BK1",
+"a": "33.1",
+"b": "33.2"
+},
+{
+"id": "33:BK2",
+"a": "33.2",
+"b": "33.0"
+},
+{
+"id": "34:BK0",
+"a": "34.0",
+"b": "34.1"
+},
+{
+"id": "34:BK1",
+"a": "34.1",
+"b": "34.2"
+},
+{
+"id": "34:BK2",
+"a": "34.2",
+"b": "34.3"
+},
+{
+"id": "34:BK3",
+"a": "34.3",
+"b": "34.4"
+},
+{
+"id": "34:BK4",
+"a": "34.4",
+"b": "34.5"
+},
+{
+"id": "34:BK5",
+"a": "34.5",
+"b": "34.6"
+},
+{
+"id": "34:BK6",
+"a": "34.6",
+"b": "34.0"
+},
+{
+"id": "35:BK0",
+"a": "35.0",
+"b": "35.1"
+},
+{
+"id": "35:BK1",
+"a": "35.1",
+"b": "35.2"
+},
+{
+"id": "35:BK2",
+"a": "35.2",
+"b": "35.0"
+},
+{
+"id": "36:BK0",
+"a": "36.0",
+"b": "36.1"
+},
+{
+"id": "36:BK1",
+"a": "36.1",
+"b": "36.2"
+},
+{
+"id": "36:BK2",
+"a": "36.2",
+"b": "36.3"
+},
+{
+"id": "36:BK3",
+"a": "36.3",
+"b": "36.0"
+},
+{
+"id": "37:BK0",
+"a": "37.0",
+"b": "37.1"
+},
+{
+"id": "37:BK1",
+"a": "37.1",
+"b": "37.2"
+},
+{
+"id": "37:BK2",
+"a": "37.2",
+"b": "37.3"
+},
+{
+"id": "37:BK3",
+"a": "37.3",
+"b": "37.4"
+},
+{
+"id": "37:BK4",
+"a": "37.4",
+"b": "37.5"
+},
+{
+"id": "37:BK5",
+"a": "37.5",
+"b": "37.6"
+},
+{
+"id": "37:BK6",
+"a": "37.6",
+"b": "37.0"
+},
+{
+"id": "38:BK0",
+"a": "38.0",
+"b": "38.1"
+},
+{
+"id": "38:BK1",
+"a": "38.1",
+"b": "38.2"
+},
+{
+"id": "38:BK2",
+"a": "38.2",
+"b": "38.0"
+},
+{
+"id": "39:BK0",
+"a": "39.0",
+"b": "39.1"
+},
+{
+"id": "39:BK1",
+"a": "39.1",
+"b": "39.2"
+},
+{
+"id": "39:BK2",
+"a": "39.2",
+"b": "39.0"
+},
+{
+"id": "40:BK0",
+"a": "40.0",
+"b": "40.1"
+},
+{
+"id": "40:BK1",
+"a": "40.1",
+"b": "40.2"
+},
+{
+"id": "40:BK2",
+"a": "40.2",
+"b": "40.3"
+},
+{
+"id": "40:BK3",
+"a": "40.3",
+"b": "40.4"
+},
+{
+"id": "40:BK4",
+"a": "40.4",
+"b": "40.5"
+},
+{
+"id": "40:BK5",
+"a": "40.5",
+"b": "40.0"
+},
+{
+"id": "41:BK0",
+"a": "41.0",
+"b": "41.1"
+},
+{
+"id": "41:BK1",
+"a": "41.1",
+"b": "41.2"
+},
+{
+"id": "41:BK2",
+"a": "41.2",
+"b": "41.0"
+},
+{
+"id": "42:BK0",
+"a": "42.0",
+"b": "42.1"
+},
+{
+"id": "42:BK1",
+"a": "42.1",
+"b": "42.2"
+},
+{
+"id": "42:BK2",
+"a": "42.2",
+"b": "42.3"
+},
+{
+"id": "42:BK3",
+"a": "42.3",
+"b": "42.4"
+},
+{
+"id": "42:BK4",
+"a": "42.4",
+"b": "42.5"
+},
+{
+"id": "42:BK5",
+"a": "42.5",
+"b": "42.0"
+},
+{
+"id": "43:BK0",
+"a": "43.0",
+"b": "43.1"
+},
+{
+"id": "43:BK1",
+"a": "43.1",
+"b": "43.2"
+},
+{
+"id": "43:BK2",
+"a": "43.2",
+"b": "43.0"
+},
+{
+"id": "44:BK0",
+"a": "44.0",
+"b": "44.1"
+},
+{
+"id": "44:BK1",
+"a": "44.1",
+"b": "44.2"
+},
+{
+"id": "44:BK2",
+"a": "44.2",
+"b": "44.3"
+},
+{
+"id": "44:BK3",
+"a": "44.3",
+"b": "44.0"
+},
+{
+"id": "45:BK0",
+"a": "45.0",
+"b": "45.1"
+},
+{
+"id": "45:BK1",
+"a": "45.1",
+"b": "45.2"
+},
+{
+"id": "45:BK2",
+"a": "45.2",
+"b": "45.3"
+},
+{
+"id": "45:BK3",
+"a": "45.3",
+"b": "45.4"
+},
+{
+"id": "45:BK4",
+"a": "45.4",
+"b": "45.0"
+},
+{
+"id": "46:BK0",
+"a": "46.0",
+"b": "46.1"
+},
+{
+"id": "46:BK1",
+"a": "46.1",
+"b": "46.2"
+},
+{
+"id": "46:BK2",
+"a": "46.2",
+"b": "46.3"
+},
+{
+"id": "46:BK3",
+"a": "46.3",
+"b": "46.4"
+},
+{
+"id": "46:BK4",
+"a": "46.4",
+"b": "46.5"
+},
+{
+"id": "46:BK5",
+"a": "46.5",
+"b": "46.0"
+},
+{
+"id": "47:BK0",
+"a": "47.0",
+"b": "47.1"
+},
+{
+"id": "47:BK1",
+"a": "47.1",
+"b": "47.2"
+},
+{
+"id": "47:BK2",
+"a": "47.2",
+"b": "47.3"
+},
+{
+"id": "47:BK3",
+"a": "47.3",
+"b": "47.0"
+},
+{
+"id": "48:BK0",
+"a": "48.0",
+"b": "48.1"
+},
+{
+"id": "48:BK1",
+"a": "48.1",
+"b": "48.2"
+},
+{
+"id": "48:BK2",
+"a": "48.2",
+"b": "48.3"
+},
+{
+"id": "48:BK3",
+"a": "48.3",
+"b": "48.0"
+},
+{
+"id": "49:BK0",
+"a": "49.0",
+"b": "49.1"
+},
+{
+"id": "49:BK1",
+"a": "49.1",
+"b": "49.2"
+},
+{
+"id": "49:BK2",
+"a": "49.2",
+"b": "49.3"
+},
+{
+"id": "49:BK3",
+"a": "49.3",
+"b": "49.4"
+},
+{
+"id": "49:BK4",
+"a": "49.4",
+"b": "49.5"
+},
+{
+"id": "49:BK5",
+"a": "49.5",
+"b": "49.6"
+},
+{
+"id": "49:BK6",
+"a": "49.6",
+"b": "49.7"
+},
+{
+"id": "49:BK7",
+"a": "49.7",
+"b": "49.8"
+},
+{
+"id": "49:BK8",
+"a": "49.8",
+"b": "49.9"
+},
+{
+"id": "49:BK9",
+"a": "49.9",
+"b": "49.10"
+},
+{
+"id": "49:BK10",
+"a": "49.10",
+"b": "49.11"
+},
+{
+"id": "49:BK11",
+"a": "49.11",
+"b": "49.12"
+},
+{
+"id": "49:BK12",
+"a": "49.12",
+"b": "49.13"
+},
+{
+"id": "49:BK13",
+"a": "49.13",
+"b": "49.0"
+},
+{
+"id": "50:BK0",
+"a": "50.0",
+"b": "50.1"
+},
+{
+"id": "50:BK1",
+"a": "50.1",
+"b": "50.2"
+},
+{
+"id": "50:BK2",
+"a": "50.2",
+"b": "50.0"
+},
+{
+"id": "51:BK0",
+"a": "51.0",
+"b": "51.1"
+},
+{
+"id": "51:BK1",
+"a": "51.1",
+"b": "51.2"
+},
+{
+"id": "51:BK2",
+"a": "51.2",
+"b": "51.3"
+},
+{
+"id": "51:BK3",
+"a": "51.3",
+"b": "51.0"
+},
+{
+"id": "52:BK0",
+"a": "52.0",
+"b": "52.1"
+},
+{
+"id": "52:BK1",
+"a": "52.1",
+"b": "52.2"
+},
+{
+"id": "52:BK2",
+"a": "52.2",
+"b": "52.0"
+},
+{
+"id": "53:BK0",
+"a": "53.0",
+"b": "53.1"
+},
+{
+"id": "53:BK1",
+"a": "53.1",
+"b": "53.2"
+},
+{
+"id": "53:BK2",
+"a": "53.2",
+"b": "53.0"
+},
+{
+"id": "54:BK0",
+"a": "54.0",
+"b": "54.1"
+},
+{
+"id": "54:BK1",
+"a": "54.1",
+"b": "54.2"
+},
+{
+"id": "54:BK2",
+"a": "54.2",
+"b": "54.3"
+},
+{
+"id": "54:BK3",
+"a": "54.3",
+"b": "54.4"
+},
+{
+"id": "54:BK4",
+"a": "54.4",
+"b": "54.5"
+},
+{
+"id": "54:BK5",
+"a": "54.5",
+"b": "54.6"
+},
+{
+"id": "54:BK6",
+"a": "54.6",
+"b": "54.7"
+},
+{
+"id": "54:BK7",
+"a": "54.7",
+"b": "54.0"
+},
+{
+"id": "55:BK0",
+"a": "55.0",
+"b": "55.1"
+},
+{
+"id": "55:BK1",
+"a": "55.1",
+"b": "55.2"
+},
+{
+"id": "55:BK2",
+"a": "55.2",
+"b": "55.3"
+},
+{
+"id": "55:BK3",
+"a": "55.3",
+"b": "55.4"
+},
+{
+"id": "55:BK4",
+"a": "55.4",
+"b": "55.0"
+},
+{
+"id": "56:BK0",
+"a": "56.0",
+"b": "56.1"
+},
+{
+"id": "56:BK1",
+"a": "56.1",
+"b": "56.2"
+},
+{
+"id": "56:BK2",
+"a": "56.2",
+"b": "56.3"
+},
+{
+"id": "56:BK3",
+"a": "56.3",
+"b": "56.4"
+},
+{
+"id": "56:BK4",
+"a": "56.4",
+"b": "56.5"
+},
+{
+"id": "56:BK5",
+"a": "56.5",
+"b": "56.6"
+},
+{
+"id": "56:BK6",
+"a": "56.6",
+"b": "56.7"
+},
+{
+"id": "56:BK7",
+"a": "56.7",
+"b": "56.0"
+},
+{
+"id": "57:BK0",
+"a": "57.0",
+"b": "57.1"
+},
+{
+"id": "57:BK1",
+"a": "57.1",
+"b": "57.2"
+},
+{
+"id": "57:BK2",
+"a": "57.2",
+"b": "57.0"
+},
+{
+"id": "58:BK0",
+"a": "58.0",
+"b": "58.1"
+},
+{
+"id": "58:BK1",
+"a": "58.1",
+"b": "58.2"
+},
+{
+"id": "58:BK2",
+"a": "58.2",
+"b": "58.0"
+},
+{
+"id": "59:BK0",
+"a": "59.0",
+"b": "59.1"
+},
+{
+"id": "59:BK1",
+"a": "59.1",
+"b": "59.2"
+},
+{
+"id": "59:BK2",
+"a": "59.2",
+"b": "59.3"
+},
+{
+"id": "59:BK3",
+"a": "59.3",
+"b": "59.4"
+},
+{
+"id": "59:BK4",
+"a": "59.4",
+"b": "59.5"
+},
+{
+"id": "59:BK5",
+"a": "59.5",
+"b": "59.6"
+},
+{
+"id": "59:BK6",
+"a": "59.6",
+"b": "59.7"
+},
+{
+"id": "59:BK7",
+"a": "59.7",
+"b": "59.8"
+},
+{
+"id": "59:BK8",
+"a": "59.8",
+"b": "59.0"
+},
+{
+"id": "60:BK0",
+"a": "60.0",
+"b": "60.1"
+},
+{
+"id": "60:BK1",
+"a": "60.1",
+"b": "60.2"
+},
+{
+"id": "60:BK2",
+"a": "60.2",
+"b": "60.3"
+},
+{
+"id": "60:BK3",
+"a": "60.3",
+"b": "60.0"
+},
+{
+"id": "61:BK0",
+"a": "61.0",
+"b": "61.1"
+},
+{
+"id": "61:BK1",
+"a": "61.1",
+"b": "61.2"
+},
+{
+"id": "61:BK2",
+"a": "61.2",
+"b": "61.3"
+},
+{
+"id": "61:BK3",
+"a": "61.3",
+"b": "61.4"
+},
+{
+"id": "61:BK4",
+"a": "61.4",
+"b": "61.0"
+},
+{
+"id": "62:BK0",
+"a": "62.0",
+"b": "62.1"
+},
+{
+"id": "62:BK1",
+"a": "62.1",
+"b": "62.2"
+},
+{
+"id": "62:BK2",
+"a": "62.2",
+"b": "62.3"
+},
+{
+"id": "62:BK3",
+"a": "62.3",
+"b": "62.4"
+},
+{
+"id": "62:BK4",
+"a": "62.4",
+"b": "62.5"
+},
+{
+"id": "62:BK5",
+"a": "62.5",
+"b": "62.0"
+},
+{
+"id": "63:BK0",
+"a": "63.0",
+"b": "63.1"
+},
+{
+"id": "64:BK0",
+"a": "64.0",
+"b": "64.1"
+},
+{
+"id": "64:BK1",
+"a": "64.1",
+"b": "64.2"
+},
+{
+"id": "64:BK2",
+"a": "64.2",
+"b": "64.0"
+},
+{
+"id": "65:BK0",
+"a": "65.0",
+"b": "65.1"
+},
+{
+"id": "65:BK1",
+"a": "65.1",
+"b": "65.2"
+},
+{
+"id": "65:BK2",
+"a": "65.2",
+"b": "65.3"
+},
+{
+"id": "65:BK3",
+"a": "65.3",
+"b": "65.4"
+},
+{
+"id": "65:BK4",
+"a": "65.4",
+"b": "65.0"
+},
+{
+"id": "66:BK0",
+"a": "66.0",
+"b": "66.1"
+},
+{
+"id": "66:BK1",
+"a": "66.1",
+"b": "66.2"
+},
+{
+"id": "66:BK2",
+"a": "66.2",
+"b": "66.3"
+},
+{
+"id": "66:BK3",
+"a": "66.3",
+"b": "66.4"
+},
+{
+"id": "66:BK4",
+"a": "66.4",
+"b": "66.5"
+},
+{
+"id": "66:BK5",
+"a": "66.5",
+"b": "66.6"
+},
+{
+"id": "66:BK6",
+"a": "66.6",
+"b": "66.0"
+},
+{
+"id": "67:BK0",
+"a": "67.0",
+"b": "67.1"
+},
+{
+"id": "67:BK1",
+"a": "67.1",
+"b": "67.2"
+},
+{
+"id": "67:BK2",
+"a": "67.2",
+"b": "67.0"
+},
+{
+"id": "68:BK0",
+"a": "68.0",
+"b": "68.1"
+},
+{
+"id": "68:BK1",
+"a": "68.1",
+"b": "68.2"
+},
+{
+"id": "68:BK2",
+"a": "68.2",
+"b": "68.3"
+},
+{
+"id": "68:BK3",
+"a": "68.3",
+"b": "68.0"
+},
+{
+"id": "69:BK0",
+"a": "69.0",
+"b": "69.1"
+},
+{
+"id": "69:BK1",
+"a": "69.1",
+"b": "69.2"
+},
+{
+"id": "69:BK2",
+"a": "69.2",
+"b": "69.3"
+},
+{
+"id": "69:BK3",
+"a": "69.3",
+"b": "69.4"
+},
+{
+"id": "69:BK4",
+"a": "69.4",
+"b": "69.5"
+},
+{
+"id": "69:BK5",
+"a": "69.5",
+"b": "69.6"
+},
+{
+"id": "69:BK6",
+"a": "69.6",
+"b": "69.0"
+},
+{
+"id": "70:BK0",
+"a": "70.0",
+"b": "70.1"
+},
+{
+"id": "70:BK1",
+"a": "70.1",
+"b": "70.2"
+},
+{
+"id": "70:BK2",
+"a": "70.2",
+"b": "70.3"
+},
+{
+"id": "70:BK3",
+"a": "70.3",
+"b": "70.4"
+},
+{
+"id": "70:BK4",
+"a": "70.4",
+"b": "70.5"
+},
+{
+"id": "70:BK5",
+"a": "70.5",
+"b": "70.6"
+},
+{
+"id": "70:BK6",
+"a": "70.6",
+"b": "70.0"
+},
+{
+"id": "71:BK0",
+"a": "71.0",
+"b": "71.1"
+},
+{
+"id": "71:BK1",
+"a": "71.1",
+"b": "71.2"
+},
+{
+"id": "71:BK2",
+"a": "71.2",
+"b": "71.0"
+},
+{
+"id": "72:BK0",
+"a": "72.0",
+"b": "72.1"
+},
+{
+"id": "72:BK1",
+"a": "72.1",
+"b": "72.2"
+},
+{
+"id": "72:BK2",
+"a": "72.2",
+"b": "72.3"
+},
+{
+"id": "72:BK3",
+"a": "72.3",
+"b": "72.0"
+},
+{
+"id": "73:BK0",
+"a": "73.0",
+"b": "73.1"
+},
+{
+"id": "73:BK1",
+"a": "73.1",
+"b": "73.2"
+},
+{
+"id": "73:BK2",
+"a": "73.2",
+"b": "73.0"
+},
+{
+"id": "74:BK0",
+"a": "74.0",
+"b": "74.1"
+},
+{
+"id": "74:BK1",
+"a": "74.1",
+"b": "74.2"
+},
+{
+"id": "74:BK2",
+"a": "74.2",
+"b": "74.3"
+},
+{
+"id": "74:BK3",
+"a": "74.3",
+"b": "74.4"
+},
+{
+"id": "74:BK4",
+"a": "74.4",
+"b": "74.0"
+},
+{
+"id": "75:BK0",
+"a": "75.0",
+"b": "75.1"
+},
+{
+"id": "75:BK1",
+"a": "75.1",
+"b": "75.2"
+},
+{
+"id": "75:BK2",
+"a": "75.2",
+"b": "75.3"
+},
+{
+"id": "75:BK3",
+"a": "75.3",
+"b": "75.4"
+},
+{
+"id": "75:BK4",
+"a": "75.4",
+"b": "75.5"
+},
+{
+"id": "75:BK5",
+"a": "75.5",
+"b": "75.0"
+},
+{
+"id": "76:BK0",
+"a": "76.0",
+"b": "76.1"
+},
+{
+"id": "76:BK1",
+"a": "76.1",
+"b": "76.2"
+},
+{
+"id": "76:BK2",
+"a": "76.2",
+"b": "76.3"
+},
+{
+"id": "76:BK3",
+"a": "76.3",
+"b": "76.0"
+},
+{
+"id": "77:BK0",
+"a": "77.0",
+"b": "77.1"
+},
+{
+"id": "77:BK1",
+"a": "77.1",
+"b": "77.2"
+},
+{
+"id": "77:BK2",
+"a": "77.2",
+"b": "77.3"
+},
+{
+"id": "77:BK3",
+"a": "77.3",
+"b": "77.4"
+},
+{
+"id": "77:BK4",
+"a": "77.4",
+"b": "77.5"
+},
+{
+"id": "77:BK5",
+"a": "77.5",
+"b": "77.6"
+},
+{
+"id": "77:BK6",
+"a": "77.6",
+"b": "77.7"
+},
+{
+"id": "77:BK7",
+"a": "77.7",
+"b": "77.8"
+},
+{
+"id": "77:BK8",
+"a": "77.8",
+"b": "77.0"
+},
+{
+"id": "78:BK0",
+"a": "78.0",
+"b": "78.1"
+},
+{
+"id": "78:BK1",
+"a": "78.1",
+"b": "78.2"
+},
+{
+"id": "78:BK2",
+"a": "78.2",
+"b": "78.0"
+},
+{
+"id": "79:BK0",
+"a": "79.0",
+"b": "79.1"
+},
+{
+"id": "79:BK1",
+"a": "79.1",
+"b": "79.2"
+},
+{
+"id": "79:BK2",
+"a": "79.2",
+"b": "79.3"
+},
+{
+"id": "79:BK3",
+"a": "79.3",
+"b": "79.0"
+},
+{
+"id": "80:BK0",
+"a": "80.0",
+"b": "80.1"
+},
+{
+"id": "80:BK1",
+"a": "80.1",
+"b": "80.2"
+},
+{
+"id": "80:BK2",
+"a": "80.2",
+"b": "80.3"
+},
+{
+"id": "80:BK3",
+"a": "80.3",
+"b": "80.4"
+},
+{
+"id": "80:BK4",
+"a": "80.4",
+"b": "80.5"
+},
+{
+"id": "80:BK5",
+"a": "80.5",
+"b": "80.6"
+},
+{
+"id": "80:BK6",
+"a": "80.6",
+"b": "80.7"
+},
+{
+"id": "80:BK7",
+"a": "80.7",
+"b": "80.8"
+},
+{
+"id": "80:BK8",
+"a": "80.8",
+"b": "80.9"
+},
+{
+"id": "80:BK9",
+"a": "80.9",
+"b": "80.0"
+},
+{
+"id": "81:BK0",
+"a": "81.0",
+"b": "81.1"
+},
+{
+"id": "82:BK0",
+"a": "82.0",
+"b": "82.1"
+},
+{
+"id": "82:BK1",
+"a": "82.1",
+"b": "82.2"
+},
+{
+"id": "82:BK2",
+"a": "82.2",
+"b": "82.3"
+},
+{
+"id": "82:BK3",
+"a": "82.3",
+"b": "82.4"
+},
+{
+"id": "82:BK4",
+"a": "82.4",
+"b": "82.0"
+},
+{
+"id": "83:BK0",
+"a": "83.0",
+"b": "83.1"
+},
+{
+"id": "83:BK1",
+"a": "83.1",
+"b": "83.2"
+},
+{
+"id": "83:BK2",
+"a": "83.2",
+"b": "83.3"
+},
+{
+"id": "83:BK3",
+"a": "83.3",
+"b": "83.4"
+},
+{
+"id": "83:BK4",
+"a": "83.4",
+"b": "83.0"
+},
+{
+"id": "84:BK0",
+"a": "84.0",
+"b": "84.1"
+},
+{
+"id": "84:BK1",
+"a": "84.1",
+"b": "84.2"
+},
+{
+"id": "84:BK2",
+"a": "84.2",
+"b": "84.0"
+},
+{
+"id": "85:BK0",
+"a": "85.0",
+"b": "85.1"
+},
+{
+"id": "85:BK1",
+"a": "85.1",
+"b": "85.2"
+},
+{
+"id": "85:BK2",
+"a": "85.2",
+"b": "85.3"
+},
+{
+"id": "85:BK3",
+"a": "85.3",
+"b": "85.4"
+},
+{
+"id": "85:BK4",
+"a": "85.4",
+"b": "85.5"
+},
+{
+"id": "85:BK5",
+"a": "85.5",
+"b": "85.6"
+},
+{
+"id": "85:BK6",
+"a": "85.6",
+"b": "85.0"
+},
+{
+"id": "86:BK0",
+"a": "86.0",
+"b": "86.1"
+},
+{
+"id": "86:BK1",
+"a": "86.1",
+"b": "86.2"
+},
+{
+"id": "86:BK2",
+"a": "86.2",
+"b": "86.0"
+},
+{
+"id": "87:BK0",
+"a": "87.0",
+"b": "87.1"
+},
+{
+"id": "88:BK0",
+"a": "88.0",
+"b": "88.1"
+},
+{
+"id": "88:BK1",
+"a": "88.1",
+"b": "88.2"
+},
+{
+"id": "88:BK2",
+"a": "88.2",
+"b": "88.0"
+},
+{
+"id": "89:BK0",
+"a": "89.0",
+"b": "89.1"
+},
+{
+"id": "89:BK1",
+"a": "89.1",
+"b": "89.2"
+},
+{
+"id": "89:BK2",
+"a": "89.2",
+"b": "89.3"
+},
+{
+"id": "89:BK3",
+"a": "89.3",
+"b": "89.4"
+},
+{
+"id": "89:BK4",
+"a": "89.4",
+"b": "89.5"
+},
+{
+"id": "89:BK5",
+"a": "89.5",
+"b": "89.6"
+},
+{
+"id": "89:BK6",
+"a": "89.6",
+"b": "89.0"
+},
+{
+"id": "90:BK0",
+"a": "90.0",
+"b": "90.1"
+},
+{
+"id": "90:BK1",
+"a": "90.1",
+"b": "90.2"
+},
+{
+"id": "90:BK2",
+"a": "90.2",
+"b": "90.3"
+},
+{
+"id": "90:BK3",
+"a": "90.3",
+"b": "90.4"
+},
+{
+"id": "90:BK4",
+"a": "90.4",
+"b": "90.0"
+},
+{
+"id": "91:BK0",
+"a": "91.0",
+"b": "91.1"
+},
+{
+"id": "91:BK1",
+"a": "91.1",
+"b": "91.2"
+},
+{
+"id": "91:BK2",
+"a": "91.2",
+"b": "91.3"
+},
+{
+"id": "91:BK3",
+"a": "91.3",
+"b": "91.0"
+},
+{
+"id": "92:BK0",
+"a": "92.0",
+"b": "92.1"
+},
+{
+"id": "92:BK1",
+"a": "92.1",
+"b": "92.2"
+},
+{
+"id": "92:BK2",
+"a": "92.2",
+"b": "92.3"
+},
+{
+"id": "92:BK3",
+"a": "92.3",
+"b": "92.4"
+},
+{
+"id": "92:BK4",
+"a": "92.4",
+"b": "92.5"
+},
+{
+"id": "92:BK5",
+"a": "92.5",
+"b": "92.6"
+},
+{
+"id": "92:BK6",
+"a": "92.6",
+"b": "92.7"
+},
+{
+"id": "92:BK7",
+"a": "92.7",
+"b": "92.8"
+},
+{
+"id": "92:BK8",
+"a": "92.8",
+"b": "92.0"
+},
+{
+"id": "93:BK0",
+"a": "93.0",
+"b": "93.1"
+},
+{
+"id": "93:BK1",
+"a": "93.1",
+"b": "93.2"
+},
+{
+"id": "93:BK2",
+"a": "93.2",
+"b": "93.0"
+},
+{
+"id": "94:BK0",
+"a": "94.0",
+"b": "94.1"
+},
+{
+"id": "94:BK1",
+"a": "94.1",
+"b": "94.2"
+},
+{
+"id": "94:BK2",
+"a": "94.2",
+"b": "94.3"
+},
+{
+"id": "94:BK3",
+"a": "94.3",
+"b": "94.4"
+},
+{
+"id": "94:BK4",
+"a": "94.4",
+"b": "94.5"
+},
+{
+"id": "94:BK5",
+"a": "94.5",
+"b": "94.0"
+},
+{
+"id": "95:BK0",
+"a": "95.0",
+"b": "95.1"
+},
+{
+"id": "95:BK1",
+"a": "95.1",
+"b": "95.2"
+},
+{
+"id": "95:BK2",
+"a": "95.2",
+"b": "95.0"
+},
+{
+"id": "96:BK0",
+"a": "96.0",
+"b": "96.1"
+},
+{
+"id": "96:BK1",
+"a": "96.1",
+"b": "96.2"
+},
+{
+"id": "96:BK2",
+"a": "96.2",
+"b": "96.3"
+},
+{
+"id": "96:BK3",
+"a": "96.3",
+"b": "96.4"
+},
+{
+"id": "96:BK4",
+"a": "96.4",
+"b": "96.5"
+},
+{
+"id": "96:BK5",
+"a": "96.5",
+"b": "96.0"
+},
+{
+"id": "97:BK0",
+"a": "97.0",
+"b": "97.1"
+},
+{
+"id": "97:BK1",
+"a": "97.1",
+"b": "97.2"
+},
+{
+"id": "97:BK2",
+"a": "97.2",
+"b": "97.0"
+},
+{
+"id": "98:BK0",
+"a": "98.0",
+"b": "98.1"
+},
+{
+"id": "98:BK1",
+"a": "98.1",
+"b": "98.2"
+},
+{
+"id": "98:BK2",
+"a": "98.2",
+"b": "98.0"
+},
+{
+"id": "99:BK0",
+"a": "99.0",
+"b": "99.1"
+},
+{
+"id": "99:BK1",
+"a": "99.1",
+"b": "99.2"
+},
+{
+"id": "99:BK2",
+"a": "99.2",
+"b": "99.3"
+},
+{
+"id": "99:BK3",
+"a": "99.3",
+"b": "99.0"
+},
+{
+"id": "100:BK0",
+"a": "100.0",
+"b": "100.1"
+},
+{
+"id": "100:BK1",
+"a": "100.1",
+"b": "100.2"
+},
+{
+"id": "100:BK2",
+"a": "100.2",
+"b": "100.3"
+},
+{
+"id": "100:BK3",
+"a": "100.3",
+"b": "100.4"
+},
+{
+"id": "100:BK4",
+"a": "100.4",
+"b": "100.5"
+},
+{
+"id": "100:BK5",
+"a": "100.5",
+"b": "100.6"
+},
+{
+"id": "100:BK6",
+"a": "100.6",
+"b": "100.7"
+},
+{
+"id": "100:BK7",
+"a": "100.7",
+"b": "100.8"
+},
+{
+"id": "100:BK8",
+"a": "100.8",
+"b": "100.9"
+},
+{
+"id": "100:BK9",
+"a": "100.9",
+"b": "100.0"
+},
+{
+"id": "101:BK0",
+"a": "101.0",
+"b": "101.1"
+},
+{
+"id": "101:BK1",
+"a": "101.1",
+"b": "101.2"
+},
+{
+"id": "101:BK2",
+"a": "101.2",
+"b": "101.0"
+},
+{
+"id": "102:BK0",
+"a": "102.0",
+"b": "102.1"
+},
+{
+"id": "102:BK1",
+"a": "102.1",
+"b": "102.2"
+},
+{
+"id": "102:BK2",
+"a": "102.2",
+"b": "102.0"
+},
+{
+"id": "103:BK0",
+"a": "103.0",
+"b": "103.1"
+},
+{
+"id": "103:BK1",
+"a": "103.1",
+"b": "103.2"
+},
+{
+"id": "103:BK2",
+"a": "103.2",
+"b": "103.3"
+},
+{
+"id": "103:BK3",
+"a": "103.3",
+"b": "103.4"
+},
+{
+"id": "103:BK4",
+"a": "103.4",
+"b": "103.5"
+},
+{
+"id": "103:BK5",
+"a": "103.5",
+"b": "103.0"
+},
+{
+"id": "104:BK0",
+"a": "104.0",
+"b": "104.1"
+},
+{
+"id": "104:BK1",
+"a": "104.1",
+"b": "104.2"
+},
+{
+"id": "104:BK2",
+"a": "104.2",
+"b": "104.3"
+},
+{
+"id": "104:BK3",
+"a": "104.3",
+"b": "104.4"
+},
+{
+"id": "104:BK4",
+"a": "104.4",
+"b": "104.0"
+},
+{
+"id": "105:BK0",
+"a": "105.0",
+"b": "105.1"
+},
+{
+"id": "105:BK1",
+"a": "105.1",
+"b": "105.2"
+},
+{
+"id": "105:BK2",
+"a": "105.2",
+"b": "105.3"
+},
+{
+"id": "105:BK3",
+"a": "105.3",
+"b": "105.4"
+},
+{
+"id": "105:BK4",
+"a": "105.4",
+"b": "105.5"
+},
+{
+"id": "105:BK5",
+"a": "105.5",
+"b": "105.6"
+},
+{
+"id": "105:BK6",
+"a": "105.6",
+"b": "105.7"
+},
+{
+"id": "105:BK7",
+"a": "105.7",
+"b": "105.0"
+},
+{
+"id": "106:BK0",
+"a": "106.0",
+"b": "106.1"
+},
+{
+"id": "106:BK1",
+"a": "106.1",
+"b": "106.2"
+},
+{
+"id": "106:BK2",
+"a": "106.2",
+"b": "106.3"
+},
+{
+"id": "106:BK3",
+"a": "106.3",
+"b": "106.0"
+},
+{
+"id": "107:BK0",
+"a": "107.0",
+"b": "107.1"
+},
+{
+"id": "107:BK1",
+"a": "107.1",
+"b": "107.2"
+},
+{
+"id": "107:BK2",
+"a": "107.2",
+"b": "107.3"
+},
+{
+"id": "107:BK3",
+"a": "107.3",
+"b": "107.4"
+},
+{
+"id": "107:BK4",
+"a": "107.4",
+"b": "107.0"
+},
+{
+"id": "108:BK0",
+"a": "108.0",
+"b": "108.1"
+},
+{
+"id": "108:BK1",
+"a": "108.1",
+"b": "108.2"
+},
+{
+"id": "108:BK2",
+"a": "108.2",
+"b": "108.0"
+},
+{
+"id": "109:BK0",
+"a": "109.0",
+"b": "109.1"
+},
+{
+"id": "109:BK1",
+"a": "109.1",
+"b": "109.2"
+},
+{
+"id": "109:BK2",
+"a": "109.2",
+"b": "109.0"
+},
+{
+"id": "110:BK0",
+"a": "110.0",
+"b": "110.1"
+},
+{
+"id": "110:BK1",
+"a": "110.1",
+"b": "110.2"
+},
+{
+"id": "110:BK2",
+"a": "110.2",
+"b": "110.3"
+},
+{
+"id": "110:BK3",
+"a": "110.3",
+"b": "110.4"
+},
+{
+"id": "110:BK4",
+"a": "110.4",
+"b": "110.5"
+},
+{
+"id": "110:BK5",
+"a": "110.5",
+"b": "110.6"
+},
+{
+"id": "110:BK6",
+"a": "110.6",
+"b": "110.0"
+},
+{
+"id": "111:BK0",
+"a": "111.0",
+"b": "111.1"
+},
+{
+"id": "112:BK0",
+"a": "112.0",
+"b": "112.1"
+},
+{
+"id": "112:BK1",
+"a": "112.1",
+"b": "112.2"
+},
+{
+"id": "112:BK2",
+"a": "112.2",
+"b": "112.0"
+},
+{
+"id": "113:BK0",
+"a": "113.0",
+"b": "113.1"
+},
+{
+"id": "113:BK1",
+"a": "113.1",
+"b": "113.2"
+},
+{
+"id": "113:BK2",
+"a": "113.2",
+"b": "113.3"
+},
+{
+"id": "113:BK3",
+"a": "113.3",
+"b": "113.0"
+},
+{
+"id": "114:BK0",
+"a": "114.0",
+"b": "114.1"
+},
+{
+"id": "114:BK1",
+"a": "114.1",
+"b": "114.2"
+},
+{
+"id": "114:BK2",
+"a": "114.2",
+"b": "114.0"
+},
+{
+"id": "115:BK0",
+"a": "115.0",
+"b": "115.1"
+},
+{
+"id": "115:BK1",
+"a": "115.1",
+"b": "115.2"
+},
+{
+"id": "115:BK2",
+"a": "115.2",
+"b": "115.0"
+},
+{
+"id": "116:BK0",
+"a": "116.0",
+"b": "116.1"
+},
+{
+"id": "116:BK1",
+"a": "116.1",
+"b": "116.2"
+},
+{
+"id": "116:BK2",
+"a": "116.2",
+"b": "116.0"
+},
+{
+"id": "117:BK0",
+"a": "117.0",
+"b": "117.1"
+},
+{
+"id": "118:BK0",
+"a": "118.0",
+"b": "118.1"
+},
+{
+"id": "118:BK1",
+"a": "118.1",
+"b": "118.2"
+},
+{
+"id": "118:BK2",
+"a": "118.2",
+"b": "118.0"
+}
+],
+"lines": [
+{
+"id": "branch:1-2:1",
+"kind": "line",
+"a": "1.0",
+"b": "2.0"
+},
+{
+"id": "branch:1-3:1",
+"kind": "line",
+"a": "1.1",
+"b": "3.0"
+},
+{
+"id": "branch:4-5:1",
+"kind": "line",
+"a": "4.1",
+"b": "5.1"
+},
+{
+"id": "branch:3-5:1",
+"kind": "line",
+"a": "3.2",
+"b": "5.0"
+},
+{
+"id": "branch:5-6:1",
+"kind": "line",
+"a": "5.3",
+"b": "6.0"
+},
+{
+"id": "branch:6-7:1",
+"kind": "line",
+"a": "6.1",
+"b": "7.0"
+},
+{
+"id": "branch:8-9:1",
+"kind": "line",
+"a": "8.1",
+"b": "9.0"
+},
+{
+"id": "branch:9-10:1",
+"kind": "line",
+"a": "9.1",
+"b": "10.0"
+},
+{
+"id": "branch:4-11:1",
+"kind": "line",
+"a": "4.0",
+"b": "11.2"
+},
+{
+"id": "branch:5-11:1",
+"kind": "line",
+"a": "5.2",
+"b": "11.3"
+},
+{
+"id": "branch:11-12:1",
+"kind": "line",
+"a": "11.0",
+"b": "12.0"
+},
+{
+"id": "branch:2-12:1",
+"kind": "line",
+"a": "2.1",
+"b": "12.4"
+},
+{
+"id": "branch:3-12:1",
+"kind": "line",
+"a": "3.1",
+"b": "12.5"
+},
+{
+"id": "branch:7-12:1",
+"kind": "line",
+"a": "7.1",
+"b": "12.6"
+},
+{
+"id": "branch:11-13:1",
+"kind": "line",
+"a": "11.1",
+"b": "13.0"
+},
+{
+"id": "branch:12-14:1",
+"kind": "line",
+"a": "12.2",
+"b": "14.0"
+},
+{
+"id": "branch:13-15:1",
+"kind": "line",
+"a": "13.1",
+"b": "15.0"
+},
+{
+"id": "branch:14-15:1",
+"kind": "line",
+"a": "14.1",
+"b": "15.1"
+},
+{
+"id": "branch:12-16:1",
+"kind": "line",
+"a": "12.3",
+"b": "16.0"
+},
+{
+"id": "branch:15-17:1",
+"kind": "line",
+"a": "15.2",
+"b": "17.0"
+},
+{
+"id": "branch:16-17:1",
+"kind": "line",
+"a": "16.1",
+"b": "17.1"
+},
+{
+"id": "branch:17-18:1",
+"kind": "line",
+"a": "17.3",
+"b": "18.0"
+},
+{
+"id": "branch:18-19:1",
+"kind": "line",
+"a": "18.1",
+"b": "19.1"
+},
+{
+"id": "branch:19-20:1",
+"kind": "line",
+"a": "19.2",
+"b": "20.0"
+},
+{
+"id": "branch:15-19:1",
+"kind": "line",
+"a": "15.3",
+"b": "19.0"
+},
+{
+"id": "branch:20-21:1",
+"kind": "line",
+"a": "20.1",
+"b": "21.0"
+},
+{
+"id": "branch:21-22:1",
+"kind": "line",
+"a": "21.1",
+"b": "22.0"
+},
+{
+"id": "branch:22-23:1",
+"kind": "line",
+"a": "22.1",
+"b": "23.0"
+},
+{
+"id": "branch:23-24:1",
+"kind": "line",
+"a": "23.1",
+"b": "24.0"
+},
+{
+"id": "branch:23-25:1",
+"kind": "line",
+"a": "23.2",
+"b": "25.0"
+},
+{
+"id": "branch:25-27:1",
+"kind": "line",
+"a": "25.1",
+"b": "27.0"
+},
+{
+"id": "branch:27-28:1",
+"kind": "line",
+"a": "27.2",
+"b": "28.0"
+},
+{
+"id": "branch:28-29:1",
+"kind": "line",
+"a": "28.1",
+"b": "29.0"
+},
+{
+"id": "branch:8-30:1",
+"kind": "line",
+"a": "8.0",
+"b": "30.2"
+},
+{
+"id": "branch:26-30:1",
+"kind": "line",
+"a": "26.0",
+"b": "30.0"
+},
+{
+"id": "branch:17-31:1",
+"kind": "line",
+"a": "17.4",
+"b": "31.0"
+},
+{
+"id": "branch:29-31:1",
+"kind": "line",
+"a": "29.1",
+"b": "31.1"
+},
+{
+"id": "branch:23-32:1",
+"kind": "line",
+"a": "23.3",
+"b": "32.0"
+},
+{
+"id": "branch:31-32:1",
+"kind": "line",
+"a": "31.2",
+"b": "32.2"
+},
+{
+"id": "branch:27-32:1",
+"kind": "line",
+"a": "27.3",
+"b": "32.1"
+},
+{
+"id": "branch:15-33:1",
+"kind": "line",
+"a": "15.4",
+"b": "33.0"
+},
+{
+"id": "branch:19-34:1",
+"kind": "line",
+"a": "19.3",
+"b": "34.0"
+},
+{
+"id": "branch:35-36:1",
+"kind": "line",
+"a": "35.0",
+"b": "36.1"
+},
+{
+"id": "branch:35-37:1",
+"kind": "line",
+"a": "35.1",
+"b": "37.2"
+},
+{
+"id": "branch:33-37:1",
+"kind": "line",
+"a": "33.1",
+"b": "37.0"
+},
+{
+"id": "branch:34-36:1",
+"kind": "line",
+"a": "34.1",
+"b": "36.0"
+},
+{
+"id": "branch:34-37:1",
+"kind": "line",
+"a": "34.2",
+"b": "37.1"
+},
+{
+"id": "branch:37-39:1",
+"kind": "line",
+"a": "37.3",
+"b": "39.0"
+},
+{
+"id": "branch:37-40:1",
+"kind": "line",
+"a": "37.4",
+"b": "40.0"
+},
+{
+"id": "branch:30-38:1",
+"kind": "line",
+"a": "30.1",
+"b": "38.0"
+},
+{
+"id": "branch:39-40:1",
+"kind": "line",
+"a": "39.1",
+"b": "40.1"
+},
+{
+"id": "branch:40-41:1",
+"kind": "line",
+"a": "40.2",
+"b": "41.0"
+},
+{
+"id": "branch:40-42:1",
+"kind": "line",
+"a": "40.3",
+"b": "42.0"
+},
+{
+"id": "branch:41-42:1",
+"kind": "line",
+"a": "41.1",
+"b": "42.1"
+},
+{
+"id": "branch:43-44:1",
+"kind": "line",
+"a": "43.1",
+"b": "44.0"
+},
+{
+"id": "branch:34-43:1",
+"kind": "line",
+"a": "34.3",
+"b": "43.0"
+},
+{
+"id": "branch:44-45:1",
+"kind": "line",
+"a": "44.1",
+"b": "45.0"
+},
+{
+"id": "branch:45-46:1",
+"kind": "line",
+"a": "45.1",
+"b": "46.0"
+},
+{
+"id": "branch:46-47:1",
+"kind": "line",
+"a": "46.1",
+"b": "47.0"
+},
+{
+"id": "branch:46-48:1",
+"kind": "line",
+"a": "46.2",
+"b": "48.0"
+},
+{
+"id": "branch:47-49:1",
+"kind": "line",
+"a": "47.1",
+"b": "49.3"
+},
+{
+"id": "branch:42-49:1",
+"kind": "line",
+"a": "42.2",
+"b": "49.0"
+},
+{
+"id": "branch:42-49:2",
+"kind": "line",
+"a": "42.3",
+"b": "49.1"
+},
+{
+"id": "branch:45-49:1",
+"kind": "line",
+"a": "45.2",
+"b": "49.2"
+},
+{
+"id": "branch:48-49:1",
+"kind": "line",
+"a": "48.1",
+"b": "49.4"
+},
+{
+"id": "branch:49-50:1",
+"kind": "line",
+"a": "49.5",
+"b": "50.0"
+},
+{
+"id": "branch:49-51:1",
+"kind": "line",
+"a": "49.6",
+"b": "51.0"
+},
+{
+"id": "branch:51-52:1",
+"kind": "line",
+"a": "51.1",
+"b": "52.0"
+},
+{
+"id": "branch:52-53:1",
+"kind": "line",
+"a": "52.1",
+"b": "53.0"
+},
+{
+"id": "branch:53-54:1",
+"kind": "line",
+"a": "53.1",
+"b": "54.2"
+},
+{
+"id": "branch:49-54:1",
+"kind": "line",
+"a": "49.7",
+"b": "54.0"
+},
+{
+"id": "branch:49-54:2",
+"kind": "line",
+"a": "49.8",
+"b": "54.1"
+},
+{
+"id": "branch:54-55:1",
+"kind": "line",
+"a": "54.3",
+"b": "55.0"
+},
+{
+"id": "branch:54-56:1",
+"kind": "line",
+"a": "54.4",
+"b": "56.0"
+},
+{
+"id": "branch:55-56:1",
+"kind": "line",
+"a": "55.1",
+"b": "56.1"
+},
+{
+"id": "branch:56-57:1",
+"kind": "line",
+"a": "56.2",
+"b": "57.1"
+},
+{
+"id": "branch:50-57:1",
+"kind": "line",
+"a": "50.1",
+"b": "57.0"
+},
+{
+"id": "branch:56-58:1",
+"kind": "line",
+"a": "56.3",
+"b": "58.1"
+},
+{
+"id": "branch:51-58:1",
+"kind": "line",
+"a": "51.2",
+"b": "58.0"
+},
+{
+"id": "branch:54-59:1",
+"kind": "line",
+"a": "54.5",
+"b": "59.0"
+},
+{
+"id": "branch:56-59:1",
+"kind": "line",
+"a": "56.4",
+"b": "59.2"
+},
+{
+"id": "branch:56-59:2",
+"kind": "line",
+"a": "56.5",
+"b": "59.3"
+},
+{
+"id": "branch:55-59:1",
+"kind": "line",
+"a": "55.2",
+"b": "59.1"
+},
+{
+"id": "branch:59-60:1",
+"kind": "line",
+"a": "59.4",
+"b": "60.0"
+},
+{
+"id": "branch:59-61:1",
+"kind": "line",
+"a": "59.5",
+"b": "61.0"
+},
+{
+"id": "branch:60-61:1",
+"kind": "line",
+"a": "60.1",
+"b": "61.1"
+},
+{
+"id": "branch:60-62:1",
+"kind": "line",
+"a": "60.2",
+"b": "62.0"
+},
+{
+"id": "branch:61-62:1",
+"kind": "line",
+"a": "61.2",
+"b": "62.1"
+},
+{
+"id": "branch:63-64:1",
+"kind": "line",
+"a": "63.0",
+"b": "64.0"
+},
+{
+"id": "branch:38-65:1",
+"kind": "line",
+"a": "38.1",
+"b": "65.0"
+},
+{
+"id": "branch:64-65:1",
+"kind": "line",
+"a": "64.1",
+"b": "65.1"
+},
+{
+"id": "branch:49-66:1",
+"kind": "line",
+"a": "49.9",
+"b": "66.0"
+},
+{
+"id": "branch:49-66:2",
+"kind": "line",
+"a": "49.10",
+"b": "66.1"
+},
+{
+"id": "branch:62-66:1",
+"kind": "line",
+"a": "62.2",
+"b": "66.2"
+},
+{
+"id": "branch:62-67:1",
+"kind": "line",
+"a": "62.3",
+"b": "67.0"
+},
+{
+"id": "branch:66-67:1",
+"kind": "line",
+"a": "66.3",
+"b": "67.1"
+},
+{
+"id": "branch:47-69:1",
+"kind": "line",
+"a": "47.2",
+"b": "69.0"
+},
+{
+"id": "branch:49-69:1",
+"kind": "line",
+"a": "49.11",
+"b": "69.1"
+},
+{
+"id": "branch:69-70:1",
+"kind": "line",
+"a": "69.2",
+"b": "70.1"
+},
+{
+"id": "branch:24-70:1",
+"kind": "line",
+"a": "24.1",
+"b": "70.0"
+},
+{
+"id": "branch:70-71:1",
+"kind": "line",
+"a": "70.2",
+"b": "71.0"
+},
+{
+"id": "branch:24-72:1",
+"kind": "line",
+"a": "24.2",
+"b": "72.0"
+},
+{
+"id": "branch:71-72:1",
+"kind": "line",
+"a": "71.1",
+"b": "72.1"
+},
+{
+"id": "branch:71-73:1",
+"kind": "line",
+"a": "71.2",
+"b": "73.0"
+},
+{
+"id": "branch:70-74:1",
+"kind": "line",
+"a": "70.3",
+"b": "74.0"
+},
+{
+"id": "branch:70-75:1",
+"kind": "line",
+"a": "70.4",
+"b": "75.1"
+},
+{
+"id": "branch:69-75:1",
+"kind": "line",
+"a": "69.3",
+"b": "75.0"
+},
+{
+"id": "branch:74-75:1",
+"kind": "line",
+"a": "74.1",
+"b": "75.2"
+},
+{
+"id": "branch:76-77:1",
+"kind": "line",
+"a": "76.1",
+"b": "77.2"
+},
+{
+"id": "branch:69-77:1",
+"kind": "line",
+"a": "69.4",
+"b": "77.0"
+},
+{
+"id": "branch:75-77:1",
+"kind": "line",
+"a": "75.4",
+"b": "77.1"
+},
+{
+"id": "branch:77-78:1",
+"kind": "line",
+"a": "77.3",
+"b": "78.0"
+},
+{
+"id": "branch:78-79:1",
+"kind": "line",
+"a": "78.1",
+"b": "79.0"
+},
+{
+"id": "branch:77-80:1",
+"kind": "line",
+"a": "77.4",
+"b": "80.0"
+},
+{
+"id": "branch:77-80:2",
+"kind": "line",
+"a": "77.5",
+"b": "80.1"
+},
+{
+"id": "branch:79-80:1",
+"kind": "line",
+"a": "79.1",
+"b": "80.2"
+},
+{
+"id": "branch:77-82:1",
+"kind": "line",
+"a": "77.6",
+"b": "82.0"
+},
+{
+"id": "branch:82-83:1",
+"kind": "line",
+"a": "82.1",
+"b": "83.0"
+},
+{
+"id": "branch:83-84:1",
+"kind": "line",
+"a": "83.1",
+"b": "84.0"
+},
+{
+"id": "branch:83-85:1",
+"kind": "line",
+"a": "83.2",
+"b": "85.0"
+},
+{
+"id": "branch:84-85:1",
+"kind": "line",
+"a": "84.1",
+"b": "85.1"
+},
+{
+"id": "branch:85-86:1",
+"kind": "line",
+"a": "85.2",
+"b": "86.0"
+},
+{
+"id": "branch:85-88:1",
+"kind": "line",
+"a": "85.3",
+"b": "88.0"
+},
+{
+"id": "branch:85-89:1",
+"kind": "line",
+"a": "85.4",
+"b": "89.0"
+},
+{
+"id": "branch:88-89:1",
+"kind": "line",
+"a": "88.1",
+"b": "89.1"
+},
+{
+"id": "branch:89-90:1",
+"kind": "line",
+"a": "89.2",
+"b": "90.0"
+},
+{
+"id": "branch:89-90:2",
+"kind": "line",
+"a": "89.3",
+"b": "90.1"
+},
+{
+"id": "branch:90-91:1",
+"kind": "line",
+"a": "90.2",
+"b": "91.0"
+},
+{
+"id": "branch:89-92:1",
+"kind": "line",
+"a": "89.4",
+"b": "92.0"
+},
+{
+"id": "branch:89-92:2",
+"kind": "line",
+"a": "89.5",
+"b": "92.1"
+},
+{
+"id": "branch:91-92:1",
+"kind": "line",
+"a": "91.1",
+"b": "92.2"
+},
+{
+"id": "branch:92-93:1",
+"kind": "line",
+"a": "92.5",
+"b": "93.0"
+},
+{
+"id": "branch:92-94:1",
+"kind": "line",
+"a": "92.6",
+"b": "94.0"
+},
+{
+"id": "branch:93-94:1",
+"kind": "line",
+"a": "93.1",
+"b": "94.1"
+},
+{
+"id": "branch:94-95:1",
+"kind": "line",
+"a": "94.3",
+"b": "95.0"
+},
+{
+"id": "branch:80-96:1",
+"kind": "line",
+"a": "80.3",
+"b": "96.0"
+},
+{
+"id": "branch:82-96:1",
+"kind": "line",
+"a": "82.2",
+"b": "96.1"
+},
+{
+"id": "branch:94-96:1",
+"kind": "line",
+"a": "94.4",
+"b": "96.2"
+},
+{
+"id": "branch:80-97:1",
+"kind": "line",
+"a": "80.4",
+"b": "97.0"
+},
+{
+"id": "branch:80-98:1",
+"kind": "line",
+"a": "80.5",
+"b": "98.0"
+},
+{
+"id": "branch:80-99:1",
+"kind": "line",
+"a": "80.6",
+"b": "99.0"
+},
+{
+"id": "branch:92-100:1",
+"kind": "line",
+"a": "92.3",
+"b": "100.4"
+},
+{
+"id": "branch:94-100:1",
+"kind": "line",
+"a": "94.2",
+"b": "100.5"
+},
+{
+"id": "branch:95-96:1",
+"kind": "line",
+"a": "95.1",
+"b": "96.3"
+},
+{
+"id": "branch:96-97:1",
+"kind": "line",
+"a": "96.4",
+"b": "97.1"
+},
+{
+"id": "branch:98-100:1",
+"kind": "line",
+"a": "98.1",
+"b": "100.6"
+},
+{
+"id": "branch:99-100:1",
+"kind": "line",
+"a": "99.1",
+"b": "100.7"
+},
+{
+"id": "branch:100-101:1",
+"kind": "line",
+"a": "100.0",
+"b": "101.0"
+},
+{
+"id": "branch:92-102:1",
+"kind": "line",
+"a": "92.4",
+"b": "102.1"
+},
+{
+"id": "branch:101-102:1",
+"kind": "line",
+"a": "101.1",
+"b": "102.0"
+},
+{
+"id": "branch:100-103:1",
+"kind": "line",
+"a": "100.1",
+"b": "103.0"
+},
+{
+"id": "branch:100-104:1",
+"kind": "line",
+"a": "100.2",
+"b": "104.0"
+},
+{
+"id": "branch:103-104:1",
+"kind": "line",
+"a": "103.1",
+"b": "104.1"
+},
+{
+"id": "branch:103-105:1",
+"kind": "line",
+"a": "103.2",
+"b": "105.0"
+},
+{
+"id": "branch:100-106:1",
+"kind": "line",
+"a": "100.3",
+"b": "106.0"
+},
+{
+"id": "branch:104-105:1",
+"kind": "line",
+"a": "104.2",
+"b": "105.1"
+},
+{
+"id": "branch:105-106:1",
+"kind": "line",
+"a": "105.2",
+"b": "106.1"
+},
+{
+"id": "branch:105-107:1",
+"kind": "line",
+"a": "105.3",
+"b": "107.0"
+},
+{
+"id": "branch:105-108:1",
+"kind": "line",
+"a": "105.4",
+"b": "108.0"
+},
+{
+"id": "branch:106-107:1",
+"kind": "line",
+"a": "106.2",
+"b": "107.1"
+},
+{
+"id": "branch:108-109:1",
+"kind": "line",
+"a": "108.1",
+"b": "109.0"
+},
+{
+"id": "branch:103-110:1",
+"kind": "line",
+"a": "103.3",
+"b": "110.0"
+},
+{
+"id": "branch:109-110:1",
+"kind": "line",
+"a": "109.1",
+"b": "110.1"
+},
+{
+"id": "branch:110-111:1",
+"kind": "line",
+"a": "110.2",
+"b": "111.0"
+},
+{
+"id": "branch:110-112:1",
+"kind": "line",
+"a": "110.3",
+"b": "112.0"
+},
+{
+"id": "branch:17-113:1",
+"kind": "line",
+"a": "17.2",
+"b": "113.0"
+},
+{
+"id": "branch:32-113:1",
+"kind": "line",
+"a": "32.3",
+"b": "113.1"
+},
+{
+"id": "branch:32-114:1",
+"kind": "line",
+"a": "32.4",
+"b": "114.1"
+},
+{
+"id": "branch:27-115:1",
+"kind": "line",
+"a": "27.1",
+"b": "115.1"
+},
+{
+"id": "branch:114-115:1",
+"kind": "line",
+"a": "114.0",
+"b": "115.0"
+},
+{
+"id": "branch:12-117:1",
+"kind": "line",
+"a": "12.1",
+"b": "117.0"
+},
+{
+"id": "branch:75-118:1",
+"kind": "line",
+"a": "75.3",
+"b": "118.0"
+},
+{
+"id": "branch:76-118:1",
+"kind": "line",
+"a": "76.0",
+"b": "118.1"
+},
+{
+"id": "transformer:8-5:1",
+"kind": "transformer",
+"a": "8.4",
+"b": "5.5"
+},
+{
+"id": "transformer:26-25:1",
+"kind": "transformer",
+"a": "26.2",
+"b": "25.3"
+},
+{
+"id": "transformer:30-17:1",
+"kind": "transformer",
+"a": "30.3",
+"b": "17.6"
+},
+{
+"id": "transformer:38-37:1",
+"kind": "transformer",
+"a": "38.2",
+"b": "37.6"
+},
+{
+"id": "transformer:63-59:1",
+"kind": "transformer",
+"a": "63.1",
+"b": "59.8"
+},
+{
+"id": "transformer:64-61:1",
+"kind": "transformer",
+"a": "64.2",
+"b": "61.4"
+},
+{
+"id": "transformer:65-66:1",
+"kind": "transformer",
+"a": "65.3",
+"b": "66.6"
+},
+{
+"id": "transformer:65-68:1",
+"kind": "transformer",
+"a": "65.4",
+"b": "68.1"
+},
+{
+"id": "transformer:68-69:1",
+"kind": "transformer",
+"a": "68.2",
+"b": "69.6"
+},
+{
+"id": "transformer:81-68:1",
+"kind": "transformer",
+"a": "81.0",
+"b": "68.3"
+},
+{
+"id": "transformer:81-80:1",
+"kind": "transformer",
+"a": "81.1",
+"b": "80.9"
+},
+{
+"id": "transformer:87-86:1",
+"kind": "transformer",
+"a": "87.1",
+"b": "86.2"
+},
+{
+"id": "transformer:116-68:1",
+"kind": "transformer",
+"a": "116.2",
+"b": "68.0"
+}
+],
+"n_nodes": 539,
+"events": {
+"p1": [
+{
+"id": "P1_branch:11-12:1",
+"elements": [
+"branch:11-12:1"
+],
+"lost": [
+"branch:11-12:1"
+],
+"opened": [
+"11:BK0",
+"11:BK4",
+"12:BK0",
+"12:BK8"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:2-12:1",
+"elements": [
+"branch:2-12:1"
+],
+"lost": [
+"branch:2-12:1"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"2:BK0",
+"2:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:3-12:1",
+"elements": [
+"branch:3-12:1"
+],
+"lost": [
+"branch:3-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"3:BK0",
+"3:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:7-12:1",
+"elements": [
+"branch:7-12:1"
+],
+"lost": [
+"branch:7-12:1"
+],
+"opened": [
+"12:BK5",
+"12:BK6",
+"7:BK0",
+"7:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:12-14:1",
+"elements": [
+"branch:12-14:1"
+],
+"lost": [
+"branch:12-14:1"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"14:BK0",
+"14:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:12-16:1",
+"elements": [
+"branch:12-16:1"
+],
+"lost": [
+"branch:12-16:1"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"16:BK0",
+"16:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:23-25:1",
+"elements": [
+"branch:23-25:1"
+],
+"lost": [
+"branch:23-25:1"
+],
+"opened": [
+"23:BK1",
+"23:BK2",
+"25:BK0",
+"25:BK3"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:25-27:1",
+"elements": [
+"branch:25-27:1"
+],
+"lost": [
+"branch:25-27:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"27:BK0",
+"27:BK5"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:76-77:1",
+"elements": [
+"branch:76-77:1"
+],
+"lost": [
+"branch:76-77:1"
+],
+"opened": [
+"76:BK0",
+"76:BK1",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:69-77:1",
+"elements": [
+"branch:69-77:1"
+],
+"lost": [
+"branch:69-77:1"
+],
+"opened": [
+"69:BK3",
+"69:BK4",
+"77:BK0",
+"77:BK8"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:75-77:1",
+"elements": [
+"branch:75-77:1"
+],
+"lost": [
+"branch:75-77:1"
+],
+"opened": [
+"75:BK3",
+"75:BK4",
+"77:BK0",
+"77:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:77-78:1",
+"elements": [
+"branch:77-78:1"
+],
+"lost": [
+"branch:77-78:1"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"78:BK0",
+"78:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:77-80:1",
+"elements": [
+"branch:77-80:1"
+],
+"lost": [
+"branch:77-80:1"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"80:BK0",
+"80:BK9"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:77-80:2",
+"elements": [
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:2"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"80:BK0",
+"80:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:77-82:1",
+"elements": [
+"branch:77-82:1"
+],
+"lost": [
+"branch:77-82:1"
+],
+"opened": [
+"77:BK5",
+"77:BK6",
+"82:BK0",
+"82:BK4"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:110-112:1",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"branch:110-112:1",
+"load:112",
+"machine:112:1"
+],
+"opened": [
+"110:BK2",
+"110:BK3",
+"112:BK0",
+"112:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_branch:12-117:1",
+"elements": [
+"branch:12-117:1"
+],
+"lost": [
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"117:BK0",
+"12:BK0",
+"12:BK1"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_transformer:26-25:1",
+"elements": [
+"transformer:26-25:1"
+],
+"lost": [
+"transformer:26-25:1"
+],
+"opened": [
+"25:BK2",
+"25:BK3",
+"26:BK1",
+"26:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_machine:12:1",
+"elements": [
+"machine:12:1"
+],
+"lost": [
+"machine:12:1"
+],
+"opened": [
+"12:BK7",
+"12:BK8"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_machine:25:1",
+"elements": [
+"machine:25:1"
+],
+"lost": [
+"machine:25:1"
+],
+"opened": [
+"25:BK1",
+"25:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_machine:77:1",
+"elements": [
+"machine:77:1"
+],
+"lost": [
+"machine:77:1"
+],
+"opened": [
+"77:BK7",
+"77:BK8"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P1_machine:112:1",
+"elements": [
+"machine:112:1"
+],
+"lost": [
+"machine:112:1"
+],
+"opened": [
+"112:BK1",
+"112:BK2"
+],
+"rule": "P1 fault on equipment",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+}
+],
+"p2": [
+{
+"id": "P2_brk:12:BK0",
+"elements": [
+"branch:11-12:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:11-12:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"12:BK0",
+"12:BK1",
+"12:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK1",
+"elements": [
+"branch:12-14:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"12:BK0",
+"12:BK1",
+"12:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK2",
+"elements": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"12:BK3"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK3",
+"elements": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"12:BK4"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK4",
+"elements": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"12:BK5"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK5",
+"elements": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"lost": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"12:BK6"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK6",
+"elements": [
+"branch:7-12:1"
+],
+"lost": [
+"load:12",
+"branch:7-12:1"
+],
+"opened": [
+"12:BK5",
+"12:BK6",
+"12:BK7"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK7",
+"elements": [
+"machine:12:1"
+],
+"lost": [
+"load:12",
+"machine:12:1"
+],
+"opened": [
+"12:BK6",
+"12:BK7",
+"12:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:12:BK8",
+"elements": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"lost": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"opened": [
+"12:BK0",
+"12:BK7",
+"12:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:25:BK0",
+"elements": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"lost": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"25:BK3"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:25:BK1",
+"elements": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"lost": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"25:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:25:BK2",
+"elements": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"lost": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK1",
+"25:BK2",
+"25:BK3"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:25:BK3",
+"elements": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"lost": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"opened": [
+"25:BK0",
+"25:BK2",
+"25:BK3"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK0",
+"elements": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"77:BK0",
+"77:BK1",
+"77:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK1",
+"elements": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"77:BK0",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK2",
+"elements": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"opened": [
+"77:BK1",
+"77:BK2",
+"77:BK3"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK3",
+"elements": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"lost": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"77:BK4"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK4",
+"elements": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"77:BK5"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK5",
+"elements": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"lost": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"77:BK6"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK6",
+"elements": [
+"branch:77-82:1"
+],
+"lost": [
+"load:77",
+"branch:77-82:1"
+],
+"opened": [
+"77:BK5",
+"77:BK6",
+"77:BK7"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK7",
+"elements": [
+"machine:77:1"
+],
+"lost": [
+"load:77",
+"machine:77:1"
+],
+"opened": [
+"77:BK6",
+"77:BK7",
+"77:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:77:BK8",
+"elements": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"lost": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"opened": [
+"77:BK0",
+"77:BK7",
+"77:BK8"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:112:BK0",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"load:112",
+"branch:110-112:1",
+"machine:112:1"
+],
+"opened": [
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:112:BK1",
+"elements": [
+"machine:112:1",
+"branch:110-112:1"
+],
+"lost": [
+"load:112",
+"machine:112:1",
+"branch:110-112:1"
+],
+"opened": [
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+},
+{
+"id": "P2_brk:112:BK2",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"branch:110-112:1",
+"machine:112:1",
+"load:112"
+],
+"opened": [
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P2.3 internal breaker fault",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split"
+]
+}
+],
+"p4": [
+{
+"id": "P4_branch:11-12:1|stuck:11:BK0",
+"elements": [
+"branch:11-12:1",
+"branch:11-13:1"
+],
+"lost": [
+"branch:11-12:1",
+"branch:11-13:1"
+],
+"opened": [
+"11:BK0",
+"11:BK1",
+"11:BK4",
+"12:BK0",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:11-12:1|stuck:11:BK4",
+"elements": [
+"branch:11-12:1"
+],
+"lost": [
+"load:11",
+"branch:11-12:1"
+],
+"opened": [
+"11:BK0",
+"11:BK3",
+"11:BK4",
+"12:BK0",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:11-12:1|stuck:12:BK0",
+"elements": [
+"branch:11-12:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:11-12:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"11:BK0",
+"11:BK4",
+"12:BK0",
+"12:BK1",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:11-12:1|stuck:12:BK8",
+"elements": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"lost": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"opened": [
+"11:BK0",
+"11:BK4",
+"12:BK0",
+"12:BK7",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:2-12:1|stuck:12:BK3",
+"elements": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"12:BK4",
+"2:BK0",
+"2:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:2-12:1|stuck:12:BK4",
+"elements": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"12:BK5",
+"2:BK0",
+"2:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:2-12:1|stuck:2:BK0",
+"elements": [
+"branch:1-2:1",
+"branch:2-12:1"
+],
+"lost": [
+"branch:1-2:1",
+"branch:2-12:1",
+"load:2"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"2:BK0",
+"2:BK1",
+"2:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:2-12:1|stuck:2:BK1",
+"elements": [
+"branch:2-12:1",
+"branch:1-2:1"
+],
+"lost": [
+"load:2",
+"branch:2-12:1",
+"branch:1-2:1"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"2:BK0",
+"2:BK1",
+"2:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:3-12:1|stuck:12:BK4",
+"elements": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:3-12:1"
+],
+"opened": [
+"12:BK3",
+"12:BK4",
+"12:BK5",
+"3:BK0",
+"3:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:3-12:1|stuck:12:BK5",
+"elements": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"lost": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"12:BK6",
+"3:BK0",
+"3:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:3-12:1|stuck:3:BK0",
+"elements": [
+"branch:1-3:1",
+"branch:3-12:1"
+],
+"lost": [
+"branch:1-3:1",
+"branch:3-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"3:BK0",
+"3:BK1",
+"3:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:3-12:1|stuck:3:BK1",
+"elements": [
+"branch:3-5:1",
+"branch:3-12:1"
+],
+"lost": [
+"branch:3-5:1",
+"branch:3-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"3:BK0",
+"3:BK1",
+"3:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:7-12:1|stuck:12:BK5",
+"elements": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"lost": [
+"branch:3-12:1",
+"branch:7-12:1"
+],
+"opened": [
+"12:BK4",
+"12:BK5",
+"12:BK6",
+"7:BK0",
+"7:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:7-12:1|stuck:12:BK6",
+"elements": [
+"branch:7-12:1"
+],
+"lost": [
+"load:12",
+"branch:7-12:1"
+],
+"opened": [
+"12:BK5",
+"12:BK6",
+"12:BK7",
+"7:BK0",
+"7:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:7-12:1|stuck:7:BK0",
+"elements": [
+"branch:6-7:1",
+"branch:7-12:1"
+],
+"lost": [
+"branch:6-7:1",
+"branch:7-12:1",
+"load:7"
+],
+"opened": [
+"12:BK5",
+"12:BK6",
+"7:BK0",
+"7:BK1",
+"7:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:7-12:1|stuck:7:BK1",
+"elements": [
+"branch:7-12:1",
+"branch:6-7:1"
+],
+"lost": [
+"load:7",
+"branch:7-12:1",
+"branch:6-7:1"
+],
+"opened": [
+"12:BK5",
+"12:BK6",
+"7:BK0",
+"7:BK1",
+"7:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-14:1|stuck:12:BK1",
+"elements": [
+"branch:12-14:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"12:BK0",
+"12:BK1",
+"12:BK2",
+"14:BK0",
+"14:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-14:1|stuck:12:BK2",
+"elements": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"12:BK3",
+"14:BK0",
+"14:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-14:1|stuck:14:BK0",
+"elements": [
+"branch:12-14:1",
+"branch:14-15:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:14-15:1",
+"load:14"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"14:BK0",
+"14:BK1",
+"14:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-14:1|stuck:14:BK2",
+"elements": [
+"branch:12-14:1",
+"branch:14-15:1"
+],
+"lost": [
+"load:14",
+"branch:12-14:1",
+"branch:14-15:1"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"14:BK0",
+"14:BK1",
+"14:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-16:1|stuck:12:BK2",
+"elements": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK1",
+"12:BK2",
+"12:BK3",
+"16:BK0",
+"16:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-16:1|stuck:12:BK3",
+"elements": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"lost": [
+"branch:2-12:1",
+"branch:12-16:1"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"12:BK4",
+"16:BK0",
+"16:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-16:1|stuck:16:BK0",
+"elements": [
+"branch:12-16:1",
+"branch:16-17:1"
+],
+"lost": [
+"branch:12-16:1",
+"branch:16-17:1",
+"load:16"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"16:BK0",
+"16:BK1",
+"16:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-16:1|stuck:16:BK2",
+"elements": [
+"branch:12-16:1",
+"branch:16-17:1"
+],
+"lost": [
+"load:16",
+"branch:12-16:1",
+"branch:16-17:1"
+],
+"opened": [
+"12:BK2",
+"12:BK3",
+"16:BK0",
+"16:BK1",
+"16:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:23-25:1|stuck:23:BK1",
+"elements": [
+"branch:23-24:1",
+"branch:23-25:1"
+],
+"lost": [
+"branch:23-24:1",
+"branch:23-25:1"
+],
+"opened": [
+"23:BK0",
+"23:BK1",
+"23:BK2",
+"25:BK0",
+"25:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:23-25:1|stuck:23:BK2",
+"elements": [
+"branch:23-25:1",
+"branch:23-32:1"
+],
+"lost": [
+"branch:23-25:1",
+"branch:23-32:1"
+],
+"opened": [
+"23:BK1",
+"23:BK2",
+"23:BK3",
+"25:BK0",
+"25:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:23-25:1|stuck:25:BK0",
+"elements": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"lost": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"opened": [
+"23:BK1",
+"23:BK2",
+"25:BK0",
+"25:BK1",
+"25:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:23-25:1|stuck:25:BK3",
+"elements": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"lost": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"opened": [
+"23:BK1",
+"23:BK2",
+"25:BK0",
+"25:BK2",
+"25:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:25-27:1|stuck:25:BK0",
+"elements": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"lost": [
+"branch:23-25:1",
+"branch:25-27:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"25:BK3",
+"27:BK0",
+"27:BK5"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:25-27:1|stuck:25:BK1",
+"elements": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"lost": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"25:BK2",
+"27:BK0",
+"27:BK5"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:25-27:1|stuck:27:BK0",
+"elements": [
+"branch:25-27:1",
+"branch:27-115:1"
+],
+"lost": [
+"branch:25-27:1",
+"branch:27-115:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"27:BK0",
+"27:BK1",
+"27:BK5"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:25-27:1|stuck:27:BK5",
+"elements": [
+"branch:25-27:1",
+"machine:27:1"
+],
+"lost": [
+"branch:25-27:1",
+"machine:27:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"27:BK0",
+"27:BK4",
+"27:BK5"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:76-77:1|stuck:76:BK0",
+"elements": [
+"branch:76-77:1",
+"branch:76-118:1",
+"machine:76:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:76-118:1",
+"load:76",
+"machine:76:1"
+],
+"opened": [
+"76:BK0",
+"76:BK1",
+"76:BK3",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:76-77:1|stuck:76:BK1",
+"elements": [
+"branch:76-77:1"
+],
+"lost": [
+"load:76",
+"branch:76-77:1"
+],
+"opened": [
+"76:BK0",
+"76:BK1",
+"76:BK2",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:76-77:1|stuck:77:BK1",
+"elements": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"76:BK0",
+"76:BK1",
+"77:BK0",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:76-77:1|stuck:77:BK2",
+"elements": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"opened": [
+"76:BK0",
+"76:BK1",
+"77:BK1",
+"77:BK2",
+"77:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:69-77:1|stuck:69:BK3",
+"elements": [
+"branch:69-75:1",
+"branch:69-77:1"
+],
+"lost": [
+"branch:69-75:1",
+"branch:69-77:1"
+],
+"opened": [
+"69:BK2",
+"69:BK3",
+"69:BK4",
+"77:BK0",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:69-77:1|stuck:69:BK4",
+"elements": [
+"branch:69-77:1"
+],
+"lost": [
+"slack:69",
+"branch:69-77:1"
+],
+"opened": [
+"69:BK3",
+"69:BK4",
+"69:BK5",
+"77:BK0",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:69-77:1|stuck:77:BK0",
+"elements": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"69:BK3",
+"69:BK4",
+"77:BK0",
+"77:BK1",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:69-77:1|stuck:77:BK8",
+"elements": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"lost": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"opened": [
+"69:BK3",
+"69:BK4",
+"77:BK0",
+"77:BK7",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:75-77:1|stuck:75:BK3",
+"elements": [
+"branch:75-77:1",
+"branch:75-118:1"
+],
+"lost": [
+"branch:75-77:1",
+"branch:75-118:1"
+],
+"opened": [
+"75:BK2",
+"75:BK3",
+"75:BK4",
+"77:BK0",
+"77:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:75-77:1|stuck:75:BK4",
+"elements": [
+"branch:75-77:1"
+],
+"lost": [
+"load:75",
+"branch:75-77:1"
+],
+"opened": [
+"75:BK3",
+"75:BK4",
+"75:BK5",
+"77:BK0",
+"77:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:75-77:1|stuck:77:BK0",
+"elements": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:69-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"75:BK3",
+"75:BK4",
+"77:BK0",
+"77:BK1",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:75-77:1|stuck:77:BK1",
+"elements": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:75-77:1"
+],
+"opened": [
+"75:BK3",
+"75:BK4",
+"77:BK0",
+"77:BK1",
+"77:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-78:1|stuck:77:BK2",
+"elements": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"lost": [
+"branch:76-77:1",
+"branch:77-78:1"
+],
+"opened": [
+"77:BK1",
+"77:BK2",
+"77:BK3",
+"78:BK0",
+"78:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-78:1|stuck:77:BK3",
+"elements": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"lost": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"77:BK4",
+"78:BK0",
+"78:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-78:1|stuck:78:BK0",
+"elements": [
+"branch:77-78:1",
+"branch:78-79:1"
+],
+"lost": [
+"branch:77-78:1",
+"branch:78-79:1",
+"load:78"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"78:BK0",
+"78:BK1",
+"78:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-78:1|stuck:78:BK2",
+"elements": [
+"branch:77-78:1",
+"branch:78-79:1"
+],
+"lost": [
+"load:78",
+"branch:77-78:1",
+"branch:78-79:1"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"78:BK0",
+"78:BK1",
+"78:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:1|stuck:77:BK3",
+"elements": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"lost": [
+"branch:77-78:1",
+"branch:77-80:1"
+],
+"opened": [
+"77:BK2",
+"77:BK3",
+"77:BK4",
+"80:BK0",
+"80:BK9"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:1|stuck:77:BK4",
+"elements": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"77:BK5",
+"80:BK0",
+"80:BK9"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:1|stuck:80:BK0",
+"elements": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"80:BK0",
+"80:BK1",
+"80:BK9"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:1|stuck:80:BK9",
+"elements": [
+"branch:77-80:1",
+"transformer:81-80:1",
+"transformer:81-68:1"
+],
+"lost": [
+"branch:77-80:1",
+"transformer:81-80:1",
+"transformer:81-68:1"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"80:BK0",
+"80:BK8",
+"80:BK9"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:2|stuck:77:BK4",
+"elements": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"opened": [
+"77:BK3",
+"77:BK4",
+"77:BK5",
+"80:BK0",
+"80:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:2|stuck:77:BK5",
+"elements": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"lost": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"77:BK6",
+"80:BK0",
+"80:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:2|stuck:80:BK0",
+"elements": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"lost": [
+"branch:77-80:1",
+"branch:77-80:2"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"80:BK0",
+"80:BK1",
+"80:BK9"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-80:2|stuck:80:BK1",
+"elements": [
+"branch:77-80:2",
+"branch:79-80:1"
+],
+"lost": [
+"branch:77-80:2",
+"branch:79-80:1"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"80:BK0",
+"80:BK1",
+"80:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-82:1|stuck:77:BK5",
+"elements": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"lost": [
+"branch:77-80:2",
+"branch:77-82:1"
+],
+"opened": [
+"77:BK4",
+"77:BK5",
+"77:BK6",
+"82:BK0",
+"82:BK4"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-82:1|stuck:77:BK6",
+"elements": [
+"branch:77-82:1"
+],
+"lost": [
+"load:77",
+"branch:77-82:1"
+],
+"opened": [
+"77:BK5",
+"77:BK6",
+"77:BK7",
+"82:BK0",
+"82:BK4"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-82:1|stuck:82:BK0",
+"elements": [
+"branch:77-82:1",
+"branch:82-83:1"
+],
+"lost": [
+"branch:77-82:1",
+"branch:82-83:1"
+],
+"opened": [
+"77:BK5",
+"77:BK6",
+"82:BK0",
+"82:BK1",
+"82:BK4"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:77-82:1|stuck:82:BK4",
+"elements": [
+"branch:77-82:1",
+"shunt:82:10"
+],
+"lost": [
+"branch:77-82:1",
+"shunt:82:10"
+],
+"opened": [
+"77:BK5",
+"77:BK6",
+"82:BK0",
+"82:BK3",
+"82:BK4"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:110-112:1|stuck:110:BK2",
+"elements": [
+"branch:110-111:1",
+"branch:110-112:1",
+"machine:111:1",
+"machine:112:1"
+],
+"lost": [
+"branch:110-111:1",
+"branch:110-112:1",
+"load:112",
+"machine:111:1",
+"machine:112:1"
+],
+"opened": [
+"110:BK1",
+"110:BK2",
+"110:BK3",
+"112:BK0",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:110-112:1|stuck:110:BK3",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"load:110",
+"branch:110-112:1",
+"load:112",
+"machine:112:1"
+],
+"opened": [
+"110:BK2",
+"110:BK3",
+"110:BK4",
+"112:BK0",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:110-112:1|stuck:112:BK0",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"load:112",
+"branch:110-112:1",
+"machine:112:1"
+],
+"opened": [
+"110:BK2",
+"110:BK3",
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:110-112:1|stuck:112:BK2",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"branch:110-112:1",
+"machine:112:1",
+"load:112"
+],
+"opened": [
+"110:BK2",
+"110:BK3",
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-117:1|stuck:117:BK0",
+"elements": [
+"branch:12-117:1"
+],
+"lost": [
+"load:117",
+"branch:12-117:1"
+],
+"opened": [
+"117:BK0",
+"12:BK0",
+"12:BK1"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-117:1|stuck:12:BK0",
+"elements": [
+"branch:11-12:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:11-12:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"117:BK0",
+"12:BK0",
+"12:BK1",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_branch:12-117:1|stuck:12:BK1",
+"elements": [
+"branch:12-14:1",
+"branch:12-117:1"
+],
+"lost": [
+"branch:12-14:1",
+"branch:12-117:1",
+"load:117"
+],
+"opened": [
+"117:BK0",
+"12:BK0",
+"12:BK1",
+"12:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_transformer:26-25:1|stuck:25:BK2",
+"elements": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"lost": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK1",
+"25:BK2",
+"25:BK3",
+"26:BK1",
+"26:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_transformer:26-25:1|stuck:25:BK3",
+"elements": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"lost": [
+"branch:23-25:1",
+"transformer:26-25:1"
+],
+"opened": [
+"25:BK0",
+"25:BK2",
+"25:BK3",
+"26:BK1",
+"26:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_transformer:26-25:1|stuck:26:BK1",
+"elements": [
+"transformer:26-25:1",
+"machine:26:1",
+"branch:26-30:1"
+],
+"lost": [
+"transformer:26-25:1",
+"machine:26:1",
+"branch:26-30:1"
+],
+"opened": [
+"25:BK2",
+"25:BK3",
+"26:BK0",
+"26:BK1",
+"26:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_transformer:26-25:1|stuck:26:BK2",
+"elements": [
+"branch:26-30:1",
+"transformer:26-25:1",
+"machine:26:1"
+],
+"lost": [
+"branch:26-30:1",
+"transformer:26-25:1",
+"machine:26:1"
+],
+"opened": [
+"25:BK2",
+"25:BK3",
+"26:BK0",
+"26:BK1",
+"26:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:12:1|stuck:12:BK7",
+"elements": [
+"machine:12:1"
+],
+"lost": [
+"load:12",
+"machine:12:1"
+],
+"opened": [
+"12:BK6",
+"12:BK7",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:12:1|stuck:12:BK8",
+"elements": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"lost": [
+"branch:11-12:1",
+"machine:12:1"
+],
+"opened": [
+"12:BK0",
+"12:BK7",
+"12:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:25:1|stuck:25:BK1",
+"elements": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"lost": [
+"branch:25-27:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK0",
+"25:BK1",
+"25:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:25:1|stuck:25:BK2",
+"elements": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"lost": [
+"transformer:26-25:1",
+"machine:25:1"
+],
+"opened": [
+"25:BK1",
+"25:BK2",
+"25:BK3"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:77:1|stuck:77:BK7",
+"elements": [
+"machine:77:1"
+],
+"lost": [
+"load:77",
+"machine:77:1"
+],
+"opened": [
+"77:BK6",
+"77:BK7",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:77:1|stuck:77:BK8",
+"elements": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"lost": [
+"branch:69-77:1",
+"machine:77:1"
+],
+"opened": [
+"77:BK0",
+"77:BK7",
+"77:BK8"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:112:1|stuck:112:BK1",
+"elements": [
+"machine:112:1",
+"branch:110-112:1"
+],
+"lost": [
+"load:112",
+"machine:112:1",
+"branch:110-112:1"
+],
+"opened": [
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+},
+{
+"id": "P4_machine:112:1|stuck:112:BK2",
+"elements": [
+"branch:110-112:1",
+"machine:112:1"
+],
+"lost": [
+"branch:110-112:1",
+"machine:112:1",
+"load:112"
+],
+"opened": [
+"112:BK0",
+"112:BK1",
+"112:BK2"
+],
+"rule": "P4 fault plus stuck breaker",
+"prov": [
+"generator",
+"rule",
+"breakers_opened",
+"faulted_zones",
+"equipment_lost",
+"consequential",
+"loads_lost",
+"bus_split",
+"stuck_breaker"
+]
+}
+]
+}
+}

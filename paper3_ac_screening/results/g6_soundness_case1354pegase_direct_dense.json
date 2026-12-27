@@ -1,0 +1,43 @@
+{
+ "case": "case1354pegase",
+ "form": "terminal",
+ "cert": {
+  "cap_th": 0.3,
+  "cap_v": 0.1,
+  "alphas": [
+   1.0
+  ],
+  "gain": "shaped",
+  "split": "exact",
+  "shift": "none",
+  "boxes": "element",
+  "dense": true,
+  "form": "terminal"
+ },
+ "n_el": 150,
+ "n_pairs": 4000,
+ "n_check": 150,
+ "seed": 0,
+ "cells": [
+  {
+   "lam": 1.0,
+   "op": null,
+   "branches": 1991,
+   "elements": 150,
+   "pairs": 4000,
+   "light": 0.58,
+   "light_light": 0.3365,
+   "covered": 0.33425,
+   "n_covered": 1337,
+   "covered_scan": 0.28125,
+   "t_cert": 1271.9,
+   "pair_recheck_ok": 1.0,
+   "checked_direct": 19,
+   "checked": 150,
+   "violations": [],
+   "newton_failed_on_certified": [],
+   "worst_ratio": 0.9715908710105828,
+   "seconds": 1421.3
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "case": "case39",
+ "lam": 1.0,
+ "n_sec": 12,
+ "sections": [
+  0,
+  1,
+  2,
+  5,
+  6,
+  8,
+  12,
+  14,
+  18,
+  20,
+  26,
+  32
+ ],
+ "ybus_kron_diff": 1.1418534512577734e-13,
+ "base_vm_diff": 6.991529577504707e-11,
+ "section_pairs": 325,
+ "screened": 0.3446153846153846,
+ "t_screen": 2.99483585357666,
+ "checked": 60,
+ "violations": [],
+ "worst_ratio": 0.7803186862889315,
+ "sectioned_vs_equivalent": 8.137046592082697e-11,
+ "solve_failed": [],
+ "model": {
+  "model_branches": 70,
+  "model_pairs": 2415,
+  "utility_pairs": 1035,
+  "same_zone_pairs": 36,
+  "sampled_section_pairs": 60,
+  "model_pairs_for_them": 234,
+  "model_screened": 0.1752136752136752,
+  "all_model_pairs_agree_with_section": 0.65,
+  "t_screen_model": 2.6969046592712402,
+  "t_screen_section_same_pairs": 0.5528927729679988
+ }
+}

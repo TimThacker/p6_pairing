@@ -1,0 +1,14 @@
+numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+case1354pegase: branches 1991, non-bridge 1430, generators 260 (7s)
+  A1 rel err 9.6e-14; A4 rel err 8.0e-14; A3 budget |sum - 1| 4.4e-16
+  mixed search, 80 criteria at lam=1.0: violated 52, worst-pair families {'BB': 57}, mismatches 0; brute evals 1.14e+08, search evals 6.33e+04, reduction 1802x; t_bf 50s t_search 19s
+numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+case2869pegase: branches 4582, non-bridge 3804, generators 510 (15s)
+  A1 rel err 1.8e-13; A4 rel err 1.5e-13; A3 budget |sum - 1| 4.4e-16
+  mixed search, 40 criteria at lam=1.0: violated 30, worst-pair families {'BB': 31, 'GB': 4, 'GG': 1}, mismatches 0; brute evals 3.72e+08, search evals 8.71e+04, reduction 4271x; t_bf 97s t_search 30s

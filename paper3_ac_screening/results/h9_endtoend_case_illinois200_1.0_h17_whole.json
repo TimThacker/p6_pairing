@@ -1,0 +1,33 @@
+{
+ "case": "case_illinois200",
+ "lam": 1.0,
+ "zones": "none",
+ "buses": 200,
+ "elements": 173,
+ "elements_all": 173,
+ "pairs": 14723,
+ "brute_n1": 2.1875,
+ "brute_n11": 200.765625,
+ "need_n1": 0,
+ "need_n11": 122,
+ "newton_per_pair": 0.013636189974869253,
+ "pipelines": [
+  {
+   "pipe": "direct",
+   "setup": 2.90625,
+   "tiers": {
+    "direct": 67.46875
+   },
+   "newton_left": 94.09375,
+   "total": 164.46875,
+   "brute": 202.953125,
+   "speedup": 1.233992019760593,
+   "excluded_pairs": 0.5720301568973715,
+   "excluded_singles": 0.7630057803468208,
+   "unsafe_exclusions": 0,
+   "projected_brute": 205.06673444610473,
+   "projected_pipeline": 158.42991283313896,
+   "projected_speedup": 1.2943687891950333
+  }
+ ]
+}

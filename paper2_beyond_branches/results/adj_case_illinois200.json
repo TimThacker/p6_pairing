@@ -1,0 +1,98 @@
+{
+ "0.8_False": {
+  "status": {
+   "fail": 76,
+   "pass0": 79,
+   "pass_rd": 18
+  },
+  "agree": 173,
+  "evals_pair": 173237,
+  "phase0": 29282,
+  "evals_enum": 8136695,
+  "t_pair": 0.811729907989502,
+  "t_enum": 0.515338659286499,
+  "b1_tight": 1.0,
+  "max_witness": 2,
+  "d": 37
+ },
+ "0.8_True": {
+  "status": {
+   "pass_rd": 82,
+   "pass0": 79,
+   "fail": 12
+  },
+  "agree": 173,
+  "evals_pair": 1019522,
+  "phase0": 29282,
+  "evals_enum": 13611465,
+  "t_pair": 2.1474177837371826,
+  "t_enum": 0.825218915939331,
+  "b1_tight": 0.9390243902439024,
+  "max_witness": 6,
+  "d": 145
+ },
+ "0.9_False": {
+  "status": {
+   "fail": 96,
+   "pass0": 51,
+   "pass_rd": 26
+  },
+  "agree": 173,
+  "evals_pair": 354913,
+  "phase0": 39014,
+  "evals_enum": 8888355,
+  "t_pair": 1.1894044876098633,
+  "t_enum": 0.6951181888580322,
+  "b1_tight": 1.0,
+  "max_witness": 4,
+  "d": 37
+ },
+ "0.9_True": {
+  "status": {
+   "pass_rd": 103,
+   "pass0": 51,
+   "fail": 19
+  },
+  "agree": 173,
+  "evals_pair": 1714332,
+  "phase0": 39014,
+  "evals_enum": 16295930,
+  "t_pair": 3.418640613555908,
+  "t_enum": 1.2022616863250732,
+  "b1_tight": 0.9320388349514563,
+  "max_witness": 6,
+  "d": 145
+ },
+ "1.0_False": {
+  "status": {
+   "fail": 129,
+   "pass_rd": 17,
+   "pass0": 27
+  },
+  "agree": 173,
+  "evals_pair": 376422,
+  "phase0": 50483,
+  "evals_enum": 8720775,
+  "t_pair": 1.3509092330932617,
+  "t_enum": 0.9013311862945557,
+  "b1_tight": 1.0,
+  "max_witness": 2,
+  "d": 37
+ },
+ "1.0_True": {
+  "status": {
+   "pass_rd": 120,
+   "fail": 26,
+   "pass0": 27
+  },
+  "agree": 173,
+  "evals_pair": 3145042,
+  "phase0": 50483,
+  "evals_enum": 21683235,
+  "t_pair": 5.857540130615234,
+  "t_enum": 1.7220780849456787,
+  "b1_tight": 0.8833333333333333,
+  "max_witness": 9,
+  "d": 145
+ }
+}

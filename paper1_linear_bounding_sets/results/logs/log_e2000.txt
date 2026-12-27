@@ -1,0 +1,16 @@
+/usr/local/lib/python3.13/dist-packages/pandapower/converter/pypower/from_ppc.py:330: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '[]' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  branch_lookup.loc[is_trafo, "element"] = idx_trafo
+numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+/usr/local/lib/python3.13/dist-packages/pandapower/converter/pypower/from_ppc.py:330: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '[]' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  branch_lookup.loc[is_trafo, "element"] = idx_trafo
+/home/user/w/esearch.py:98: RuntimeWarning: divide by zero encountered in divide
+  Mh = np.einsum('oab,ob,ocb->oac', v, 1 / np.sqrt(np.abs(w)), v)
+{"case": "/home/user/data/case_ACTIVSg2000.m", "lam": 1.0, "charging": true, "nz": 3610, "A_min_eig": 0.010892301566418681, "singles_not_PD": 0, "pairs": 3795571, "criteria": 3222, "cos_median": 0.0033378678221381713, "cos_p99": 0.07289323273445678, "cos_max": 1.5267912229835154, "cos_ge1": 12, "t_build": 32.32511019706726, "t_cos": 18.350238800048828, "t_brute": 427.2164309024811, "pairs_PD": 3795559, "violating_pairs": 383993, "violated": 1205, "S_min": 532, "max_ties": 2, "bf_evals": 12229291098, "bound_violations": 0, "bound_max_ratio": 0.9992988394987677, "search": [{"eps": 0.02, "n_strong": 243329, "strong_frac": 0.06410866770770458, "evals": 258215, "pair_solves": 122065, "t_search": 49.9327073097229, "violated_search": 1205, "S_search": 532, "mismatches": 0, "reduction": 47360.88568828302}]}
+Traceback (most recent call last):
+  File "/home/user/w/esearch.py", line 302, in <module>
+    json.dump(res, open(f"eres_{name}_{'ch' if charging else 'ser'}.json", "w"), indent=1)
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'eres_/home/user/data/case_ACTIVSg2000.m_ch.json'

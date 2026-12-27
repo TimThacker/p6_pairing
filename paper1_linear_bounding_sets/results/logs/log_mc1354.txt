@@ -1,0 +1,5 @@
+load 0.6 {'violated': 203, 'S_min': 93, 'mismatches': 0, 'n1_max_loading': 0.48000000000000015}
+load 0.8 {'violated': 657, 'S_min': 366, 'mismatches': 0, 'n1_max_loading': 0.6400000000000002}
+load 1.0 {'violated': 1133, 'S_min': 637, 'mismatches': 0, 'n1_max_loading': 0.8}
+alt. dispatch 0.8 {'violated': 770, 'S_min': 428, 'mismatches': 0, 'n1_max_loading': 11.639925602855946}
+1524 758

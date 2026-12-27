@@ -1,0 +1,32 @@
+{
+ "name": "PEGASE2869",
+ "pairs": 7231965,
+ "runs": [
+  {
+   "lam": 1.0,
+   "eps": 0.02,
+   "pq": 2359,
+   "pairs_valid": 7217382,
+   "criteria": 4349,
+   "base_violated_criteria": 369,
+   "violated": 650,
+   "evals": 2706798,
+   "evals_strong": 438682,
+   "n_strong": 233195,
+   "bound_work": 1030708651,
+   "t_search": 68.72423028945923,
+   "t_prep": 87.11040759086609,
+   "t_model": 2.6226043701171875e-06,
+   "collapse_pairs": 14583,
+   "S_search": 288,
+   "gamma_ge1": 187106,
+   "bf_violated": 650,
+   "viol_pairs": 1661479,
+   "mismatches": 0,
+   "S_min": 281,
+   "bf_evals": 17025804138,
+   "t_brute": 1333.42657828331,
+   "max_ties": 3802
+  }
+ ]
+}

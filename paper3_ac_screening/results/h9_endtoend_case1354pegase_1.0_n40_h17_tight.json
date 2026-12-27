@@ -1,0 +1,33 @@
+{
+ "case": "case1354pegase",
+ "lam": 1.0,
+ "zones": "none",
+ "buses": 1354,
+ "elements": 40,
+ "elements_all": 1430,
+ "pairs": 780,
+ "brute_n1": 1.046875,
+ "brute_n11": 20.78125,
+ "need_n1": 0,
+ "need_n11": 1,
+ "newton_per_pair": 0.026642628205128204,
+ "pipelines": [
+  {
+   "pipe": "direct",
+   "setup": 17.171875,
+   "tiers": {
+    "direct": 107.75
+   },
+   "newton_left": 4.578125,
+   "total": 129.5,
+   "brute": 21.828125,
+   "speedup": 0.1685569498069498,
+   "excluded_pairs": 0.8064102564102564,
+   "excluded_singles": 0.9,
+   "unsafe_exclusions": 0,
+   "projected_brute": 27259.131510416664,
+   "projected_pipeline": 147031.0009748932,
+   "projected_speedup": 0.185397170186384
+  }
+ ]
+}

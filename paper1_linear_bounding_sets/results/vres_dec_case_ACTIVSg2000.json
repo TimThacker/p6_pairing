@@ -1,0 +1,33 @@
+{
+ "name": "case_ACTIVSg2000",
+ "runs": [
+  {
+   "lam": 1.0,
+   "eps": 0.02,
+   "pq": 1611,
+   "E": 2756,
+   "pairs": 3795571,
+   "collapse": 0,
+   "island": 819,
+   "base_viol": 0,
+   "criteria": 3222,
+   "base_violated_criteria": 0,
+   "violated": 721,
+   "viol_pairs": 381654,
+   "S_min": 369,
+   "S_search": 369,
+   "evals": 1305139,
+   "evals_weak": 10642,
+   "evals_strong": 1294497,
+   "n_strong": 153864,
+   "bound_work": 504629640,
+   "bf_evals": 6114664881,
+   "t_search": 25.829373359680176,
+   "t_brute": 174.67043089866638,
+   "t_pre": 2.0913913249969482,
+   "mismatches": 0,
+   "bound_violation": 4.336808689942018e-19,
+   "direct_err": 4.5102810375396984e-17
+  }
+ ]
+}

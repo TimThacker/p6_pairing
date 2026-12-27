@@ -1,0 +1,284 @@
+{
+ "case": "case_illinois200",
+ "lam": 1.0,
+ "layout": {
+  "buses": 200,
+  "branches": 245,
+  "nodes": 449,
+  "breakers": 334,
+  "schemes": {
+   "ring": 68,
+   "radial": 72,
+   "tap": 55,
+   "baah": 5
+  },
+  "p1_elements": 160,
+  "multi_branch_elements": 36,
+  "element_sizes": {
+   "1": 124,
+   "2": 16,
+   "3": 9,
+   "4": 4,
+   "5": 3,
+   "6": 2,
+   "10": 1,
+   "11": 1
+  },
+  "elements_with_dead_buses": 96,
+  "elements_spanning_3plus_buses": 36,
+  "elements_with_open_ended_branches": 1
+ },
+ "p1_valid": 157,
+ "p1_total": 160,
+ "p6_pairs": 12213,
+ "p6_kinds": {
+  "additive": 12067,
+  "extra branch": 126,
+  "isolated injection": 9,
+  "split": 11
+ },
+ "cpu_events": 9.6,
+ "counts": {
+  "pipeline": "direct",
+  "evaluation": "newton",
+  "direct_proved": 8787,
+  "newton_solves": 3533,
+  "newton_seconds": 50.33,
+  "post_seconds": 0.0,
+  "fallback_pairs": 0,
+  "fallback_seconds": 0.0,
+  "pairs": 12213,
+  "weak": 0,
+  "capped": 8787,
+  "uncapped": 3426,
+  "evaluated": 3533,
+  "prescreened": 0,
+  "tiers": {
+   "-1": 2,
+   "5": 3531
+  },
+  "theta_cap": 0.0,
+  "eps": 0.0,
+  "seconds": {
+   "setup": 12.8,
+   "pairs": 72.91,
+   "evaluations": 50.72
+  }
+ },
+ "cpu_search": 137.4,
+ "cpu_brute": 151.7,
+ "speedup": 1.1,
+ "voltage": {
+  "criteria": 324,
+  "violated_search": 101,
+  "violated_brute": 101,
+  "mismatches": [],
+  "borderline": [],
+  "S_min_search": 20,
+  "S_min_brute": 20,
+  "key_checked_pairs": 8787,
+  "key_violations": 0
+ },
+ "flagged": [
+  [
+   2,
+   61
+  ],
+  [
+   51,
+   113
+  ]
+ ],
+ "brute_no_ac": [
+  [
+   2,
+   61
+  ],
+  [
+   51,
+   113
+  ]
+ ],
+ "thermal": {
+  "criteria": 245,
+  "violated_search": 142,
+  "violated_brute": 142,
+  "mismatches": [],
+  "S_min_search": 55,
+  "S_min_brute": 55,
+  "S_min_all_search": 64,
+  "S_min_all_brute": 64,
+  "key_violations": 0
+ },
+ "split_parts": {
+  "pairs": 11,
+  "violations": [
+   {
+    "pair": [
+     104,
+     141
+    ],
+    "bus": 122,
+    "vm": 0.9121582440897522
+   }
+  ]
+ },
+ "solve_vs_polar_max_dvm": 3.530509218307998e-14,
+ "examples": [
+  {
+   "pair": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    1,
+    2,
+    3,
+    107,
+    120,
+    121,
+    205,
+    214
+   ],
+   "dead": [
+    0,
+    1,
+    97,
+    98,
+    141
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 10
+  },
+  {
+   "pair": [
+    1,
+    3
+   ],
+   "lost": [
+    0,
+    1,
+    2,
+    3,
+    85,
+    86,
+    157,
+    158
+   ],
+   "dead": [
+    0,
+    1,
+    58,
+    118,
+    137,
+    138
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 8
+  },
+  {
+   "pair": [
+    1,
+    159
+   ],
+   "lost": [
+    1,
+    85,
+    86,
+    157,
+    158,
+    170,
+    244
+   ],
+   "dead": [
+    58,
+    118,
+    137,
+    138,
+    196
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 6
+  },
+  {
+   "pair": [
+    2,
+    11
+   ],
+   "lost": [
+    2,
+    11,
+    106,
+    107,
+    120,
+    121,
+    205,
+    214
+   ],
+   "dead": [
+    97,
+    98,
+    141
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 12
+  },
+  {
+   "pair": [
+    2,
+    44
+   ],
+   "lost": [
+    2,
+    15,
+    44,
+    107,
+    120,
+    121,
+    151,
+    205,
+    214
+   ],
+   "dead": [
+    97,
+    98,
+    123,
+    141
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 12
+  },
+  {
+   "pair": [
+    2,
+    140
+   ],
+   "lost": [
+    2,
+    107,
+    120,
+    121,
+    205,
+    214,
+    216,
+    217
+   ],
+   "dead": [
+    97,
+    98,
+    125,
+    126,
+    141
+   ],
+   "splits": {},
+   "inj_lost": [],
+   "opened": 10
+  }
+ ]
+}

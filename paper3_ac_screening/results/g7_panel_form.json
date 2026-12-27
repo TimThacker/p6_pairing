@@ -1,0 +1,72 @@
+{
+ "case39": {
+  "terminal": {
+   "covered": 0.0071174377224199285,
+   "union_so_far": 0.0071174377224199285,
+   "light_light": 0.09252669039145907,
+   "seconds": 1.1
+  },
+  "vdiff": {
+   "covered": 0.030249110320284697,
+   "union_so_far": 0.030249110320284697,
+   "light_light": 0.50355871886121,
+   "seconds": 1.5
+  }
+ },
+ "case57": {
+  "terminal": {
+   "covered": 0.002976190476190476,
+   "union_so_far": 0.002976190476190476,
+   "light_light": 0.03902116402116402,
+   "seconds": 6.6
+  },
+  "vdiff": {
+   "covered": 0.02017195767195767,
+   "union_so_far": 0.02017195767195767,
+   "light_light": 0.19444444444444445,
+   "seconds": 7.7
+  }
+ },
+ "case30": {
+  "terminal": {
+   "covered": 0.1329394387001477,
+   "union_so_far": 0.1329394387001477,
+   "light_light": 0.5420974889217134,
+   "seconds": 1.5
+  },
+  "vdiff": {
+   "covered": 0.1757754800590842,
+   "union_so_far": 0.18463810930576072,
+   "light_light": 0.8005908419497785,
+   "seconds": 2.0
+  }
+ },
+ "case89pegase": {
+  "terminal": {
+   "covered": 0.19675,
+   "union_so_far": 0.19675,
+   "light_light": 0.23775,
+   "seconds": 51.2
+  },
+  "vdiff": {
+   "covered": 0.488,
+   "union_so_far": 0.488,
+   "light_light": 0.69375,
+   "seconds": 57.2
+  }
+ },
+ "case300": {
+  "terminal": {
+   "covered": 0.09175,
+   "union_so_far": 0.09175,
+   "light_light": 0.24675,
+   "seconds": 135.7
+  },
+  "vdiff": {
+   "covered": 0.16825,
+   "union_so_far": 0.1745,
+   "light_light": 0.4195,
+   "seconds": 139.5
+  }
+ }
+}

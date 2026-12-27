@@ -1,0 +1,98 @@
+{
+ "0.8": {
+  "criteria": 128,
+  "base_violated": 0,
+  "AC_violated": 23,
+  "AC_low": 21,
+  "AC_high": 2,
+  "AC_S": 13,
+  "models": {
+   "linearized": {
+    "violated": 22,
+    "low": 20,
+    "high": 2,
+    "S": 14,
+    "AC_viol_also_model": 22,
+    "missed": 1,
+    "false": 0,
+    "worst_is_AC_worst": 20,
+    "AC_value_ratio_min": 0.5093572075801036,
+    "rank1": 20,
+    "rank5": 22,
+    "rank_max": 15325,
+    "model_set_covers_AC": 22,
+    "corr": 0.9852942857198499,
+    "err_median": 2.963708933793968e-07,
+    "err_p99": 0.0013754931619308962,
+    "err_max": 0.13728936044487505
+   },
+   "decoupled": {
+    "violated": 13,
+    "low": 13,
+    "high": 0,
+    "S": 8,
+    "AC_viol_also_model": 12,
+    "missed": 11,
+    "false": 1,
+    "worst_is_AC_worst": 11,
+    "AC_value_ratio_min": 0.762671982943758,
+    "rank1": 18,
+    "rank5": 21,
+    "rank_max": 15142,
+    "model_set_covers_AC": 11,
+    "corr": 0.8356414252976827,
+    "err_median": 3.6214687590963024e-06,
+    "err_p99": 0.008339277127804355,
+    "err_max": 0.2096730561881203
+   }
+  }
+ },
+ "1.0": {
+  "criteria": 126,
+  "base_violated": 2,
+  "AC_violated": 30,
+  "AC_low": 29,
+  "AC_high": 1,
+  "AC_S": 23,
+  "models": {
+   "linearized": {
+    "violated": 22,
+    "low": 20,
+    "high": 2,
+    "S": 14,
+    "AC_viol_also_model": 21,
+    "missed": 9,
+    "false": 1,
+    "worst_is_AC_worst": 19,
+    "AC_value_ratio_min": 0.8109372994792088,
+    "rank1": 24,
+    "rank5": 26,
+    "rank_max": 15327,
+    "model_set_covers_AC": 20,
+    "corr": 0.9753923591487399,
+    "err_median": 5.092723490456829e-07,
+    "err_p99": 0.002192778127194695,
+    "err_max": 0.0521875664990311
+   },
+   "decoupled": {
+    "violated": 17,
+    "low": 17,
+    "high": 0,
+    "S": 11,
+    "AC_viol_also_model": 15,
+    "missed": 15,
+    "false": 2,
+    "worst_is_AC_worst": 12,
+    "AC_value_ratio_min": 0.5745456209632689,
+    "rank1": 19,
+    "rank5": 23,
+    "rank_max": 15326,
+    "model_set_covers_AC": 14,
+    "corr": 0.7690465582073832,
+    "err_median": 5.744657287198862e-06,
+    "err_p99": 0.010933373082046276,
+    "err_max": 0.08224822500346479
+   }
+  }
+ }
+}

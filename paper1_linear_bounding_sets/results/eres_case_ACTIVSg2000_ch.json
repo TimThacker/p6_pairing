@@ -1,0 +1,41 @@
+[
+ {
+  "case": "case_ACTIVSg2000.m",
+  "lam": 1.0,
+  "charging": true,
+  "nz": 3610,
+  "A_min_eig": 0.010892301566418681,
+  "singles_not_PD": 0,
+  "pairs": 3795571,
+  "criteria": 3222,
+  "cos_median": 0.0033378678221381713,
+  "cos_p99": 0.07289323273445678,
+  "cos_max": 1.5267912229835154,
+  "cos_ge1": 12,
+  "t_build": 32.32511019706726,
+  "t_cos": 18.350238800048828,
+  "t_brute": 427.2164309024811,
+  "pairs_PD": 3795559,
+  "violating_pairs": 383993,
+  "violated": 1205,
+  "S_min": 532,
+  "max_ties": 2,
+  "bf_evals": 12229291098,
+  "bound_violations": 0,
+  "bound_max_ratio": 0.9992988394987677,
+  "search": [
+   {
+    "eps": 0.02,
+    "n_strong": 243329,
+    "strong_frac": 0.06410866770770458,
+    "evals": 258215,
+    "pair_solves": 122065,
+    "t_search": 49.9327073097229,
+    "violated_search": 1205,
+    "S_search": 532,
+    "mismatches": 0,
+    "reduction": 47360.88568828302
+   }
+  ]
+ }
+]

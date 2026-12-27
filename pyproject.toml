@@ -1,0 +1,42 @@
+[project]
+name = "p6-published"
+version = "1.0.0"
+description = "Code, data and findings behind three papers on N-1-1 (TPL-001 category P6) contingency analysis."
+readme = "README.md"
+authors = [{ name = "Timothy N. Thacker" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "pandapower>=2.14",
+    "networkx>=3.4",
+    "clarabel>=0.11",
+    "jupyter>=1.1.1",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab>=4.2", "ipywidgets>=8.1"]
+activsg2000 = ["matpowercaseframes>=2.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "paper1_linear_bounding_sets/tests",
+    "paper2_beyond_branches/tests",
+    "paper3_ac_screening/tests",
+]
+addopts = "--import-mode=importlib"
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.16.3", "nbconvert>=7.16"]

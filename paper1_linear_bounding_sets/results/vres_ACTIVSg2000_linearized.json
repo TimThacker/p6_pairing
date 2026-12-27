@@ -1,0 +1,32 @@
+{
+ "name": "ACTIVSg2000",
+ "pairs": 3795571,
+ "runs": [
+  {
+   "lam": 1.0,
+   "eps": 0.02,
+   "pq": 1611,
+   "pairs_valid": 3795571,
+   "criteria": 3222,
+   "base_violated_criteria": 0,
+   "violated": 890,
+   "evals": 352098,
+   "evals_strong": 299511,
+   "n_strong": 210154,
+   "bound_work": 685996020,
+   "t_search": 31.58251929283142,
+   "t_prep": 44.16144680976868,
+   "t_model": 1.6689300537109375e-06,
+   "collapse_pairs": 0,
+   "S_search": 372,
+   "gamma_ge1": 90269,
+   "bf_violated": 890,
+   "viol_pairs": 344766,
+   "mismatches": 0,
+   "S_min": 372,
+   "bf_evals": 6114664881,
+   "t_brute": 439.68289399147034,
+   "max_ties": 2750
+  }
+ ]
+}

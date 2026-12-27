@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Stored AC solutions of every pair; remade by f0_acref.py and f0q_acref.py
+paper3_ac_screening/results/ac_ref_*.npz

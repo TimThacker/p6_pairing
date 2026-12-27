@@ -1,0 +1,80 @@
+[
+ {
+  "case": "case_illinois200",
+  "lam": 0.8,
+  "charging": false,
+  "nz": 361,
+  "A_min_eig": 0.14900611604897807,
+  "singles_not_PD": 0,
+  "pairs": 14723,
+  "criteria": 324,
+  "cos_median": 0.013066607098424426,
+  "cos_p99": 0.5561123872426027,
+  "cos_max": 0.969052235873529,
+  "cos_ge1": 0,
+  "t_build": 1.2095074653625488,
+  "t_cos": 0.16897153854370117,
+  "t_brute": 0.35500502586364746,
+  "pairs_PD": 14723,
+  "violating_pairs": 726,
+  "violated": 93,
+  "S_min": 25,
+  "max_ties": 1,
+  "bf_evals": 4770252,
+  "bound_violations": 0,
+  "bound_max_ratio": 0.9886660313459762,
+  "search": [
+   {
+    "eps": 0.02,
+    "n_strong": 6071,
+    "strong_frac": 0.41234802689669225,
+    "evals": 9299,
+    "pair_solves": 775,
+    "t_search": 0.3068068027496338,
+    "violated_search": 93,
+    "S_search": 25,
+    "mismatches": 0,
+    "reduction": 512.9854823099258
+   }
+  ]
+ },
+ {
+  "case": "case_illinois200",
+  "lam": 1.0,
+  "charging": false,
+  "nz": 361,
+  "A_min_eig": 0.149065124106893,
+  "singles_not_PD": 0,
+  "pairs": 14723,
+  "criteria": 324,
+  "cos_median": 0.013646185393418012,
+  "cos_p99": 0.5616742856340767,
+  "cos_max": 0.9694148877489198,
+  "cos_ge1": 0,
+  "t_build": 1.190659761428833,
+  "t_cos": 0.11877655982971191,
+  "t_brute": 0.19640684127807617,
+  "pairs_PD": 14723,
+  "violating_pairs": 1059,
+  "violated": 119,
+  "S_min": 26,
+  "max_ties": 1,
+  "bf_evals": 4770252,
+  "bound_violations": 0,
+  "bound_max_ratio": 0.9962048897838683,
+  "search": [
+   {
+    "eps": 0.02,
+    "n_strong": 6179,
+    "strong_frac": 0.4196834884194797,
+    "evals": 7907,
+    "pair_solves": 625,
+    "t_search": 0.17939352989196777,
+    "violated_search": 119,
+    "S_search": 26,
+    "mismatches": 0,
+    "reduction": 603.2948020741115
+   }
+  ]
+ }
+]

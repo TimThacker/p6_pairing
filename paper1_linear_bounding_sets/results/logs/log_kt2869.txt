@@ -1,0 +1,1 @@
+{'name': 'case2869pegase', 'lam': 0.8, 'iters': 2, 'hist': [(14055753, 14463930), (6046180, 804322), (6046180, 804322)], 'triples': 1242888344, 'bound_evals': 58993338566, 'viol_triples': 3307, 't_filter': 1330.7418127059937, 't_eval': 24.79674458503723, 'bf_viol_triples': 3307, 'missed': 0}
