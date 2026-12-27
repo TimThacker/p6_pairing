@@ -39,3 +39,8 @@ gives the commands that remake them.
 Run times in the result files are from one desktop and will differ on other machines.
 
 [`docs/terminology.md`](docs/terminology.md) lists the terms used across the three papers.
+
+## License
+
+The code, data and notes are released under the [MIT License](LICENSE). The test systems come from pandapower and
+MATPOWER and keep their own terms.

@@ -3,6 +3,7 @@ name = "p6-published"
 version = "1.0.0"
 description = "Code, data and findings behind three papers on N-1-1 (TPL-001 category P6) contingency analysis."
 readme = "README.md"
+license = { file = "LICENSE" }
 authors = [{ name = "Timothy N. Thacker" }]
 requires-python = ">=3.10"
 dependencies = [
